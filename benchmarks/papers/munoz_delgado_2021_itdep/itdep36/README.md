@@ -42,7 +42,7 @@ sizes are continuous.
 | Case id | `benchmarks/papers/munoz_delgado_2021_itdep/itdep36` |
 | Network | 36 buses (6 transmission, 30 distribution incl. 4 new nodes) |
 | Time | 420 blocks, 1 stage, 1 scenario (the growth scenarios are blocks) |
-| LP | LPSIZE_itdep36 |
+| LP | 187,530 rows, 77,001 cols, 529,201 nnz (gtopt development revision `c3c5628f7a`) |
 | Method / profile | monolithic MIP, no profile (self-contained JSON) |
 | Source | [`source/01. 36 Node Test System Input Data.xlsx`](source/) (Zenodo record 16452440) |
 | Converter | `opendss2gtopt-bench-itdep --name itdep36` (gtopt) |
@@ -91,7 +91,7 @@ opendss2gtopt-bench-itdep -o "$C" --summarize .     # Table II cost split, T and
 
 - Self-contained case: no profile.
 - MIP: use a MIP-capable solver (HiGHS, CBC, CPLEX, …), never CLP.
-- Expected resources: RESOURCES_itdep36
+- Expected resources: medium MIP (28 binaries, 420 operating conditions); use a 1 % gap with open-source solvers; < 4 GB RAM.
 - `--summarize` prints generation and network investment, production and
   load shedding split between transmission and distribution, next to
   Table II.

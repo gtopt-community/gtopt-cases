@@ -264,6 +264,8 @@ sources are kept with their case, the others are recipes that
 
 | Case | Application | Buses | Blocks | LP rows | In this repository |
 |---|---|---:|---:|---:|---|
+| [distribution/case136ma](../benchmarks/distribution/case136ma) | distribution | 136 | 1 | 3,216 | recipe only |
+| [distribution/case33bw](../benchmarks/distribution/case33bw) | distribution | 33 | 1 | 765 | recipe only |
 | [ieee/pglib_opf_case118_ieee](../benchmarks/ieee/pglib_opf_case118_ieee) | dc_opf | 118 | 1 | 187 | source + case |
 | [ieee/pglib_opf_case14_ieee](../benchmarks/ieee/pglib_opf_case14_ieee) | dc_opf | 14 | 1 | 21 | source + case |
 | [ieee/pglib_opf_case24_ieee_rts](../benchmarks/ieee/pglib_opf_case24_ieee_rts) | dc_opf | 24 | 1 | 39 | source + case |
@@ -276,6 +278,7 @@ sources are kept with their case, the others are recipes that
 | [nrel/nrel118_2024w01](../benchmarks/nrel/nrel118_2024w01) | production_cost | 118 | 168 | 54,096 | recipe only |
 | [papers/morales_espana_2019_cuc/ieee118](../benchmarks/papers/morales_espana_2019_cuc/ieee118) | unit_commitment | 118 | 24 | — | recipe only |
 | [papers/morales_espana_2019_cuc/ieee39](../benchmarks/papers/morales_espana_2019_cuc/ieee39) | unit_commitment | 30 | 24 | — | recipe only |
+| [papers/munoz_delgado_2021_itdep/itdep36](../benchmarks/papers/munoz_delgado_2021_itdep/itdep36) | expansion | 36 | 420 | 187,530 | source + case |
 | [sienna/batt_test_case_b](../benchmarks/sienna/batt_test_case_b) | production_cost | 1 | 3 | 17 | recipe only |
 | [sienna/c_sys5_dc](../benchmarks/sienna/c_sys5_dc) | production_cost | 5 | 24 | 168 | recipe only |
 | [sienna/c_sys5_hy_cascading](../benchmarks/sienna/c_sys5_hy_cascading) | production_cost | 5 | 24 | 360 | recipe only |

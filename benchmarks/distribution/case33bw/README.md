@@ -31,7 +31,7 @@ the P part with the `piecewise` loss mode and the Q part with
 | Case id | `benchmarks/distribution/case33bw` |
 | Network | 33 buses, 37 branches (5 normally open ties), 12.66 kV |
 | Time | 1 block of 1 h, 1 stage, 1 scenario |
-| LP | LPSIZE_case33bw |
+| LP | 765 rows, 3,952 cols, 10,647 nnz (gtopt development revision `c3c5628f7a`) |
 | Method / profile | monolithic MIP, no profile (self-contained JSON) |
 | Source | MATPOWER 8.0 `data/case33bw.m` (downloaded by the converter) |
 | Converter | `mpdist2gtopt build case33bw` (gtopt) |
@@ -97,7 +97,7 @@ GTOPT_BIN=$(command -v gtopt) mpdist2gtopt run case33bw --solver highs \
 
 - Self-contained case: no profile.
 - MIP (switch status): use a MIP-capable solver (HiGHS, CBC, CPLEX, …), never CLP.
-- Expected resources: RESOURCES_case33bw
+- Expected resources: small MIP; seconds, < 1 GB RAM.
 
 ## Limitations
 

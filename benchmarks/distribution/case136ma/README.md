@@ -31,7 +31,7 @@ the P part with the `piecewise` loss mode and the Q part with
 | Case id | `benchmarks/distribution/case136ma` |
 | Network | 136 buses, 156 branches (21 normally open ties), 13.8 kV |
 | Time | 1 block of 1 h, 1 stage, 1 scenario |
-| LP | LPSIZE_case136ma |
+| LP | 3,216 rows, 16,625 cols, 44,824 nnz (gtopt development revision `c3c5628f7a`) |
 | Method / profile | monolithic MIP, no profile (self-contained JSON) |
 | Source | MATPOWER 8.0 `data/case136ma.m` (downloaded by the converter) |
 | Converter | `mpdist2gtopt build case136ma` (gtopt) |
@@ -104,7 +104,7 @@ GTOPT_BIN=$(command -v gtopt) mpdist2gtopt run case136ma --solver highs \
 
 - Self-contained case: no profile.
 - MIP (switch status): use a MIP-capable solver (HiGHS, CBC, CPLEX, …), never CLP.
-- Expected resources: RESOURCES_case136ma
+- Expected resources: a small but hard MIP for open-source solvers: hours with HiGHS on one thread (give it several); < 2 GB RAM.
 
 ## Limitations
 
