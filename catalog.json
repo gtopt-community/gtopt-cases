@@ -11369,6 +11369,280 @@
         "scenarios": 1,
         "horizon_hours": 24.0
       }
+    },
+    {
+      "id": "benchmarks/distribution/case33bw",
+      "path": "benchmarks/distribution/case33bw",
+      "collection": "benchmarks",
+      "family": "distribution",
+      "title": "Baran and Wu 33-bus distribution feeder, loss-minimum reconfiguration (LinDistFlow MIP)",
+      "date": "1 block of 1 h (single stage)",
+      "country": null,
+      "application": "distribution",
+      "method": "monolithic",
+      "case_json": "case/case33bw.json",
+      "profile": null,
+      "source": {
+        "redistributed": false,
+        "fetched_by": "converter",
+        "redistribution_note": "Not in this repository: MATPOWER's BSD-3-Clause licence does not cover its case files and data/case33bw.m states no other licence. mpdist2gtopt downloads data/case33bw.m of the MATPOWER 8.0 release into ~/.cache/gtopt/matpower/.",
+        "files": [],
+        "origin": "MATPOWER 8.0 data/case33bw.m (https://github.com/MATPOWER/matpower/blob/8.0/data/case33bw.m, sha256 b40831eeb444669ae876e2996f0dda9f05cd83e81b314b8dfca51e4890cca95d); M. E. Baran and F. F. Wu, IEEE TPWRD 4(2) 1989, doi:10.1109/61.25627",
+        "publisher": "MATPOWER (PSERC; R. D. Zimmerman, C. E. Murillo-Sánchez)",
+        "licence": "No licence for the data: MATPOWER's LICENSE states that its case files are not covered by the BSD license; not redistributed here."
+      },
+      "converter": {
+        "tool": "mpdist2gtopt",
+        "flags": [
+          "build",
+          "case33bw",
+          "--threads",
+          "0"
+        ],
+        "argv": [
+          "mpdist2gtopt",
+          "build",
+          "case33bw",
+          "-o",
+          "{out_json}",
+          "--threads",
+          "0"
+        ],
+        "gtopt_revision": "c3c5628f7a",
+        "note": "mpdist2gtopt (gtopt scripts) downloads the MATPOWER 8.0 file itself; `mpdist2gtopt run` also scores the configuration with an exact AC power flow"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/distribution/case33bw/output && cd ~/gtopt-cases-out/benchmarks/distribution/case33bw/output && gtopt \"$REPO/benchmarks/distribution/case33bw/case/case33bw.json\" --set input_directory=\"$REPO/benchmarks/distribution/case33bw/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only case33bw",
+        "output": "~/gtopt-cases-out/benchmarks/distribution/case33bw",
+        "resources": {
+          "class": "small",
+          "guide": "1-block LinDistFlow reconfiguration MIP (37 switchable branches); seconds with HiGHS; < 1 GB RAM"
+        },
+        "rebuild": "tools/get_case.py fetch case33bw"
+      },
+      "rights_holders": [
+        {
+          "name": "M. E. Baran and F. F. Wu (authors of the data)",
+          "url": "https://doi.org/10.1109/61.25627"
+        },
+        {
+          "name": "MATPOWER (PSERC), distributor of the data file",
+          "url": "https://matpower.org"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "M. E. Baran and F. F. Wu (authors of the data)",
+          "MATPOWER (PSERC), distributor of the data file"
+        ],
+        "licence": "no licence stated for the data; data not redistributed here",
+        "attribution": "Baran and Wu 33-bus distribution feeder, loss-minimum reconfiguration (LinDistFlow MIP) (MATPOWER 8.0 data/case33bw.m; cite R. D. Zimmerman, C. E. Murillo-Sánchez and R. J. Thomas, MATPOWER, IEEE TPWRS 26(1) 2011, doi:10.1109/TPWRS.2010.2051168); converted to gtopt by the user with the gtopt tools.",
+        "modified": "nothing redistributed: the converter fetches the data and the case is built locally",
+        "conversion_layer": "CC0-1.0 for the README and catalog entry; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Recipe only: no MATPOWER data and no converted case files are in this repository.",
+        "LinDistFlow loss-minimum reconfiguration MIP: every branch switchable, radiality rows; never solve with CLP."
+      ],
+      "size": {
+        "buses": 33,
+        "generators": 1,
+        "lines": 37,
+        "demands": 32,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "benchmarks/distribution/case136ma",
+      "path": "benchmarks/distribution/case136ma",
+      "collection": "benchmarks",
+      "family": "distribution",
+      "title": "Mantovani et al. 136-bus distribution feeder, loss-minimum reconfiguration (LinDistFlow MIP)",
+      "date": "1 block of 1 h (single stage)",
+      "country": null,
+      "application": "distribution",
+      "method": "monolithic",
+      "case_json": "case/case136ma.json",
+      "profile": null,
+      "source": {
+        "redistributed": false,
+        "fetched_by": "converter",
+        "redistribution_note": "Not in this repository: MATPOWER's BSD-3-Clause licence does not cover its case files and data/case136ma.m states no other licence. mpdist2gtopt downloads data/case136ma.m of the MATPOWER 8.0 release into ~/.cache/gtopt/matpower/.",
+        "files": [],
+        "origin": "MATPOWER 8.0 data/case136ma.m (https://github.com/MATPOWER/matpower/blob/8.0/data/case136ma.m, sha256 48881ec7c07559bdb1749c81176e6fceca41748d4a73b3a2691484598c970d42); J. R. S. Mantovani, F. Casari and R. A. Romero, Revista SBA Controle & Automação 11, 2000",
+        "publisher": "MATPOWER (PSERC; R. D. Zimmerman, C. E. Murillo-Sánchez)",
+        "licence": "No licence for the data: MATPOWER's LICENSE states that its case files are not covered by the BSD license; not redistributed here."
+      },
+      "converter": {
+        "tool": "mpdist2gtopt",
+        "flags": [
+          "build",
+          "case136ma",
+          "--threads",
+          "0"
+        ],
+        "argv": [
+          "mpdist2gtopt",
+          "build",
+          "case136ma",
+          "-o",
+          "{out_json}",
+          "--threads",
+          "0"
+        ],
+        "gtopt_revision": "c3c5628f7a",
+        "note": "mpdist2gtopt (gtopt scripts) downloads the MATPOWER 8.0 file itself; `mpdist2gtopt run` also scores the configuration with an exact AC power flow"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/distribution/case136ma/output && cd ~/gtopt-cases-out/benchmarks/distribution/case136ma/output && gtopt \"$REPO/benchmarks/distribution/case136ma/case/case136ma.json\" --set input_directory=\"$REPO/benchmarks/distribution/case136ma/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only case136ma",
+        "output": "~/gtopt-cases-out/benchmarks/distribution/case136ma",
+        "resources": {
+          "class": "small",
+          "guide": "1-block LinDistFlow reconfiguration MIP (156 switchable branches); a hard MIP for open-source solvers: HiGHS on one thread takes hours, use several threads; < 2 GB RAM"
+        },
+        "rebuild": "tools/get_case.py fetch case136ma"
+      },
+      "rights_holders": [
+        {
+          "name": "J. R. S. Mantovani, F. Casari and R. A. Romero (authors of the data)",
+          "url": "https://matpower.org"
+        },
+        {
+          "name": "MATPOWER (PSERC), distributor of the data file",
+          "url": "https://matpower.org"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "J. R. S. Mantovani, F. Casari and R. A. Romero (authors of the data)",
+          "MATPOWER (PSERC), distributor of the data file"
+        ],
+        "licence": "no licence stated for the data; data not redistributed here",
+        "attribution": "Mantovani et al. 136-bus distribution feeder, loss-minimum reconfiguration (LinDistFlow MIP) (MATPOWER 8.0 data/case136ma.m; cite R. D. Zimmerman, C. E. Murillo-Sánchez and R. J. Thomas, MATPOWER, IEEE TPWRS 26(1) 2011, doi:10.1109/TPWRS.2010.2051168); converted to gtopt by the user with the gtopt tools.",
+        "modified": "nothing redistributed: the converter fetches the data and the case is built locally",
+        "conversion_layer": "CC0-1.0 for the README and catalog entry; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Recipe only: no MATPOWER data and no converted case files are in this repository.",
+        "LinDistFlow loss-minimum reconfiguration MIP: every branch switchable, radiality rows; never solve with CLP."
+      ],
+      "size": {
+        "buses": 136,
+        "generators": 1,
+        "lines": 156,
+        "demands": 107,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "benchmarks/papers/munoz_delgado_2021_itdep/itdep36",
+      "path": "benchmarks/papers/munoz_delgado_2021_itdep/itdep36",
+      "collection": "benchmarks",
+      "family": "papers",
+      "title": "Integrated T&D expansion, 36-node system (Muñoz-Delgado et al., 2021), no distributed generation",
+      "date": "static target year: 420 operating conditions (3 growth scenarios x 4 seasons x 35)",
+      "country": null,
+      "application": "expansion",
+      "method": "monolithic",
+      "case_json": "case/itdep36.json",
+      "profile": null,
+      "source": {
+        "files": [
+          {
+            "path": "source/01. 36 Node Test System Input Data.xlsx",
+            "sha256": "c73ab71a48ecdd6d53f14f3ab67b96583d674713041a3035a43bbe40769103c3",
+            "bytes": 497454
+          }
+        ],
+        "origin": "Zenodo record 16452440, file '01. 36 Node Test System Input Data.xlsx' (https://zenodo.org/records/16452440, doi:10.5281/zenodo.16452440): electronic companion of N.-U.-R. Chowdhury, G. Muñoz-Delgado, N. Alguacil and J. Contreras (2025); system of G. Muñoz-Delgado et al., IEEE Trans. Smart Grid 12(5) 2021, doi:10.1109/TSG.2021.3071385",
+        "publisher": "Zenodo (authors: N.-U.-R. Chowdhury, G. Muñoz-Delgado, N. Alguacil, J. Contreras)",
+        "licence": "CC BY 4.0 (Zenodo record)"
+      },
+      "converter": {
+        "tool": "opendss2gtopt-bench-itdep",
+        "flags": [
+          "--name",
+          "itdep36"
+        ],
+        "input": "source",
+        "argv": [
+          "opendss2gtopt-bench-itdep",
+          "-o",
+          "{out_dir}",
+          "--data",
+          "{input}",
+          "--name",
+          "itdep36"
+        ],
+        "gtopt_revision": "c3c5628f7a",
+        "note": "opendss2gtopt-bench-itdep (gtopt scripts) checks the workbook sha256; --dg adds existing and candidate DG, --conditions K keeps the K longest conditions per season (reduced, tests only)"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/papers/munoz_delgado_2021_itdep/itdep36/output && cd ~/gtopt-cases-out/benchmarks/papers/munoz_delgado_2021_itdep/itdep36/output && gtopt \"$REPO/benchmarks/papers/munoz_delgado_2021_itdep/itdep36/case/itdep36.json\" -d . --solver highs --set solver_options.mip_gap=0.01",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only itdep36",
+        "output": "~/gtopt-cases-out/benchmarks/papers/munoz_delgado_2021_itdep/itdep36",
+        "resources": {
+          "class": "medium",
+          "guide": "mixed DC/LinDistFlow MIP, 420 operating conditions, 28 binaries; minutes to an hour with HiGHS at a 1 % gap; < 4 GB RAM"
+        },
+        "rebuild": "tools/get_case.py rebuild itdep36 --out /tmp/itdep36"
+      },
+      "rights_holders": [
+        {
+          "name": "N.-U.-R. Chowdhury, G. Muñoz-Delgado, N. Alguacil and J. Contreras (dataset authors)",
+          "url": "https://doi.org/10.5281/zenodo.16452440"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "N.-U.-R. Chowdhury, G. Muñoz-Delgado, N. Alguacil and J. Contreras"
+        ],
+        "licence": "CC BY 4.0; keep the attribution (source/NOTICE.md)",
+        "attribution": "36-node test system input data, Chowdhury, Muñoz-Delgado, Alguacil and Contreras, Zenodo doi:10.5281/zenodo.16452440 (CC BY 4.0); converted to gtopt by the gtopt authors.",
+        "modified": "source: unmodified workbook; case: converted by gtopt opendss2gtopt-bench-itdep",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Mixed DC (transmission) / LinDistFlow (distribution) MIP with 28 binaries: 8 candidate circuits (disjunctive KVL), 10 feeder replacements, 10 new feeders, radiality and an investment budget.",
+        "The paper reports the optimum of this case (Table II): 103.258 M$ without DG.",
+        "MIP: solve with a MIP-capable solver (HiGHS, CBC, CPLEX, ...); never CLP."
+      ],
+      "size": {
+        "buses": 36,
+        "generators": 4,
+        "lines": 60,
+        "demands": 35,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 1,
+        "blocks": 420,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 8760.0
+      }
     }
   ],
   "results_policy": "No results of any kind are published here; run gtopt and the gtopt analysis tools with their output outside the repository (e.g. ~/gtopt-cases-out)."
