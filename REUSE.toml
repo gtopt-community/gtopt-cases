@@ -180,7 +180,24 @@ SPDX-FileCopyrightText = [
 ]
 SPDX-License-Identifier = "BSD-3-Clause AND CC0-1.0"
 
-# (benchmarks/nrel, benchmarks/sienna, benchmarks/papers: recipes only, no
+# ---- Benchmarks: 36-node T&D system, Zenodo companion (CC BY 4.0)
+[[annotations]]
+path = "benchmarks/papers/munoz_delgado_2021_itdep/**/source/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2025 Nahid-Ur-Rahman Chowdhury, Gregorio Muñoz-Delgado, Natalia Alguacil, Javier Contreras"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "benchmarks/papers/munoz_delgado_2021_itdep/**/case/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2025 Nahid-Ur-Rahman Chowdhury, Gregorio Muñoz-Delgado, Natalia Alguacil, Javier Contreras",
+  "2026 The gtopt authors (conversion layer only)",
+]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+# (benchmarks/nrel, benchmarks/sienna, benchmarks/distribution and the
+# other benchmarks/papers folders: recipes only, no
 # third-party data in the repository)
 
 # NOTICE.md files inside source/ and case/ are written by the gtopt authors.

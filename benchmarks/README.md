@@ -25,7 +25,8 @@ Each source's licence was checked before anything was copied here:
 | [unitcommitment_jl/](unitcommitment_jl/README.md) | 3 unit-commitment MIPs (IEEE 14 and 118 buses) | UnitCommitment.jl test fixtures · BSD-3-Clause | source + case |
 | [nrel/](nrel/README.md) | 1 one-week dispatch of the NREL-118 system | Sienna PowerSystemsTestData · no licence | recipe only |
 | [sienna/](sienna/README.md) | 7 small PowerSimulations.jl test systems (PJM 5-bus) | Sienna PowerSystemsTestData · no licence | recipe only |
-| [papers/](papers/README.md) | 2 clustered unit-commitment case studies (Morales-España and Tejada-Arango, 2019) | CUC-data · no licence | recipe only |
+| [distribution/](distribution/README.md) | 2 distribution feeders, loss-minimum reconfiguration (Baran–Wu 33-bus, Mantovani 136-bus), LinDistFlow MIP | MATPOWER 8.0 case files · no licence | recipe only |
+| [papers/](papers/README.md) | 2 clustered unit-commitment case studies (Morales-España and Tejada-Arango, 2019); integrated T&D expansion, 36-node system (Muñoz-Delgado et al., 2021) | CUC-data · no licence; Zenodo companion · CC BY 4.0 | recipe only; source + case |
 
 Layout: `benchmarks/<family>/<case>/` (papers:
 `benchmarks/papers/<author_year_topic>/<case>/`) with a `README.md`,

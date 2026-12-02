@@ -46,6 +46,8 @@ rewrite the git history and ask GitHub Support to purge cached views; see
 | UnitCommitment.jl test fixtures | `benchmarks/unitcommitment_jl/*` (3) | UChicago Argonne, LLC (Argonne National Laboratory) | **BSD-3-Clause** (UnitCommitment.jl `LICENSE.md`, reproduced in each `source/NOTICE.md`) | fixtures unchanged (gzip) + gtopt cases |
 | Sienna PowerSystemsTestData (`118-Bus/`; `5-Bus/` and `psy_data/`) | `benchmarks/nrel/nrel118_2024w01`, `benchmarks/sienna/*` (7) | NREL / Alliance for Sustainable Energy, LLC; NREL-118 data by I. Peña, C. B. Martinez-Anido and B.-M. Hodge | **No licence** (no licence file in the repository) | **Nothing redistributed**: README, sha256 manifest and catalog entry only; `tools/get_case.py fetch` downloads the pinned commit and converts locally |
 | CUC-data (Morales-España and Tejada-Arango, 2019) | `benchmarks/papers/morales_espana_2019_cuc/*` (2) | G. Morales-España and D. A. Tejada-Arango | **No licence** (no licence file in the repository) | **Nothing redistributed**: README and catalog entry only; `tools/get_case.py fetch` downloads the pinned workbook and converts it with `cucdata2gtopt` |
+| MATPOWER 8.0 distribution feeders `case33bw`, `case136ma` | `benchmarks/distribution/*` (2) | Data authors: M. E. Baran and F. F. Wu (33-bus); J. R. S. Mantovani, F. Casari and R. A. Romero (136-bus); distributed by MATPOWER (PSERC) | **No licence** for the data: MATPOWER's BSD-3-Clause licence explicitly does **not** cover its case files | **Nothing redistributed**: README and catalog entry only; `tools/get_case.py fetch` runs `mpdist2gtopt`, which downloads the MATPOWER 8.0 file and converts it locally |
+| 36-node T&D test system, electronic companion (Chowdhury, Muñoz-Delgado, Alguacil and Contreras, 2025) | `benchmarks/papers/munoz_delgado_2021_itdep/itdep36` | N.-U.-R. Chowdhury, G. Muñoz-Delgado, N. Alguacil and J. Contreras | **CC BY 4.0** (Zenodo record 16452440) | workbook unchanged + gtopt case |
 
 ## Details and attribution
 
@@ -235,3 +237,40 @@ rewrite the git history and ask GitHub Support to purge cached views; see
   Hidden Flexibility of Clustered Unit Commitment," IEEE Trans. Power
   Systems 34(4), 2019, pp. 3294-3296, doi:10.1109/TPWRS.2019.2908051.
 - See [`benchmarks/papers/morales_espana_2019_cuc/README.md`](benchmarks/papers/morales_espana_2019_cuc/README.md).
+
+### MATPOWER distribution feeders (benchmarks/distribution)
+
+- Distributor: MATPOWER, <https://github.com/MATPOWER/matpower>, release
+  `8.0`, files `data/case33bw.m` and `data/case136ma.m` (sha256 in each
+  case README).
+- Terms: MATPOWER's `LICENSE`: *"The MATPOWER case files distributed with
+  MATPOWER are not covered by the BSD license."*  These two files state no
+  other licence, so nothing is redistributed here: `tools/get_case.py
+  fetch` runs gtopt's `mpdist2gtopt`, which downloads the file and builds
+  the case locally.
+- Citation: the original data source named in each case README (Baran
+  and Wu, 1989; Mantovani, Casari and Romero, 2000) and the MATPOWER
+  paper (R. D. Zimmerman, C. E. Murillo-Sánchez and R. J. Thomas, IEEE
+  Trans. Power Systems 26(1), 2011, doi:10.1109/TPWRS.2010.2051168).
+- See [`benchmarks/distribution/README.md`](benchmarks/distribution/README.md).
+
+### 36-node T&D test system (benchmarks/papers/munoz_delgado_2021_itdep)
+
+- Authors: N.-U.-R. Chowdhury, G. Muñoz-Delgado, N. Alguacil and
+  J. Contreras, *Electronic companion (Dataset) — Privacy-Preserving
+  Coordinated Expansion Planning of Transmission and Distribution
+  Systems*, Zenodo, 2025, doi:10.5281/zenodo.16452440, file `01. 36 Node
+  Test System Input Data.xlsx`.
+- Terms: **CC BY 4.0** (Zenodo record; text in
+  [`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt)).  The workbook is
+  redistributed unchanged; the gtopt case is converted from it.
+- Citation: G. Muñoz-Delgado, J. Contreras, J. M. Arroyo, A. Sánchez de
+  la Nieta and M. Gibescu, "Integrated Transmission and Distribution
+  System Expansion Planning Under Uncertainty," IEEE Trans. Smart Grid
+  12(5), 2021, pp. 4113-4125, doi:10.1109/TSG.2021.3071385, and the
+  dataset above.
+- Attribution: *"36-node test system input data, Chowdhury,
+  Muñoz-Delgado, Alguacil and Contreras, Zenodo
+  doi:10.5281/zenodo.16452440 (CC BY 4.0); converted to gtopt by the
+  gtopt authors."*
+- See [`benchmarks/papers/munoz_delgado_2021_itdep/itdep36/README.md`](benchmarks/papers/munoz_delgado_2021_itdep/itdep36/README.md).

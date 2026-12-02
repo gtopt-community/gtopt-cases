@@ -17,6 +17,19 @@ Each release states the minimum gtopt version its cases need.
 
 ### Added
 
+- **Benchmarks** for the study catalogue of the gtopt 1.3.0 manual:
+  - `benchmarks/distribution/`: a new family, the Baran–Wu 33-bus
+    (`case33bw`) and Mantovani et al. 136-bus (`case136ma`) distribution
+    feeders as LinDistFlow loss-minimum reconfiguration MIPs; recipes
+    only (MATPOWER's case files have no licence), built by
+    `tools/get_case.py fetch` with gtopt's `mpdist2gtopt`;
+  - `benchmarks/papers/munoz_delgado_2021_itdep/itdep36`: the 36-node
+    integrated transmission and distribution expansion system of
+    Muñoz-Delgado et al. (IEEE Trans. Smart Grid, 2021), from the CC BY
+    4.0 Zenodo companion of the authors; the workbook in `source/`, the
+    gtopt case (mixed DC / LinDistFlow MIP, no distributed generation)
+    in `case/`, built with `opendss2gtopt-bench-itdep`.
+  Needs gtopt master of December 2026 or later.
 - **Australia**: `australia/expansion/isp2026_sc_exp_fy28_cheby64`, the
   FY2028 expansion year of the AEMO 2026 ISP Step Change database with
   one typical week per month sampled at 64 Chebyshev nodes (point

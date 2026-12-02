@@ -39,6 +39,7 @@ gtopt-cases/
     ├── unitcommitment_jl/   UnitCommitment.jl fixtures, unit-commitment MIP (ucjl2gtopt)
     ├── nrel/                NREL-118, recipe only (nrel118_to_gtopt)
     ├── sienna/              Sienna PowerSimulations.jl 5-bus systems, recipe only (sienna2gtopt)
+    ├── distribution/        MATPOWER distribution feeders, reconfiguration MIP, recipe only (mpdist2gtopt)
     └── papers/              published case studies, one folder per paper
 ```
 

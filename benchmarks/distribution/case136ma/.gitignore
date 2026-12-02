@@ -1,0 +1,4 @@
+# MATPOWER data are not redistributed: tools/get_case.py fetch case136ma
+# runs mpdist2gtopt, which downloads them, and writes case/.
+case/
+source/
