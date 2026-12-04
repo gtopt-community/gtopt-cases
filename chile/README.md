@@ -1,19 +1,26 @@
-# <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> Chile — Sistema Eléctrico Nacional (SEN)
+# <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> Chile — SEN and the Aysén medium-size system (SEA)
 
 > [!WARNING]
 > Provided **AS IS**, not validated by the publishers, who keep all
 > rights over the data.  See the [disclaimer](../DISCLAIMER.md).
 
-Cases of the Chilean national power system built from data published by
-the **[Coordinador Eléctrico Nacional (CEN)](https://www.coordinador.cl)**, the independent system
-operator.
+Two Chilean power systems:
 
-| Application | Folder | CEN source | Converter |
+- the **national system (SEN)**, built from data published by the
+  **[Coordinador Eléctrico Nacional (CEN)](https://www.coordinador.cl)**,
+  the independent system operator;
+- the **Sistema Mediano de Aysén (SEA)**, a hybrid transmission +
+  distribution case rebuilt from public SEC, CNE and Ministerio de
+  Energía data, with the backbone in DC, every feeder in LinDistFlow
+  and an AC check of the dispatch ([distribution/](distribution/README.md)).
+
+| Application | Folder | Source | Converter |
 |---|---|---|---|
 | Daily scheduling | [daily_scheduling/](daily_scheduling/README.md) | CEN daily operation programme (PCP), daily PLEXOS model | `plexos2gtopt` |
 | Medium / long term | [medium_long_term/](medium_long_term/README.md) (`plp_2y`, `plp_5y`, `plp_23y`) | PLP — *Programa de Largo Plazo*, hydrothermal SDDP | `plp2gtopt` |
 | Transmission planning | [transmission_planning/](transmission_planning/README.md) (`plp_pet27`: `e01`–`e03`, `e0N_sens`) | PLP-PET27 — Proceso de Planificación de la Transmisión 2027 (PLP bases of the PET 2027 Diagnóstico) | `plp2gtopt` |
 | Expansion | [expansion/](expansion/README.md) | — | — |
+| Transmission + distribution (SEA, Aysén) | [distribution/](distribution/README.md) (`aysen_sea`, ships with gtopt ≥ 1.3.0) | SEC transformer layer, CNE Sistemas Medianos, Energía Abierta | `gridrecon2gtopt` |
 
 ## Getting the data
 
@@ -41,6 +48,9 @@ are fetched from there with `tools/get_case.py fetch <case>` (see
   * CEN transmission planning (PET 2027): PLP bases and methodology of
     the Diagnóstico annexes,
     <https://www.coordinador.cl/desarrollo/documentos/desarrollo-de-la-transmision/propuesta-de-expansion-de-transmision-del-sen-2027/diagnostico-2027/anexos-diagnostico-2027/>.
+* **Aysén (SEA):** public data of the SEC / Ministerio de Energía, the
+  CNE and OpenStreetMap (ODbL); sources and terms in
+  [distribution/](distribution/README.md).
 * Converter, gtopt revision, flags and file hashes per case:
   [`catalog.json`](../catalog.json).
 

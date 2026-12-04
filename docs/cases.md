@@ -197,6 +197,23 @@ CS_I, plus the same cut of the entry-year sensitivity (`_sens`), stored as
 
 See [chile/transmission_planning/plp_pet27/README.md](../chile/transmission_planning/plp_pet27/README.md).
 
+## <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> Chile: transmission + distribution — Sistema Mediano de Aysén (SEA)
+
+Chile's second system: the Aysén medium-size system rebuilt from public
+SEC, CNE and Ministerio de Energía data with `gridrecon2gtopt`.  The
+backbone runs in DC, every medium-voltage feeder in LinDistFlow, and a
+Newton AC power flow checks the dispatch.  The case ships with gtopt
+1.3.0 (`cases/aysen_sea`); three files give the same system under three
+network models.
+
+| Case | Source | Case | Buses | LP rows | Resources |
+|---|---|---|---:|---:|---|
+| [aysen_sea](../chile/distribution/README.md) (mixed) | SEC transformer layer, CNE Sistemas Medianos, Energía Abierta, OSM | 2024, 22 representative blocks | 2,891 | about 950,000 | medium |
+| aysen_sea `ldf` (all LinDistFlow) | same | same | 2,891 | about 950,000 | medium |
+| aysen_sea `dc_equiv` (DC, feeder equivalents) | same | same | 23 | small | small |
+
+See [chile/distribution/README.md](../chile/distribution/README.md).
+
 ## <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> Guatemala
 
 | Case | Application | Buses | Blocks | LP rows | Resources |
@@ -300,6 +317,7 @@ No case yet; see [chile/expansion/README.md](../chile/expansion/README.md).
 |---|---|---|---:|---:|---:|
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [Australia](../australia/README.md) | NEM | AEMO (Australian Energy Market Operator), 2026 ISP | 1 weekly dispatch (production cost) | — | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/README.md) | SEN | CEN (Coordinador Eléctrico Nacional) | 14 | 3 + 6 PLP-PET27 (transmission planning) | — |
+| <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/distribution/README.md) | SEA (Aysén) | SEC, CNE (public data, reconstructed) | — | 1 transmission + distribution year (3 network variants) | — |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [Guatemala](../guatemala/README.md) | SNI | AMM (Administrador del Mercado Mayorista), EOR (Ente Operador Regional) | 2 | 6 SDDP + 6 snapshots | — |
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [Ireland](../ireland/README.md) | SEM | SEM Committee (CRU, Utility Regulator); not redistributed, fetched on demand | 1 weekly unit commitment | — | — |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [Peru](../peru/README.md) | SEIN | COES (Comité de Operación Económica del Sistema Interconectado Nacional) | — | 4 SDDP | — |

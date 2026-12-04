@@ -2,8 +2,9 @@
 
 **Real power-system cases, ready to run with
 [gtopt](https://github.com/gtopt-community/gtopt).**  From a one-hour DC
-OPF to a 23-year hydrothermal SDDP and the transmission planning bases of
-the Chilean system operator, built from data published by system operators
+OPF to a 23-year hydrothermal SDDP, the transmission planning bases of
+the Chilean system operator and a transmission + distribution model of
+the Aysén medium-size system, built from data published by system operators
 and research groups, plus standard benchmark systems.  Needs gtopt
 **1.1.0 or later**
 ([releases](https://github.com/gtopt-community/gtopt/releases)).
@@ -24,8 +25,9 @@ and research groups, plus standard benchmark systems.  Needs gtopt
 
 - **[Real systems](#countries)** from six countries (Australia, Chile,
   Guatemala, Ireland, Peru, Poland): unit commitment and dispatch,
-  hydrothermal SDDP, transmission planning bases and DC OPF, built from
-  data published by system operators and regulators.
+  hydrothermal SDDP, transmission planning bases, DC OPF and a hybrid
+  transmission + distribution system (Aysén, Chile), built from data
+  published by system operators and regulators.
 - **[Benchmark cases](#benchmark-cases)**: standard test systems (IEEE /
   PGLib-OPF), example systems of other tools (UnitCommitment.jl, NREL
   Sienna, NREL-118) and published case studies (clustered unit
@@ -46,6 +48,7 @@ flow.
 |---|---|---|
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [**Australia**](australia/README.md) | NEM · AEMO | 4 weekly dispatches, one per season of 2027 (PLEXOS ISP 2026, Step Change) |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [**Chile**](chile/README.md) | SEN · CEN | 14 daily operation programmes, each scheduling one week: unit commitment (PLEXOS)<br>14 more PCP days as source only (4 bundles here, 10 fetched on demand)<br>3 SDDP of 2, 5 and 23 years (PLP), with the Laja and Maule irrigation agreements<br>6 SDDP of the PLP-PET27 transmission planning process (PLP) |
+| <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [**Chile**](chile/distribution/README.md) | SEA (Aysén) · SEC, CNE | Hybrid transmission + distribution system: DC backbone, 12 LinDistFlow feeders (2,891 buses), AC check of the dispatch; ships with gtopt 1.3.0 |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [**Guatemala**](guatemala/README.md) | SNI · AMM, EOR | 2 daily/weekly dispatches (NCP)<br>6 annual SDDP programmes · 6 PSS®E snapshots |
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [**Ireland**](ireland/README.md) | SEM · SEM Committee (CRU, UR) | 4 weekly unit commitments, one per season of 2025 (PLEXOS), 116 units, 58–69 with commitment; recipe only, fetched and converted on demand |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [**Peru**](peru/README.md) | SEIN · COES | 4 annual SDDP cases (2026-2029 reserve-margin study) |

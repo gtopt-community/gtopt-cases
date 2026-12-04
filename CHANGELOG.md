@@ -17,6 +17,12 @@ Each release states the minimum gtopt version its cases need.
 
 ### Added
 
+- **Chile: the Aysén medium-size system (SEA)**, a second Chilean
+  system next to the SEN: a hybrid transmission + distribution case
+  (DC backbone, LinDistFlow feeders, AC check) rebuilt from public SEC,
+  CNE and Ministerio de Energía data.  It ships with gtopt 1.3.0
+  (`cases/aysen_sea`); `chile/distribution/` describes it and how to run
+  it.
 - **Benchmarks** for the study catalogue of the gtopt 1.3.0 manual:
   - `benchmarks/distribution/`: a new family, the Baran–Wu 33-bus
     (`case33bw`) and Mantovani et al. 136-bus (`case136ma`) distribution
