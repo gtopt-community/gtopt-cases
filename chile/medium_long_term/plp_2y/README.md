@@ -26,8 +26,8 @@ irrigation agreements (`plplajam.dat`, `plpmaulen.dat`).
 ## Files
 
 - `source/` — the PLP input files as used by the CEN (`plp*.dat`,
-  `indhor.csv`, `centipo.csv`; xz-compressed, `plp2gtopt` reads them
-  directly) and `run_plp_cen65_*.sh`, the environment flags of the PLP
+  `indhor.csv`, `centipo.csv`; compressed as `.dat.xz` / `.csv.zst`,
+  `plp2gtopt` reads them directly) and `run_plp_cen65_*.sh`, the environment flags of the PLP
   run.
 - `case/` — `gtopt_case_2y.json`, per-class Parquet inputs, `apertures/`,
   `boundary_cuts.csv`, `solvers/` (parameter files, comments removed) and

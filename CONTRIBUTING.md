@@ -34,6 +34,8 @@ profiles and instructions.  It never holds results.
 - [ ] `source/` files are unmodified except for compression: every file
       fits the size rules of `tools/check_repo.sh` (≤ 10 MB per file,
       `xz -6`, or split into `<name>.<N>.xz` parts; tracked tree ≤ 400 MB).
+      CSV files follow the compressed-CSV rule below (`.csv.zst`, never
+      `.csv.xz`).
 - [ ] Every `source/` file is listed in `catalog.json` with its `sha256`
       and `bytes` (`check_repo.sh` verifies both).
 - [ ] No absolute home paths in text files.
@@ -57,7 +59,34 @@ It rejects:
 - results, logs and caches (`results/`, `output/`, `logs/`, `*.log`,
   `*.sol`, `__pycache__`): the repository publishes inputs only;
 - absolute home paths (`/home/...`, Windows user folders) in text files;
+- a CSV that breaks the compressed-CSV rule (next section);
 - a tracked tree larger than 400 MB.
+
+## Compressed CSV files
+
+Committed CSV files follow the same size rule as the gtopt repository
+(gtopt `docs/input-data.md`, "Compressed CSV files"):
+
+| Raw size | Stored as |
+|----------|-----------|
+| < 4 KiB (4096 bytes) | plain `<name>.csv` (readable in diffs and on GitHub) |
+| >= 4 KiB | `<name>.csv.zst`, zstd level 19, default window |
+
+`.csv.gz`, `.csv.xz`, `.csv.bz2` and `.csv.lz4` are never committed (one
+codec for every CSV; zstd decodes about 3x faster than xz and Arrow
+streams it).  Other files keep `xz -6` (`.dat.xz`, PLEXOS `*.zip.xz`, ...).
+`tools/check_committed_csv.py` (a copy of the gtopt tool, run by
+`check_repo.sh`) checks the rule; `--fix` applies it with `git rm` /
+`git add`, `--stats` prints the counts.  A symlinked CSV follows its
+target and carries the target's suffix.  Exceptions go in
+`tools/csv_uncompressed_allow.txt`, one `<path or glob> | <reason>` per
+line.  After `--fix`, update the `sha256` / `bytes` of the renamed files
+in `catalog.json` (and any sha256 manifest listing them).
+
+Released gtopt 1.1 to 1.3 read `.csv.zst` source files in `plp2gtopt` and
+`sddp2gtopt`, but read the boundary cuts of a case (`boundary_cuts.csv`)
+and the AEMO ISP trace CSVs of `plexos2gtopt` only as plain files; those
+stay plain (allow list) until a gtopt release reads them compressed.
 
 When a case is updated, its files are replaced in place rather than added
 as a new copy next to the old one.  Pull requests are squash-merged.

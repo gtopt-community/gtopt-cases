@@ -28,7 +28,8 @@ NC_VI) and what the base does not contain (investment costs, candidates):
 ## Files
 
 - `source/` — the PLP input files as published by the CEN (`plp*.dat`,
-  `indhor.csv`, `mantlin.csv`, `run_plp_plani.sh`), xz-compressed;
+  `indhor.csv`, `mantlin.csv`, `run_plp_plani.sh`), compressed (CSV
+  files `.csv.zst`, the others `.xz`);
   `plpaflce.dat` is split into 4 parts (`plpaflce.dat.1.xz` …
   `.4.xz`).  `plp2gtopt` reads both forms directly.  The IPLP workbook
   (`.xlsm`) is not included.

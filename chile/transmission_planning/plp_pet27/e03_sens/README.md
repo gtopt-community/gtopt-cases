@@ -24,7 +24,7 @@ hydrology 1, no apertures).  Context and the other set-ups:
 ## Files
 
 - `source/` — **only the files that differ** from `PET27_E03_CS_I_v4_d`
-  (`mantlin.csv`), xz-compressed.
+  (`mantlin.csv`, stored as `mantlin.csv.zst`).
   The other inputs are those of [`../e03/source`](../e03/source).
 - `case/` — `pet27_e03_cs_i_sens_1y.json`, per-class Parquet inputs, `boundary_cuts.csv`
   and `solvers/`.  Files identical to

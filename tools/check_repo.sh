@@ -13,6 +13,9 @@
 #     tracked source/ file is missing from the catalog (NOTICE.md excepted;
 #     a catalogued sha256 manifest with a "manifest" directory covers the
 #     files it lists; cases with "redistributed": false have no source/);
+#   * committed CSVs: raw >= 4 KiB stored as <name>.csv.zst (zstd -19),
+#     smaller ones plain; no .csv.xz/.gz/.bz2/.lz4 (tools/check_committed_csv.py,
+#     CONTRIBUTING.md "Compressed CSV files");
 #   * the whole tracked tree stays under MAX_TREE_MB (default 400 MB).
 set -euo pipefail
 
@@ -98,6 +101,19 @@ for b in bad:
     print(f"error: {b}", file=sys.stderr)
 sys.exit(1 if bad else 0)
 PY
+
+# committed CSV format: >= 4 KiB raw -> .csv.zst, smaller plain, one codec
+if [[ "$mode" == "staged" ]]; then
+  csvs=()
+  for f in "${files[@]}"; do
+    case "$f" in *.csv|*.csv.zst|*.csv.gz|*.csv.xz|*.csv.bz2|*.csv.lz4) csvs+=("$f") ;; esac
+  done
+  if (( ${#csvs[@]} )); then
+    python3 tools/check_committed_csv.py -- "${csvs[@]}" || fail=1
+  fi
+else
+  python3 tools/check_committed_csv.py || fail=1
+fi
 
 if [[ "$mode" == "tree" ]]; then
   total=$(git ls-files -z | xargs -0 stat -c %s -- 2>/dev/null | awk '{s+=$1} END {print int(s/1024/1024)}')

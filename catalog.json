@@ -2590,9 +2590,9 @@
       "source": {
         "files": [
           {
-            "path": "source/indhor.csv.xz",
-            "sha256": "7b1e40eda6faa2ca18d62f075689417c5fcf0e594efd48b2e3c7389beece87cd",
-            "bytes": 147804
+            "path": "source/indhor.csv.zst",
+            "sha256": "c4fc50517c20da6f045c905203275a87363352723de3f5c1f00285cf10432f5e",
+            "bytes": 206718
           },
           {
             "path": "source/plpaflce.dat.1.xz",
@@ -2867,14 +2867,14 @@
       "source": {
         "files": [
           {
-            "path": "source/indhor.csv.xz",
-            "sha256": "45bb437d60373daf0648ee9620657dd0f3302a45cc6a33ed522531fb74e03566",
-            "bytes": 139424
+            "path": "source/indhor.csv.zst",
+            "sha256": "ea893feba34bcf32717a69c7dd270eab47ee51e29d1a474671d7e6298e945ead",
+            "bytes": 165694
           },
           {
-            "path": "source/mantlin.csv.xz",
-            "sha256": "f5d7461505793f1f85bbc25c0874a23460114c433e4b077b8a907d3dd4124db5",
-            "bytes": 6852
+            "path": "source/mantlin.csv.zst",
+            "sha256": "33250eb90b13472eea8e0d4c8972f64c03e279761df80f1d3c08971c7fbb432d",
+            "bytes": 7193
           },
           {
             "path": "source/plpaflce.dat.1.xz",
@@ -3130,14 +3130,14 @@
       "source": {
         "files": [
           {
-            "path": "source/indhor.csv.xz",
-            "sha256": "84b30fc996543c4bca95fce1089351b60e391fd900cf6f3e3ed87ef1e20a4c1d",
-            "bytes": 138380
+            "path": "source/indhor.csv.zst",
+            "sha256": "05827a4143777bebc64da7d8f16001a1acd77dc123d21ad9c3661db51ff9acef",
+            "bytes": 165672
           },
           {
-            "path": "source/mantlin.csv.xz",
-            "sha256": "f5d7461505793f1f85bbc25c0874a23460114c433e4b077b8a907d3dd4124db5",
-            "bytes": 6852
+            "path": "source/mantlin.csv.zst",
+            "sha256": "33250eb90b13472eea8e0d4c8972f64c03e279761df80f1d3c08971c7fbb432d",
+            "bytes": 7193
           },
           {
             "path": "source/plpaflce.dat.1.xz",
@@ -3393,14 +3393,14 @@
       "source": {
         "files": [
           {
-            "path": "source/indhor.csv.xz",
-            "sha256": "b9329942402e63b631829abd06e1f073c6846ec2386b31e850b6a7101dd80f01",
-            "bytes": 136232
+            "path": "source/indhor.csv.zst",
+            "sha256": "6d5e76eaf23fcf2506c7657e4d1b935a60a8383c63cb7a8c8e135fced12ebe67",
+            "bytes": 167466
           },
           {
-            "path": "source/mantlin.csv.xz",
-            "sha256": "f5d7461505793f1f85bbc25c0874a23460114c433e4b077b8a907d3dd4124db5",
-            "bytes": 6852
+            "path": "source/mantlin.csv.zst",
+            "sha256": "33250eb90b13472eea8e0d4c8972f64c03e279761df80f1d3c08971c7fbb432d",
+            "bytes": 7193
           },
           {
             "path": "source/plpaflce.dat.1.xz",
@@ -3656,9 +3656,9 @@
       "source": {
         "files": [
           {
-            "path": "../e01/source/indhor.csv.xz",
-            "sha256": "45bb437d60373daf0648ee9620657dd0f3302a45cc6a33ed522531fb74e03566",
-            "bytes": 139424
+            "path": "../e01/source/indhor.csv.zst",
+            "sha256": "ea893feba34bcf32717a69c7dd270eab47ee51e29d1a474671d7e6298e945ead",
+            "bytes": 165694
           },
           {
             "path": "../e01/source/plpaflce.dat.1.xz",
@@ -3821,9 +3821,9 @@
             "bytes": 640
           },
           {
-            "path": "source/mantlin.csv.xz",
-            "sha256": "2c01836d7dae657f7068e7719fc5536db862f93ca412baeddbdb8cfc7008fc27",
-            "bytes": 6640
+            "path": "source/mantlin.csv.zst",
+            "sha256": "e7d5155e71c51b189ad1b0d61062db8c2ebe594b28f1db28fd90e6fe383da9d5",
+            "bytes": 6970
           }
         ],
         "origin": "CEN PET 2027 Diagnóstico, Anexo IV.1 (Base PLP), IPLP case PET27_E01_CS_I_v4_d_sens (energy scenario E01, transmission configuration CS_I with the entry-year sensitivity of the plan of works (sensibilidad año EO): mantlin.csv only); stored as an overlay: the files that differ from PET27_E01_CS_I_v4_d, over ../e01/source",
@@ -3921,9 +3921,9 @@
       "source": {
         "files": [
           {
-            "path": "../e02/source/indhor.csv.xz",
-            "sha256": "84b30fc996543c4bca95fce1089351b60e391fd900cf6f3e3ed87ef1e20a4c1d",
-            "bytes": 138380
+            "path": "../e02/source/indhor.csv.zst",
+            "sha256": "05827a4143777bebc64da7d8f16001a1acd77dc123d21ad9c3661db51ff9acef",
+            "bytes": 165672
           },
           {
             "path": "../e02/source/plpaflce.dat.1.xz",
@@ -4086,9 +4086,9 @@
             "bytes": 640
           },
           {
-            "path": "source/mantlin.csv.xz",
-            "sha256": "2c01836d7dae657f7068e7719fc5536db862f93ca412baeddbdb8cfc7008fc27",
-            "bytes": 6640
+            "path": "source/mantlin.csv.zst",
+            "sha256": "e7d5155e71c51b189ad1b0d61062db8c2ebe594b28f1db28fd90e6fe383da9d5",
+            "bytes": 6970
           }
         ],
         "origin": "CEN PET 2027 Diagnóstico, Anexo IV.1 (Base PLP), IPLP case PET27_E02_CS_I_v4_d_sens (energy scenario E02, transmission configuration CS_I with the entry-year sensitivity of the plan of works (sensibilidad año EO): mantlin.csv only); stored as an overlay: the files that differ from PET27_E02_CS_I_v4_d, over ../e02/source",
@@ -4186,9 +4186,9 @@
       "source": {
         "files": [
           {
-            "path": "../e03/source/indhor.csv.xz",
-            "sha256": "b9329942402e63b631829abd06e1f073c6846ec2386b31e850b6a7101dd80f01",
-            "bytes": 136232
+            "path": "../e03/source/indhor.csv.zst",
+            "sha256": "6d5e76eaf23fcf2506c7657e4d1b935a60a8383c63cb7a8c8e135fced12ebe67",
+            "bytes": 167466
           },
           {
             "path": "../e03/source/plpaflce.dat.1.xz",
@@ -4351,9 +4351,9 @@
             "bytes": 640
           },
           {
-            "path": "source/mantlin.csv.xz",
-            "sha256": "2c01836d7dae657f7068e7719fc5536db862f93ca412baeddbdb8cfc7008fc27",
-            "bytes": 6640
+            "path": "source/mantlin.csv.zst",
+            "sha256": "e7d5155e71c51b189ad1b0d61062db8c2ebe594b28f1db28fd90e6fe383da9d5",
+            "bytes": 6970
           }
         ],
         "origin": "CEN PET 2027 Diagnóstico, Anexo IV.1 (Base PLP), IPLP case PET27_E03_CS_I_v4_d_sens (energy scenario E03, transmission configuration CS_I with the entry-year sensitivity of the plan of works (sensibilidad año EO): mantlin.csv only); stored as an overlay: the files that differ from PET27_E03_CS_I_v4_d, over ../e03/source",
@@ -4451,14 +4451,14 @@
       "source": {
         "files": [
           {
-            "path": "source/centipo.csv.xz",
-            "sha256": "98e0749699868b847aaf43564ddf5764c64eeaf806c53bcf26183ace1f0389a9",
-            "bytes": 7032
+            "path": "source/centipo.csv.zst",
+            "sha256": "df2e8a1209312dceedec0bbb1b2c760e6df497d96c6d44358decc21f82caa39d",
+            "bytes": 7260
           },
           {
-            "path": "source/indhor.csv.xz",
-            "sha256": "3078e60025ab0cac192e4e6e1e6dc9b23cef24d3c4e410cd01ed31ea722fbec9",
-            "bytes": 12832
+            "path": "source/indhor.csv.zst",
+            "sha256": "c211b35933fd0165fd7137a912e148694ee68b15cd54bdcaccb2756abc37dbd4",
+            "bytes": 25647
           },
           {
             "path": "source/plpaflce.dat.xz",
@@ -4696,9 +4696,9 @@
       "source": {
         "files": [
           {
-            "path": "source/indhor.csv.xz",
-            "sha256": "6030e40db1e189c6f689f5c43fbb521fb3922cfd21476f7a9f4087fb7fa7c103",
-            "bytes": 18708
+            "path": "source/indhor.csv.zst",
+            "sha256": "3ddb25f4e60e7e8116515bc6d8eda21d1d784499f86a7d2206528688f9923695",
+            "bytes": 30366
           },
           {
             "path": "source/plpaflce.dat.xz",
@@ -4931,14 +4931,14 @@
       "source": {
         "files": [
           {
-            "path": "source/PRECIOSMEX.csv.xz",
-            "sha256": "a2abd6f260d279bcddde1f1a23a88b93878090d7735ef9db3f221f032ed906a0",
-            "bytes": 2284
+            "path": "source/PRECIOSMEX.csv.zst",
+            "sha256": "2cb9f8ac8b6f6b8639d6526c36f03646bb2313460a34fa2694601f84b9150fe1",
+            "bytes": 2433
           },
           {
-            "path": "source/RESTMEX.csv.xz",
-            "sha256": "fbbcca93614e46609365356fbafb7de80f46a990043b9a5da2d1c9205f1e0e6f",
-            "bytes": 876
+            "path": "source/RESTMEX.csv.zst",
+            "sha256": "7de64042e346bc89f0309fb1bd41622047a0a85e0b75a60934593246edbea576",
+            "bytes": 839
           },
           {
             "path": "source/Volt.dat.xz",
@@ -5006,9 +5006,9 @@
             "bytes": 172
           },
           {
-            "path": "source/inflow.csv.xz",
-            "sha256": "fb1392d7e37497bb0106189547b33c08aa473f9032c63ccc81c46844d457895c",
-            "bytes": 1504
+            "path": "source/inflow.csv.zst",
+            "sha256": "796b2ff9d0c82cd2a8a8d68cdc3ba2ef4b2cd9d4212e8b5a267f4b8277b781b4",
+            "bytes": 1373
           },
           {
             "path": "source/sddp.dat.xz",
@@ -5021,14 +5021,14 @@
             "bytes": 108
           },
           {
-            "path": "source/volfincp.csv.xz",
-            "sha256": "43b950ae829fcb431be554b475386729c528df0a730d923dd2d9bd30936b51e2",
-            "bytes": 11780
+            "path": "source/volfincp.csv.zst",
+            "sha256": "b0a4d06bcc9a94990d73d0e36acc98f32d2bab9dbed5b8df99378c9a3f7b41e2",
+            "bytes": 10682
           },
           {
-            "path": "source/watervcp.csv.xz",
-            "sha256": "cd5417d78257fbb86e0787e6961b928e68320e36f93f512270ad204521657ec5",
-            "bytes": 5732
+            "path": "source/watervcp.csv.zst",
+            "sha256": "d071b3e6276ece91395979d64e75177cded1aeb72d92158ee8e34aabd85ce640",
+            "bytes": 5473
           }
         ],
         "origin": "AMM PSR NCP daily program PDD_22JUN2026_V5.29.b.rar (not redistributed)",

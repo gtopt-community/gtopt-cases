@@ -12,7 +12,7 @@
 | Units | 229 generators, 0 batteries |
 | LP (`--lp-only`) | 192,056 rows, 302,762 cols, 605,654 nnz (gtopt development revision `18548ca102a8`, local build) |
 | Method / profile | monolithic, no profile (self-contained JSON) |
-| Source | `source/PRECIOSMEX.csv.xz`, `source/RESTMEX.csv.xz`, `source/Volt.dat.xz`, `source/ccombuGU.dat.xz`, `source/cgndgu.dat.xz`, `source/chidroGU.dat.xz`, `source/commith.dat.xz`, `source/cpdexbus.dat.xz`, `source/cpgndgu.dat.xz`, `source/cprmxhgu_u.dat.xz`, `source/cprmxtgu_u.dat.xz`, `source/ctermigu.dat.xz`, `source/dbus.dat.xz`, `source/dcirc.dat.xz`, `source/gndsitegu.dat.xz`, `source/inflow.csv.xz`, `source/sddp.dat.xz`, `source/sistem.dat.xz`, `source/volfincp.csv.xz`, `source/watervcp.csv.xz` |
+| Source | `source/PRECIOSMEX.csv.zst`, `source/RESTMEX.csv.zst`, `source/Volt.dat.xz`, `source/ccombuGU.dat.xz`, `source/cgndgu.dat.xz`, `source/chidroGU.dat.xz`, `source/commith.dat.xz`, `source/cpdexbus.dat.xz`, `source/cpgndgu.dat.xz`, `source/cprmxhgu_u.dat.xz`, `source/cprmxtgu_u.dat.xz`, `source/ctermigu.dat.xz`, `source/dbus.dat.xz`, `source/dcirc.dat.xz`, `source/gndsitegu.dat.xz`, `source/inflow.csv.zst`, `source/sddp.dat.xz`, `source/sistem.dat.xz`, `source/volfincp.csv.zst`, `source/watervcp.csv.zst` |
 | Origin | AMM PSR NCP daily program PDD_22JUN2026_V5.29.b.rar (not redistributed) |
 | Converter | `sddp2gtopt` from gtopt commit `5a4fd2ef8` (no-offer import rule) or later |
 | Flags | none |

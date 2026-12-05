@@ -10,8 +10,8 @@ This directory holds third-party data used by
   - Ente Operador Regional (EOR), <https://www.enteoperador.org>
 - **Licence:** No licence stated by the publisher.  This repository grants
   no licence over these files; all rights remain with the rights holder(s).
-- **Modifications:** redistributed as published, unmodified except xz
-  compression; only the files of the published archive that the gtopt
+- **Modifications:** redistributed as published, unmodified except
+  compression (xz; CSV files zstd); only the files of the published archive that the gtopt
   converter reads are included.  File hashes (sha256) and sizes are in
   [`catalog.json`](../../../../catalog.json).
 - **No affiliation:** the gtopt project is not affiliated with or endorsed

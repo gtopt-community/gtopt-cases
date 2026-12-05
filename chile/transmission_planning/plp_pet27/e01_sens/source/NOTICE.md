@@ -13,8 +13,8 @@ This directory holds third-party data used by
   - Coordinador Eléctrico Nacional (CEN), <https://www.coordinador.cl>
 - **Licence:** No licence stated by the publisher.  This repository grants
   no licence over these files; all rights remain with the rights holder(s).
-- **Modifications:** redistributed as published, unmodified except xz
-  compression (the IPLP workbook `.xlsm` is not included) and splitting of large files into numbered `.<N>.xz` parts.
+- **Modifications:** redistributed as published, unmodified except
+  compression (xz; CSV files zstd) (the IPLP workbook `.xlsm` is not included) and splitting of large files into numbered `.<N>.xz` parts.
   File hashes (sha256) and sizes are in
   [`catalog.json`](../../../../../catalog.json).
 - **No affiliation:** the gtopt project is not affiliated with or endorsed

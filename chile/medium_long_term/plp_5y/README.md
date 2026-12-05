@@ -25,7 +25,8 @@ blocks per stage).  Mid-horizon companion of [plp_2y](../plp_2y).
 ## Files
 
 - `source/` — the PLP input files as used by the CEN (`plp*.dat`,
-  `indhor.csv`; xz-compressed, `plp2gtopt` reads them directly).
+  `indhor.csv`; compressed as `.dat.xz` / `.csv.zst`, `plp2gtopt` reads
+  them directly).
 - `case/` — `gtopt_case_5y.json`, per-class Parquet inputs, `apertures/`,
   `boundary_cuts.csv`, `solvers/` (parameter files, comments removed) and
   `plp2gtopt_state.json` (exact converter invocation and options).

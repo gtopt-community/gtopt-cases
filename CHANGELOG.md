@@ -15,6 +15,18 @@ Each release states the minimum gtopt version its cases need.
 
 ## [Unreleased]
 
+### Changed
+
+- **Committed CSV files of 4 KiB or more are `.csv.zst`** (zstd -19),
+  smaller ones plain; `.csv.xz` / `.gz` / `.bz2` / `.lz4` are no longer
+  committed.  The 18 `.csv.xz` sources of the Chilean PLP cases and the
+  Guatemala `ncp_pdd` case are now `.csv.zst` (catalog hashes updated;
+  cases unchanged).  The `boundary_cuts.csv` of the PLP cases and the
+  large Australia trace CSVs stay plain while released gtopt reads them
+  only uncompressed (`tools/csv_uncompressed_allow.txt`).
+  `tools/check_committed_csv.py`, run by `tools/check_repo.sh`, guards the
+  rule (CONTRIBUTING.md, "Compressed CSV files").
+
 ### Added
 
 - **Chile: the Aysén medium-size system (SEA)**, a second Chilean

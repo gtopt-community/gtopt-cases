@@ -1,0 +1,20 @@
+# Allowlist of tools/check_committed_csv.py: committed CSV files exempt
+# from the size rule (>= 4 KiB stored as .csv.zst, smaller ones plain;
+# CONTRIBUTING.md, "Compressed CSV files").  One entry per line:
+#
+#   <path or glob, relative to the checkout> | <reason>
+#
+# `*` also matches `/`.  An entry needs a reason; a full-tree run fails on
+# an entry that matches no tracked CSV (delete it when the file goes).
+# Valid reasons: the bytes must stay as they are, or the file is
+# documentation read in the browser.  Never "too much work".
+
+# Boundary cuts of the PLP cases: released gtopt <= 1.3 reads only a plain
+# boundary_cuts.csv (the .csv.zst fallback is on gtopt master).
+chile/medium_long_term/*/case/boundary_cuts.csv | released gtopt ≤ 1.3 reads only plain; drop after the release with #841
+chile/transmission_planning/plp_pet27/*/case/boundary_cuts.csv | released gtopt ≤ 1.3 reads only plain; drop after the release with #841
+
+# AEMO ISP traces of the Australia cases: released plexos2gtopt <= 1.3 reads
+# only plain trace CSVs (also pinned by the traces.sha256 manifests).
+australia/*/source/traces/hydro/MaxEnergyYear_RefYear5000_Flat.csv | released gtopt ≤ 1.3 reads only plain; drop after the release with #848
+australia/*/source/traces/timeslice/timeslice_RefYear5000.csv | released gtopt ≤ 1.3 reads only plain; drop after the release with #848

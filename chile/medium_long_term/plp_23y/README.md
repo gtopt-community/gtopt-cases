@@ -26,9 +26,9 @@ committed case, `cen_long_term_1y`, is its **first year**; the full
 ## Files
 
 - `source/` — the PLP input files as used by the CEN (`plp*.dat`,
-  `indhor.csv`), xz-compressed; `plpaflce.dat` is split into 12 parts
-  (`plpaflce.dat.1.xz` … `.12.xz`).  `plp2gtopt` reads both forms
-  directly.
+  `indhor.csv`), compressed (`.dat.xz`, `indhor.csv.zst`); `plpaflce.dat`
+  is split into 12 parts (`plpaflce.dat.1.xz` … `.12.xz`).  `plp2gtopt`
+  reads these forms directly.
 - `case/` — `cen_long_term_1y.json`, per-class Parquet inputs,
   `boundary_cuts.csv`, `solvers/` (parameter files, comments removed) and
   `plp2gtopt_state.json` (exact converter invocation and options).
