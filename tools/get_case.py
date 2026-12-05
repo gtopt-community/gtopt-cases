@@ -55,8 +55,25 @@ from typing import Any
 
 REPO = Path(__file__).resolve().parent.parent
 CACHE = Path(os.environ.get("GTOPT_CASES_CACHE", "~/.cache/gtopt-cases")).expanduser()
-DROP = {"README.md", "logs", "plexos2gtopt_state.json", "plp2gtopt_state.json"}
-SIDE = (".provenance.json", "_state.json", "_report.json", ".plexos_model.json")
+# converter side files, never published: gtopt >= 1.3 writes the case
+# credential, the boundary-cut manifest and SHA256SUMS of the raw output
+DROP = {
+    "README.md",
+    "logs",
+    "plexos2gtopt_state.json",
+    "plp2gtopt_state.json",
+    "gtopt_case.cred.json",
+    "boundary_cuts.csv.manifest.json",
+    "SHA256SUMS",
+}
+SIDE = (
+    ".provenance.json",
+    "_state.json",
+    "_report.json",
+    ".plexos_model.json",
+    ".cred.json",
+    ".manifest.json",
+)
 OUTPUT_ONLY = {"output_compression", "output_format", "write_out"}
 
 
