@@ -1,0 +1,10 @@
+# -*- mode: ampl; -*-
+# COLBUN agreement floor (plpminembh, 2025 Maule savings agreement),
+# volume-linked and deliverable from any reachable state in the
+# driest hydrology (tools/cl_colbun_floor.py --mode state): HARD
+param colbun_floor_a[month] = [0, 0, 0, 0, 0, 0, 0.01154966919, 0, 0, 0, 0, 0];
+param colbun_floor_c0[month] = [0, 0, 0, 0, 0, 0, 0.01154966919, 0, 0, 0, 0, 0];  # CL_CIPRESES
+param colbun_floor_c1[month] = [0, 0, 0, 0, 0, 0, 0.01154966919, 0, 0, 0, 0, 0];  # CL_PEHUENCHE
+param colbun_floor_b[month] = [1048.0771, 1048.0771, 1048.0771, 0, 0, 0, 566.820762, 796.0364, 996.1999, 1013.1914, 1047.9422, 1047.9422];
+constraint cl_colbun_floor "COLBUN agreement floor, state-linked" scope stage:
+  reservoir('CL_COLBUN').efin - colbun_floor_a * reservoir('CL_COLBUN').eini - colbun_floor_c0 * reservoir('CL_CIPRESES').eini - colbun_floor_c1 * reservoir('CL_PEHUENCHE').eini >= colbun_floor_b;

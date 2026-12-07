@@ -4902,6 +4902,67 @@
       "collection": "countries"
     },
     {
+      "id": "chile/medium_long_term/sen_2026",
+      "path": "chile/medium_long_term/sen_2026",
+      "date": "2026 (12 monthly stages)",
+      "country": "chile",
+      "application": "medium_long_term",
+      "method": "cascade",
+      "case_json": "case/case.json.zst",
+      "profile": null,
+      "size": {
+        "buses": 241,
+        "generators": 1880,
+        "lines": 345,
+        "batteries": 68,
+        "reservoirs": 10,
+        "blocks": 108,
+        "stages": 12,
+        "phases": 12,
+        "scenarios": 16,
+        "horizon_hours": 8760.0
+      },
+      "source": {
+        "files": [],
+        "origin": "Chilean part (CL_ elements) of interconnections/chile_bolivia/clbo_S0_g650, itself built from the CEN PLP medium-term input set of chile/medium_long_term/plp_5y/source (network, units, inflows, boundary cuts) mapped to 2026; every BO_ (Bolivian) element and input removed",
+        "publisher": "CEN (Coordinador Eléctrico Nacional)",
+        "url": "https://www.coordinador.cl"
+      },
+      "converter": {
+        "tool": "derived from interconnections/chile_bolivia/clbo_S0_g650 (BO_ elements dropped with json/pyarrow/csv; script not published)",
+        "flags": [],
+        "note": "drops the BO_ elements and their Parquet tables, user-constraint files, variable scales and cascade-map rows; keeps names, uids, calendar, hydrologies and the PLP boundary cuts (CL reservoirs only) unchanged; CPLEX/Gurobi/MindOpt parameter files removed"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/chile/medium_long_term/sen_2026/output && cd ~/gtopt-cases-out/chile/medium_long_term/sen_2026/output && gtopt \"$REPO/chile/medium_long_term/sen_2026/case/case.json.zst\" --set input_directory=\"$REPO/chile/medium_long_term/sen_2026/case\" -d . --solver highs",
+        "output": "~/gtopt-cases-out/chile/medium_long_term/sen_2026",
+        "resources": {
+          "class": "large",
+          "guide": "SDDP cascade (4 levels) over 16 scenes x 12 phases; plan for 8+ cores and 16+ GB RAM"
+        }
+      },
+      "rights_holders": [
+        {
+          "name": "Coordinador Eléctrico Nacional (CEN)",
+          "url": "https://www.coordinador.cl"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Coordinador Eléctrico Nacional (CEN)"
+        ],
+        "licence": "no licence stated by the publisher",
+        "attribution": "Source: Coordinador Eléctrico Nacional (CEN), Programa de Operación, PLP model bases; converted to gtopt by the gtopt authors.",
+        "modified": "derived: Chilean part of interconnections/chile_bolivia/clbo_S0_g650 (PLP data converted by gtopt plp2gtopt, mapped to 2026), Bolivian elements removed",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "SEN alone of the Chile - Bolivia study (Chile-alone reference of interconnections/chile_bolivia); 16 equiprobable hydrologies (historical years 1969-2021), 16 apertures per phase; cascade L0_zones -> L1_r03 -> L2_full_u1 -> L3_full (losses); boundary cuts via system.future_cost_array (1666 PLP cuts)."
+      ],
+      "collection": "countries"
+    },
+    {
       "id": "guatemala/daily_scheduling/ncp_pdd_2026-06-22",
       "path": "guatemala/daily_scheduling/ncp_pdd_2026-06-22",
       "date": "2026-06-22",

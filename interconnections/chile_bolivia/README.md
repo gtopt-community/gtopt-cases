@@ -23,6 +23,12 @@ weekly inflow history paired with the Chilean hydrologies; see
 | [`clbo_S0_g650/`](clbo_S0_g650/) | no link (both systems isolated, same calendar) |
 | [`clbo_S2_A2_150_g650/`](clbo_S2_A2_150_g650/) | Litio (BO, 230 kV) – Conchi (CL, 220 kV), 150 MW AC line with losses (Litio – Nueva Cerro Pabellón of the catalogue) |
 
+The Chilean SEN alone (the `CL_` part of `clbo_S0_g650`, every `BO_`
+element removed; same names, uids, calendar, hydrologies and boundary
+cuts) is published as
+[`chile/medium_long_term/sen_2026`](../../chile/medium_long_term/sen_2026/README.md):
+the Chile-alone reference of this study.
+
 The files the two variants share are symlinks into `clbo_S0_g650/`.
 Run a variant from its folder:
 

@@ -36,6 +36,11 @@ Each release states the minimum gtopt version its cases need.
   Transmisión 2015-2029*, scenario 12.  The SDDP database is not hosted
   publicly by the UPME and is not redistributed (file names and sha256 in
   `source_manifest.json`); only the gtopt case is published.
+- **Chile: `chile/medium_long_term/sen_2026`**, the SEN alone of the
+  Chile – Bolivia study: `interconnections/chile_bolivia/clbo_S0_g650`
+  with every Bolivian element removed (2026, 12 monthly stages × 9
+  blocks, 16 hydrologies, SDDP cascade, PLP boundary cuts).  Linked from
+  `interconnections/chile_bolivia/README.md` as the Chile-alone reference.
 - **Chile: the Aysén medium-size system (SEA)**, a second Chilean
   system next to the SEN: a hybrid transmission + distribution case
   (DC backbone, LinDistFlow feeders, AC check) rebuilt from public SEC,

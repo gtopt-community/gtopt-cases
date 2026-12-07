@@ -83,6 +83,7 @@ Counts of the gtopt elements in each case (from its `case/` JSON).  Blocks × st
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [medium_long_term/plp_23y](../chile/medium_long_term/plp_23y) | 339 | 449 | 1,628 | 161 | 10 | 156 | — | 3 | — | 120 | 12 | 1 |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [medium_long_term/plp_2y](../chile/medium_long_term/plp_2y) | 245 | 343 | 1,892 | 137 | 10 | 176 | 112 | 4 | — | 270 | 52 | 4 |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [medium_long_term/plp_5y](../chile/medium_long_term/plp_5y) | 241 | 345 | 1,880 | 139 | 10 | 177 | 68 | 4 | — | 234 | 72 | 4 |
+| <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [medium_long_term/sen_2026](../chile/medium_long_term/sen_2026) | 241 | 345 | 1,880 | 139 | 10 | 177 | 68 | 3 | — | 108 | 12 | 16 |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [transmission_planning/plp_pet27/e01](../chile/transmission_planning/plp_pet27/e01) | 292 | 430 | 933 | 148 | 10 | 173 | 158 | 3 | — | 96 | 12 | 1 |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [transmission_planning/plp_pet27/e02](../chile/transmission_planning/plp_pet27/e02) | 292 | 430 | 965 | 148 | 10 | 173 | 171 | 3 | — | 96 | 12 | 1 |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [transmission_planning/plp_pet27/e03](../chile/transmission_planning/plp_pet27/e03) | 292 | 430 | 988 | 148 | 10 | 173 | 202 | 3 | — | 96 | 12 | 1 |
@@ -194,6 +195,7 @@ are documented as `plp2gtopt` variants in each README.
 | [plp_2y](../chile/medium_long_term/plp_2y) | 52 stages, 68 hydrologies | 52 phases, 4 hydrologies, 20 apertures | 245 | 4,279,344 | large |
 | [plp_5y](../chile/medium_long_term/plp_5y) | 72 stages (~4.5 years), 65 hydrologies | 72 phases, 4 hydrologies, 34 apertures | 241 | 3,593,820 | large |
 | [plp_23y](../chile/medium_long_term/plp_23y) | 276 monthly stages (23 years), 28 hydrologies | first year: 12 phases, 1 hydrology | 339 | 673,493 | large |
+| [sen_2026](../chile/medium_long_term/sen_2026) | `plp_5y` inputs mapped to 2026 (12 monthly stages × 9 blocks); SEN alone of the Chile – Bolivia study | 12 phases, 16 hydrologies, 16 apertures, cascade zones → reduced → full network | 241 | — | large |
 
 See [chile/medium_long_term/README.md](../chile/medium_long_term/README.md).
 
@@ -348,7 +350,7 @@ No case yet; see [chile/expansion/README.md](../chile/expansion/README.md).
 |---|---|---|---:|---:|---:|
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [Australia](../australia/README.md) | NEM | AEMO (Australian Energy Market Operator), 2026 ISP | 1 weekly dispatch (production cost) | — | — |
 | <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [Bolivia](../bolivia/README.md) | SIN | CNDC (Comité Nacional de Despacho de Carga), public statistics; sources not redistributed | — | 1 annual production cost (2025, unit commitment) | — |
-| <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/README.md) | SEN | CEN (Coordinador Eléctrico Nacional) | 14 | 3 + 6 PLP-PET27 (transmission planning) | — |
+| <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/README.md) | SEN | CEN (Coordinador Eléctrico Nacional) | 14 | 4 + 6 PLP-PET27 (transmission planning) | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/distribution/README.md) | SEA (Aysén) | SEC, CNE (public data, reconstructed) | — | 1 transmission + distribution year (3 network variants) | — |
 | <img src="https://flagcdn.com/w40/co.png" width="28" align="absmiddle" alt="🇨🇴"> [Colombia](../colombia/README.md) | SIN | UPME (Unidad de Planeación Minero Energética); SDDP base not public, not redistributed | — | 1 SDDP (16 years, monthly, uninodal) | — |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [Guatemala](../guatemala/README.md) | SNI | AMM (Administrador del Mercado Mayorista), EOR (Ente Operador Regional) | 2 | 6 SDDP + 6 snapshots | — |
