@@ -254,19 +254,42 @@ def download(url: str, dest: Path, sha256: str) -> None:
         sys.exit(f"{dest}: sha256 differs from catalog.json")
 
 
+def file_kind(f: dict[str, Any]) -> str:
+    """How ``fetch`` treats one ``source.files`` entry of a case.
+
+    ``archive``: publisher archive (``archive`` + ``url`` + ``sha256``),
+    cached and extracted; ``manifest``: sha256sum-style file of a pinned
+    upstream (``manifest`` + ``base_url``); ``download``: plain file
+    (``url`` + ``path`` + ``sha256``); ``reference``: anything else, e.g.
+    a ``source_manifest.json`` kept in the case folder that only lists the
+    publisher's files (``url`` there is an index page, not a download).
+    A reference is never downloaded: without a sha256 a download could not
+    be verified.
+    """
+    if "archive" in f:
+        return "archive"
+    if "manifest" in f:
+        return "manifest"
+    if "url" in f and "path" in f and "sha256" in f:
+        return "download"
+    return "reference"
+
+
 def fetch_files(entry: dict[str, Any]) -> None:
-    """Plain files (``url`` + ``path``) and pinned upstream manifests
-    (``manifest``: base URL + sha256sum-style file) into the case dir."""
+    """Plain files (``url`` + ``path`` + ``sha256``) and pinned upstream
+    manifests (``manifest``: base URL + sha256sum-style file) into the case
+    dir; references (no sha256) are skipped, see :func:`file_kind`."""
     case_dir = REPO / entry["path"]
     for f in entry["source"]["files"]:
-        if "manifest" in f:
+        kind = file_kind(f)
+        if kind == "manifest":
             dest = case_dir / f.get("dest", "source")
             for line in (case_dir / f["manifest"]).read_text().splitlines():
                 digest, _, rel = line.partition("  ")
                 name = rel.rsplit("/", 1)[-1] if f.get("flat") else rel
                 url = f"{f['base_url']}/{urllib.parse.quote(rel)}"
                 download(url, dest / name, digest)
-        elif "url" in f and "path" in f:
+        elif kind == "download":
             download(f["url"], case_dir / f["path"], f["sha256"])
 
 
@@ -397,8 +420,17 @@ def cmd_fetch(args: argparse.Namespace) -> Path:
         return cmd_pcp(args)
     if entry["source"].get("fetched_by") == "converter":
         return convert(entry, args)  # the converter downloads + checks them
-    archives = [f for f in entry["source"]["files"] if "archive" in f]
-    if len(archives) < len(entry["source"]["files"]):
+    kinds = [file_kind(f) for f in entry["source"]["files"]]
+    if not args.source and not {"archive", "manifest", "download"} & set(kinds):
+        note = entry["source"].get("redistribution_note", "")
+        sys.exit(
+            f"{args.case}: catalog.json lists no file that fetch can download "
+            f"and verify (sha256).  {note}  Get the publisher's files by hand "
+            "and pass them with --source."
+        )
+    files = entry["source"]["files"]
+    archives = [f for f, k in zip(files, kinds, strict=True) if k == "archive"]
+    if {"manifest", "download"} & set(kinds):
         fetch_files(entry)
     # cases that share the same archives name a common "cache" folder
     key = entry["source"].get("cache") or entry["id"].rsplit("/", 1)[-1]

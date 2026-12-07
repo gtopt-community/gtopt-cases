@@ -99,6 +99,8 @@ need the gtopt Contributor License Agreement:
 [gtopt `CLA.md`](https://github.com/gtopt-community/gtopt/blob/master/CLA.md).
 Keep `tools/` minimal; converters and analysis tools belong in
 [gtopt](https://github.com/gtopt-community/gtopt).
+Tests of the tools are in `tools/tests/` (`python3 -m pytest -q tools/tests`,
+no network; CI runs them).
 
 ## Removal requests
 
