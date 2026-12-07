@@ -1,13 +1,12 @@
 # -*- mode: ampl; -*-
 # =============================================================================
 # Misicuni multipurpose system (Sistema Multiple Misicuni, Cochabamba)
-# Operating rules of the reservoir for the cl_bo_bid_tor study case
+# Operating rules of the reservoir for the Chile - Bolivia case
 # =============================================================================
 #
-# PRIVATE STUDY FILE (study/cl-bo-interconnect).  Hand-written; the study
-# build script (scripts/tor_bo.py, install_pampl) copies it into the case and
-# replaces ONLY the lines marked `# @build` (plant factor k, the per-rule
-# hard switches of --bo-rules).  Everything else is read as written.
+# Hand-written.  The lines marked `# @build` hold the values set when the
+# case was built (plant factor k, the per-rule hard switches of
+# --bo-rules).  Everything else is read as written.
 #
 # ---------------------------------------------------------------------------
 # Legal and institutional context
@@ -92,7 +91,7 @@
 #
 #   The two shortage stages are steps of the stage-start volume.  PAMPL
 #   `if` is data-only, so a step cannot be a row.  Build switch
-#   --misicuni-rule (scripts/build_tor.py):
+#   --misicuni-rule (case build option):
 #     linear (default)  concave-hull rows on reservoir eini (the SDDP state)
 #                       in misicuni_linear_rule.pampl: valid cuts, a
 #                       documented relaxation of the steps;
@@ -134,11 +133,11 @@
 #
 # =============================================================================
 
-# ---- build-time values (the build script rewrites these two lines) --------
+# ---- build-time values (set when the case was built) ---------------------
 param k_misicuni = 0.902784101822;  # @build  GWh/hm3, Misicuni production factor (M)
-# --bo-rules (scripts/build_tor.py): 1 = HARD row (no slack; an infeasible
+# --bo-rules (case build option): 1 = HARD row (no slack; an infeasible
 # dry state is cut off by an SDDP feasibility cut), 0 = priced row.
-#   native (default)  hard first (owner 2026-12-06): every rule that
+#   native (default)  hard first: every rule that
 #                     perfect operation meets in all 25 hydrologies is
 #                     hard (monthly balance screen, README); irrigation
 #                     hard up to irr_hard_m3s = 0.361 m3/s, the rest priced
@@ -222,7 +221,7 @@ param irr_hard = c_flow * irr_hard_m3s;
 param irr_hard_mw[month] = [0, 0, 0, 0, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard];
 # 5c (--bo-dry-fmin linear): storage-linked irrigation minimum, May-Dec
 #   irr >= irr_m3s - dry_kq * (dry_vref - V),  V = stage-start volume (hm3)
-# fitted by scripts/fit_bo_dry_fmin.py (25 hydrologies x 10 y, perfect
+# fitted in the case conversion (25 hydrologies x 10 y, perfect
 # operation, 5 % margin on the part above the 0.361 floor, V >= the clip's
 # own minimum 92.4 hm3): full 0.98 at a full reservoir (182.6 hm3), down to
 # the floor at 153.4 hm3.  Below the scarcity cap hull at every V (dry_kq >=

@@ -1,10 +1,10 @@
 # =============================================================================
 # Misicuni shortage stages as linear rows on the stage-start volume
-# (cl_bo_bid_tor, --misicuni-rule linear, the default)
+# (Chile - Bolivia case, --misicuni-rule linear, the default)
 # =============================================================================
 #
 # Why: the shortage stages of the Lineamientos are step functions of the
-# reservoir volume (REPORT bolivia_embalses, H thresholds):
+# reservoir volume (H thresholds):
 #   community compensation  cap 0.181 m3/s at or below 54.8 hm3 (emergency),
 #                           0.650 m3/s above
 #   irrigation Ramales      cap 0 at or below 92.5 hm3 (scarcity),

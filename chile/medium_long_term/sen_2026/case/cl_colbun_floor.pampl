@@ -1,7 +1,7 @@
 # -*- mode: ampl; -*-
 # COLBUN agreement floor (plpminembh, 2025 Maule savings agreement),
 # volume-linked and deliverable from any reachable state in the
-# driest hydrology (tools/cl_colbun_floor.py --mode state): HARD
+# driest hydrology (network corrections applied in the conversion): HARD
 param colbun_floor_a[month] = [0, 0, 0, 0, 0, 0, 0.01154966919, 0, 0, 0, 0, 0];
 param colbun_floor_c0[month] = [0, 0, 0, 0, 0, 0, 0.01154966919, 0, 0, 0, 0, 0];  # CL_CIPRESES
 param colbun_floor_c1[month] = [0, 0, 0, 0, 0, 0, 0.01154966919, 0, 0, 0, 0, 0];  # CL_PEHUENCHE

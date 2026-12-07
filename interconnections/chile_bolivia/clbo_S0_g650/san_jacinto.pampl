@@ -1,12 +1,11 @@
 # -*- mode: ampl; -*-
 # =============================================================================
 # San Jacinto multipurpose project (Proyecto Multiple San Jacinto, Tarija)
-# Irrigation right of the reservoir for the cl_bo_bid_tor study case
+# Irrigation right of the reservoir for the Chile - Bolivia case
 # =============================================================================
 #
-# PRIVATE STUDY FILE (study/cl-bo-interconnect).  Hand-written; the build
-# script (scripts/tor_bo.py, install_pampl) rewrites only the `# @build`
-# line.
+# Hand-written.  The `# @build` line holds the value set when the case
+# was built.
 #
 # Context and sources
 #   * PROMETA / SEDEGIA / GAD Tarija, "Registro de Presas, Embalses ...
