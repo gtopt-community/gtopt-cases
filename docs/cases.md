@@ -20,6 +20,8 @@ gtopt-cases/
 ├── australia/           National Electricity Market (NEM), data from AEMO
 │   ├── expansion/           2026 ISP PLEXOS model, FY2028-FY2030 expansion (plexos2gtopt.aemo_isp_expansion)
 │   └── production_cost/     2026 ISP PLEXOS model, one-week dispatch (plexos2gtopt.aemo_isp)
+├── bolivia/             Sistema Interconectado Nacional (SIN), data from the CNDC
+│   └── production_cost/     2025 year, monthly typical days, unit commitment (public statistics)
 ├── chile/               Sistema Eléctrico Nacional (SEN), data from the CEN
 │   ├── daily_scheduling/    CEN PCP daily unit commitment (PLEXOS → gtopt)
 │   ├── medium_long_term/    CEN PLP hydrothermal SDDP (PLP → gtopt)
@@ -57,6 +59,7 @@ Counts of the gtopt elements in each case (from its `case/` JSON).  Blocks × st
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [expansion/isp2026_sc_exp_fy28_3y](../australia/expansion/isp2026_sc_exp_fy28_3y) | 15 | 18 | 765 | 32 | 22 | 101 | 223 | — | — | 1,152 | 48 | 1 |
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [expansion/isp2026_sc_exp_fy28_cheby64](../australia/expansion/isp2026_sc_exp_fy28_cheby64) | 15 | 18 | 626 | 26 | 22 | 95 | 138 | — | — | 768 | 12 | 1 |
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [production_cost/isp2026_sc_2027w03](../australia/production_cost/isp2026_sc_2027w03) | 15 | 18 | 523 | 15 | 22 | 95 | 85 | — | — | 168 | 1 | 1 |
+| <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [production_cost/cndc_sin_2025](../bolivia/production_cost/cndc_sin_2025) | 103 | 133 | 44 | 65 | 6 | 11 | — | — | 20 | 288 | 12 | 1 |
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [production_cost/isp2026_sc_2027w16](../australia/production_cost/isp2026_sc_2027w16) | 15 | 18 | 527 | 15 | 22 | 95 | 90 | — | — | 168 | 1 | 1 |
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [production_cost/isp2026_sc_2027w29](../australia/production_cost/isp2026_sc_2027w29) | 15 | 18 | 540 | 15 | 22 | 95 | 100 | — | — | 168 | 1 | 1 |
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [production_cost/isp2026_sc_2027w42](../australia/production_cost/isp2026_sc_2027w42) | 15 | 18 | 542 | 15 | 22 | 95 | 106 | — | — | 168 | 1 | 1 |
@@ -124,6 +127,17 @@ model, Step Change scenario; prototype without expansion or PLEXOS
 constraints.  See [australia/README.md](../australia/README.md).  The expansion case plans generation,
 storage and network augmentations over FY2028-FY2030 (plus a fill year)
 with one representative day of 24 hourly blocks per month.
+
+## <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> Bolivia
+
+| Case | Application | Buses | Blocks | LP rows | Resources |
+|---|---|---:|---:|---:|---|
+| [production_cost/cndc_sin_2025](../bolivia/production_cost/cndc_sin_2025) | production_cost | 103 | 288 | 226,470 | medium |
+
+One year (2025) of the Bolivian SIN: 12 monthly typical days of 24 hourly
+blocks, thermal unit commitment, per-plant gas caps, energy-unit hydro.
+Built from public CNDC statistics (not the CNDC SDDP database); source
+files not redistributed.  See [bolivia/README.md](../bolivia/README.md).
 
 ## <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> Chile: daily scheduling — day-ahead unit commitment (monolithic MIP)
 
@@ -316,6 +330,7 @@ No case yet; see [chile/expansion/README.md](../chile/expansion/README.md).
 | Country | System | Data source | Daily scheduling | Medium/long term | Expansion |
 |---|---|---|---:|---:|---:|
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [Australia](../australia/README.md) | NEM | AEMO (Australian Energy Market Operator), 2026 ISP | 1 weekly dispatch (production cost) | — | — |
+| <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [Bolivia](../bolivia/README.md) | SIN | CNDC (Comité Nacional de Despacho de Carga), public statistics; sources not redistributed | — | 1 annual production cost (2025, unit commitment) | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/README.md) | SEN | CEN (Coordinador Eléctrico Nacional) | 14 | 3 + 6 PLP-PET27 (transmission planning) | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/distribution/README.md) | SEA (Aysén) | SEC, CNE (public data, reconstructed) | — | 1 transmission + distribution year (3 network variants) | — |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [Guatemala](../guatemala/README.md) | SNI | AMM (Administrador del Mercado Mayorista), EOR (Ente Operador Regional) | 2 | 6 SDDP + 6 snapshots | — |
@@ -325,7 +340,7 @@ No case yet; see [chile/expansion/README.md](../chile/expansion/README.md).
 
 
 Each country README names the rights holders of its source data
-(Australia: AEMO; Chile: CEN; Guatemala: AMM and EOR; Ireland: SEM
+(Australia: AEMO; Bolivia: CNDC; Chile: CEN; Guatemala: AMM and EOR; Ireland: SEM
 Committee, CRU and UR; Peru: COES; Poland: R. Korab / MATPOWER).
 All third-party data sources, their terms and the attribution to give are
 listed in [`THIRD_PARTY_DATA.md`](../THIRD_PARTY_DATA.md).  New countries

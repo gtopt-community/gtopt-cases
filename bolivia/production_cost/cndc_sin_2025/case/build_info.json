@@ -1,0 +1,248 @@
+{
+ "buses": 106,
+ "branches": 138,
+ "demand_gwh": 11181.4,
+ "thermal": {
+  "Warnes_CC1": {
+   "pmax": 122.37,
+   "pmin": 32.84,
+   "hr": 6.9054,
+   "vom": 7.442,
+   "hr_plant": 6.905,
+   "gwh_2025": 389.2
+  },
+  "Warnes_CC2": {
+   "pmax": 121.89,
+   "pmin": 33.68,
+   "hr": 6.9054,
+   "vom": 7.442,
+   "hr_plant": 6.905,
+   "gwh_2025": 472.3
+  },
+  "Warnes_CC3": {
+   "pmax": 133.22,
+   "pmin": 71.36,
+   "hr": 6.9054,
+   "vom": 7.442,
+   "hr_plant": 6.905,
+   "gwh_2025": 737.5
+  },
+  "Warnes_CC4": {
+   "pmax": 129.87,
+   "pmin": 45.1,
+   "hr": 6.9054,
+   "vom": 7.442,
+   "hr_plant": 6.905,
+   "gwh_2025": 705.5
+  },
+  "Warnes_OC": {
+   "pmax": 45.13,
+   "pmin": 10.4,
+   "hr": 7.7305,
+   "vom": 8.331,
+   "hr_plant": 6.905,
+   "gwh_2025": 38.8
+  },
+  "EntreRios_CC3": {
+   "pmax": 134.16,
+   "pmin": 60.13,
+   "hr": 6.7411,
+   "vom": 7.487,
+   "hr_plant": 6.741,
+   "gwh_2025": 626.3
+  },
+  "EntreRios_CC4": {
+   "pmax": 134.26,
+   "pmin": 44.54,
+   "hr": 6.7411,
+   "vom": 7.487,
+   "hr_plant": 6.741,
+   "gwh_2025": 725.0
+  },
+  "EntreRios_CC5": {
+   "pmax": 133.16,
+   "pmin": 43.76,
+   "hr": 6.7411,
+   "vom": 7.487,
+   "hr_plant": 6.741,
+   "gwh_2025": 648.9
+  },
+  "EntreRios_GT": {
+   "pmax": 51.44,
+   "pmin": 13.25,
+   "hr": 10.4743,
+   "vom": 11.633,
+   "hr_plant": 6.741,
+   "gwh_2025": 3.7
+  },
+  "DelSur_CC1": {
+   "pmax": 123.09,
+   "pmin": 65.96,
+   "hr": 7.1463,
+   "vom": 8.528,
+   "hr_plant": 6.722,
+   "gwh_2025": 702.6
+  },
+  "DelSur_CC2": {
+   "pmax": 125.28,
+   "pmin": 70.32,
+   "hr": 6.5278,
+   "vom": 7.79,
+   "hr_plant": 6.722,
+   "gwh_2025": 614.3
+  },
+  "DelSur_CC4": {
+   "pmax": 125.91,
+   "pmin": 75.54599999999999,
+   "hr": 6.5278,
+   "vom": 7.79,
+   "hr_plant": 6.722,
+   "gwh_2025": 343.1
+  },
+  "Guaracachi_CC": {
+   "pmax": 208.01,
+   "pmin": 84.89,
+   "hr": 7.4046,
+   "vom": 8.105,
+   "hr_plant": 7.405,
+   "gwh_2025": 1238.2
+  },
+  "Guaracachi_GT": {
+   "pmax": 124.52,
+   "pmin": 12.2,
+   "hr": 11.6235,
+   "vom": 12.723,
+   "hr_plant": 7.405,
+   "gwh_2025": 47.7
+  },
+  "SantaCruz": {
+   "pmax": 38.49,
+   "pmin": 11.27,
+   "hr": 14.0,
+   "vom": 8.704,
+   "hr_plant": 14.0,
+   "gwh_2025": 10.2
+  },
+  "ElAlto": {
+   "pmax": 24.11,
+   "pmin": 10.61,
+   "hr": 9.3281,
+   "vom": 14.656,
+   "hr_plant": 9.328,
+   "gwh_2025": 4.5
+  },
+  "Aranjuez": {
+   "pmax": 22.5,
+   "pmin": 10.57,
+   "hr": 13.2962,
+   "vom": 12.413,
+   "hr_plant": 13.296,
+   "gwh_2025": 31.0
+  },
+  "ValleHermoso": {
+   "pmax": 77.41,
+   "pmin": 23.17,
+   "hr": 11.088,
+   "vom": 9.197,
+   "hr_plant": 11.088,
+   "gwh_2025": 48.3
+  },
+  "Carrasco": {
+   "pmax": 67.94,
+   "pmin": 0.0,
+   "hr": 11.0,
+   "vom": 19.035,
+   "hr_plant": 11.0,
+   "gwh_2025": 0.6
+  },
+  "BuloBulo": {
+   "pmax": 42.84,
+   "pmin": 25.704,
+   "hr": 8.5365,
+   "vom": 7.852,
+   "hr_plant": 8.536,
+   "gwh_2025": 53.9
+  }
+ },
+ "hydro_k": {
+  "Corani": 2.7912,
+  "Zongo": 1.7391,
+  "Taquesi": 1.123,
+  "Miguillas": 1.7193,
+  "Kanata": 2.4568,
+  "SanJacinto": 0.0975,
+  "Misicuni": 0.9028
+ },
+ "hydro_filled_months": {
+  "Zongo": 1,
+  "Taquesi": 7,
+  "Miguillas": 4,
+  "Kanata": 8,
+  "SanJacinto": 167,
+  "Misicuni": 188
+ },
+ "merged_ties": {
+  "buses": [
+   "ERD230",
+   "ERI230",
+   "SA2230",
+   "SCZ069"
+  ],
+  "lines_dropped": 5
+ },
+ "spill_route": "sink",
+ "spill_to_sink": [
+  "W_Corani_spill",
+  "W_Zongo_spill",
+  "W_Taquesi_spill",
+  "W_Miguillas_spill",
+  "W_Kanata_spill",
+  "W_SanJacinto_spill",
+  "W_Misicuni_spill"
+ ],
+ "spill_downstream": [],
+ "spill_capacity": {
+  "Corani": {
+   "m3s": 6000.0,
+   "conf": "L",
+   "source": "default: Chile's legal limit 6000 m3/s (conservative, flagged)",
+   "fmax_mw_eq": 60289.92
+  },
+  "Zongo": {
+   "m3s": 6000.0,
+   "conf": "L",
+   "source": "default: Chile's legal limit 6000 m3/s (conservative, flagged)",
+   "fmax_mw_eq": 37564.56
+  },
+  "Taquesi": {
+   "m3s": 6000.0,
+   "conf": "L",
+   "source": "default: Chile's legal limit 6000 m3/s (conservative, flagged)",
+   "fmax_mw_eq": 24256.8
+  },
+  "Miguillas": {
+   "m3s": 6000.0,
+   "conf": "L",
+   "source": "default: Chile's legal limit 6000 m3/s (conservative, flagged)",
+   "fmax_mw_eq": 37136.88
+  },
+  "Kanata": {
+   "m3s": 6000.0,
+   "conf": "L",
+   "source": "default: Chile's legal limit 6000 m3/s (conservative, flagged)",
+   "fmax_mw_eq": 53066.88
+  },
+  "SanJacinto": {
+   "m3s": 6000.0,
+   "conf": "L",
+   "source": "default: Chile's legal limit 6000 m3/s (conservative, flagged)",
+   "fmax_mw_eq": 2106.0
+  },
+  "Misicuni": {
+   "m3s": 180.0,
+   "conf": "M",
+   "source": "Los Tiempos 2022-04-08, L. Rojas (Empresa Misicuni, Unidad de Presa y Embalse): 'el vertedero tiene capacidad para desfogar hasta 180 cubos de agua por segundo'; https://www.lostiempos.com/actualidad/cochabamba/20220408/misicuni-rebalsa-pero-faltan-redes-dar-mas-agua",
+   "fmax_mw_eq": 585.014
+  }
+ }
+}

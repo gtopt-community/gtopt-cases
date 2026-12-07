@@ -11643,6 +11643,82 @@
         "scenarios": 1,
         "horizon_hours": 8760.0
       }
+    },
+    {
+      "id": "bolivia/production_cost/cndc_sin_2025",
+      "path": "bolivia/production_cost/cndc_sin_2025",
+      "date": "2025 (12 monthly typical days, hourly)",
+      "country": "bolivia",
+      "application": "production_cost",
+      "method": "monolithic",
+      "case_json": "case/cndc_sin_2025.json",
+      "profile": null,
+      "size": {
+        "buses": 103,
+        "generators": 44,
+        "lines": 133,
+        "batteries": 0,
+        "reservoirs": 6,
+        "commitments": 20,
+        "blocks": 288,
+        "stages": 12,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 8760.0,
+        "lp": {
+          "lps": 1,
+          "rows": 226470,
+          "cols": 444972,
+          "gtopt_revision": "3dc347098f11"
+        }
+      },
+      "source": {
+        "redistributed": false,
+        "redistribution_note": "The CNDC files are NOT in this repository (website footer 'Todos los derechos reservados', no reuse terms). source_manifest.json lists every file read (URL, sha256, bytes); case/derived/ holds the tables extracted from them.",
+        "files": [
+          {
+            "path": "source_manifest.json",
+            "url": "https://www.cndc.bo/estadisticas/",
+            "note": "manifest of 793 public CNDC files (annual 2025/2026 statistics, 2025 daily dispatch and load curves, weekly inflows/volumes 2002-2026, Memoria y Resultados 2025)"
+          }
+        ],
+        "origin": "CNDC Memoria y Resultados de la Operación del SIN 2025 (https://www.cndc.bo/wp-content/uploads/memorias/memyres_2025.pdf) and the public statistics of https://www.cndc.bo/estadisticas/; the CNDC SDDP/NCP programming database (agents' login) was NOT used",
+        "url": "https://www.cndc.bo/estadisticas/",
+        "publisher": "CNDC (Comité Nacional de Despacho de Carga, Bolivia)"
+      },
+      "converter": {
+        "tool": "case builder (gtopt-dev study code, not yet a public converter)",
+        "flags": [],
+        "note": "build_bo_2025.py default flags (group thermal model, per-plant gas caps, gas 1.23 US$/MMBtu); derived tables in case/derived/, per-plant parameters in case/build_info.json"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/bolivia/production_cost/cndc_sin_2025/output && cd ~/gtopt-cases-out/bolivia/production_cost/cndc_sin_2025/output && gtopt \"$REPO/bolivia/production_cost/cndc_sin_2025/case/cndc_sin_2025.json\" --set input_directory=\"$REPO/bolivia/production_cost/cndc_sin_2025/case\" -d . --solver highs",
+        "output": "~/gtopt-cases-out/bolivia/production_cost/cndc_sin_2025",
+        "resources": {
+          "class": "medium",
+          "guide": "MIP, 20 commitment groups x 288 blocks (~227k rows, ~445k cols); LP relaxation ~5 min with HiGHS on 2 threads, < 1 GB RAM; the MIP needs more threads or a mip_gap"
+        }
+      },
+      "rights_holders": [
+        {
+          "name": "Comité Nacional de Despacho de Carga (CNDC), Bolivia",
+          "url": "https://www.cndc.bo"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Comité Nacional de Despacho de Carga (CNDC), Bolivia"
+        ],
+        "licence": "no licence or reuse terms stated by the publisher; website footer: '© CNDC — Comité Nacional de Despacho de Carga de Bolivia. Todos los derechos reservados.'",
+        "attribution": "Source: CNDC (Comité Nacional de Despacho de Carga, Bolivia), Memoria y Resultados de la Operación del SIN 2025 and 2025 operating statistics, www.cndc.bo; converted to gtopt by the gtopt authors.",
+        "modified": "source: not redistributed; case: built from the CNDC data with engineering assumptions for unpublished parameters (listed in the README)",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Built from public CNDC statistics, not from the CNDC SDDP database (login only).",
+        "Line X/R, transformer impedances, start costs and min up/down times are engineering assumptions (README, confidence L)."
+      ]
     }
   ],
   "results_policy": "No results of any kind are published here; run gtopt and the gtopt analysis tools with their output outside the repository (e.g. ~/gtopt-cases-out)."

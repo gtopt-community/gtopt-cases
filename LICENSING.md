@@ -14,7 +14,8 @@ authors; they are under different terms.
 - **`case/`**: derived from that data by the gtopt conversion tools; the
   cases remain subject to the rights and terms of the publishers.
 - **Rights holders**: Australian Energy Market Operator (AEMO),
-  Australia; Coordinador Eléctrico Nacional (CEN), Chile;
+  Australia; Comité Nacional de Despacho de Carga (CNDC), Bolivia;
+  Coordinador Eléctrico Nacional (CEN), Chile;
   Administrador del Mercado Mayorista (AMM), Guatemala; Ente Operador
   Regional (EOR), Central America; SEM Committee (CRU, Ireland, and
   Utility Regulator, Northern Ireland; data not redistributed here,
