@@ -13,6 +13,7 @@
 # boundary_cuts.csv (the .csv.zst fallback is on gtopt master).
 chile/medium_long_term/*/case/boundary_cuts.csv | released gtopt ≤ 1.3 reads only plain; drop after the release with #841
 chile/transmission_planning/plp_pet27/*/case/boundary_cuts.csv | released gtopt ≤ 1.3 reads only plain; drop after the release with #841
+interconnections/chile_bolivia/*/boundary_cuts.csv | gtopt reads the future-cost cuts_file only plain (a .csv.zst is "not found"); drop after the release with #841
 
 # AEMO ISP traces of the Australia cases: released plexos2gtopt <= 1.3 reads
 # only plain trace CSVs (also pinned by the traces.sha256 manifests).
