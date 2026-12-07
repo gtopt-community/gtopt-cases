@@ -27,6 +27,8 @@ gtopt-cases/
 │   ├── medium_long_term/    CEN PLP hydrothermal SDDP (PLP → gtopt)
 │   ├── transmission_planning/  CEN PET 2027 PLP bases, PLP-PET27 (PLP → gtopt)
 │   └── expansion/           (no case yet)
+├── colombia/            Sistema Interconectado Nacional (SIN), data from the UPME
+│   └── medium_long_term/    UPME SDDP base, Plan GT 2015-2029 scenario 12, uninodal (sddp2gtopt)
 ├── guatemala/           Sistema Nacional Interconectado (SNI), data from AMM/EOR
 │   ├── daily_scheduling/    PSR NCP daily/weekly dispatch (sddp2gtopt)
 │   └── medium_long_term/    AMM SDDP programmes + PSS®E snapshots
@@ -87,6 +89,7 @@ Counts of the gtopt elements in each case (from its `case/` JSON).  Blocks × st
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [transmission_planning/plp_pet27/e01_sens](../chile/transmission_planning/plp_pet27/e01_sens) | 292 | 430 | 933 | 148 | 10 | 173 | 158 | 3 | — | 96 | 12 | 1 |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [transmission_planning/plp_pet27/e02_sens](../chile/transmission_planning/plp_pet27/e02_sens) | 292 | 430 | 965 | 148 | 10 | 173 | 171 | 3 | — | 96 | 12 | 1 |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [transmission_planning/plp_pet27/e03_sens](../chile/transmission_planning/plp_pet27/e03_sens) | 292 | 430 | 988 | 148 | 10 | 173 | 202 | 3 | — | 96 | 12 | 1 |
+| <img src="https://flagcdn.com/w40/co.png" width="28" align="absmiddle" alt="🇨🇴"> [medium_long_term/upme_2015_uninodal](../colombia/medium_long_term/upme_2015_uninodal) | 1 | — | 170 | 1 | 27 | 67 | — | — | — | 960 | 192 | 40 |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [daily_scheduling/ncp_pdd_2026-06-22](../guatemala/daily_scheduling/ncp_pdd_2026-06-22) | 830 | 955 | 229 | 241 | 44 | 98 | — | — | — | 168 | 1 | 1 |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [daily_scheduling/ncp_week_2026-06-21](../guatemala/daily_scheduling/ncp_week_2026-06-21) | 830 | 955 | 203 | 241 | — | — | — | — | — | 168 | 1 | 1 |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [medium_long_term/psse_bdd_2026-2027/PAEMARMAX27](../guatemala/medium_long_term/psse_bdd_2026-2027/PAEMARMAX27) | 877 | 948 | 121 | 260 | — | — | — | — | — | 1 | 1 | 1 |
@@ -229,6 +232,19 @@ network models.
 
 See [chile/distribution/README.md](../chile/distribution/README.md).
 
+## <img src="https://flagcdn.com/w40/co.png" width="28" align="absmiddle" alt="🇨🇴"> Colombia
+
+| Case | Application | Buses | Blocks | LP rows | Resources |
+|---|---|---:|---:|---:|---|
+| [medium_long_term/upme_2015_uninodal](../colombia/medium_long_term/upme_2015_uninodal) | medium_long_term | 1 | 960 | 7,372,800 | large |
+
+Sixteen years (2015-2030) of the Colombian SIN, monthly with 5 load
+blocks, 40 historical hydrologies, one bus: the UPME PSR SDDP base of
+the *Plan de Expansión de Referencia Generación – Transmisión
+2015-2029*, scenario 12.  The SDDP database is not hosted publicly by
+the UPME and is not redistributed; only the gtopt case is.  See
+[colombia/README.md](../colombia/README.md).
+
 ## <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> Guatemala
 
 | Case | Application | Buses | Blocks | LP rows | Resources |
@@ -334,6 +350,7 @@ No case yet; see [chile/expansion/README.md](../chile/expansion/README.md).
 | <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [Bolivia](../bolivia/README.md) | SIN | CNDC (Comité Nacional de Despacho de Carga), public statistics; sources not redistributed | — | 1 annual production cost (2025, unit commitment) | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/README.md) | SEN | CEN (Coordinador Eléctrico Nacional) | 14 | 3 + 6 PLP-PET27 (transmission planning) | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](../chile/distribution/README.md) | SEA (Aysén) | SEC, CNE (public data, reconstructed) | — | 1 transmission + distribution year (3 network variants) | — |
+| <img src="https://flagcdn.com/w40/co.png" width="28" align="absmiddle" alt="🇨🇴"> [Colombia](../colombia/README.md) | SIN | UPME (Unidad de Planeación Minero Energética); SDDP base not public, not redistributed | — | 1 SDDP (16 years, monthly, uninodal) | — |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [Guatemala](../guatemala/README.md) | SNI | AMM (Administrador del Mercado Mayorista), EOR (Ente Operador Regional) | 2 | 6 SDDP + 6 snapshots | — |
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [Ireland](../ireland/README.md) | SEM | SEM Committee (CRU, Utility Regulator); not redistributed, fetched on demand | 1 weekly unit commitment | — | — |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [Peru](../peru/README.md) | SEIN | COES (Comité de Operación Económica del Sistema Interconectado Nacional) | — | 4 SDDP | — |
@@ -341,7 +358,7 @@ No case yet; see [chile/expansion/README.md](../chile/expansion/README.md).
 
 
 Each country README names the rights holders of its source data
-(Australia: AEMO; Bolivia: CNDC; Chile: CEN; Guatemala: AMM and EOR; Ireland: SEM
+(Australia: AEMO; Bolivia: CNDC; Chile: CEN; Colombia: UPME; Guatemala: AMM and EOR; Ireland: SEM
 Committee, CRU and UR; Peru: COES; Poland: R. Korab / MATPOWER).
 All third-party data sources, their terms and the attribution to give are
 listed in [`THIRD_PARTY_DATA.md`](../THIRD_PARTY_DATA.md).  New countries

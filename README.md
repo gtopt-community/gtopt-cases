@@ -15,9 +15,9 @@ and research groups, plus standard benchmark systems.  Needs gtopt
 > gtopt authors can; they are **not validated by the institutions that
 > published the data**, and they must not be used as a reference for
 > official operation, planning or financial analysis.  All rights to the
-> source data remain with their publishers (AEMO, CEN, AMM, EOR, COES,
-> the SEM Committee, R. Korab / MATPOWER, and the authors of the benchmark
-> data); no licence over that data is granted here beyond the open
+> source data remain with their publishers (AEMO, CNDC, CEN, AMM, EOR,
+> COES, UPME, the SEM Committee, R. Korab / MATPOWER, and the authors of
+> the benchmark data); no licence over that data is granted here beyond the open
 > licences under which some benchmark data are published.  Read the [disclaimer](DISCLAIMER.md) and
 > [licensing](LICENSING.md) before using any case.
 
@@ -50,6 +50,7 @@ flow.
 | <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [**Bolivia**](bolivia/README.md) | SIN · CNDC (public statistics) | 1 annual production cost with unit commitment (2025, monthly typical days) |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [**Chile**](chile/README.md) | SEN · CEN | 14 daily operation programmes, each scheduling one week: unit commitment (PLEXOS)<br>14 more PCP days as source only (4 bundles here, 10 fetched on demand)<br>3 SDDP of 2, 5 and 23 years (PLP), with the Laja and Maule irrigation agreements<br>6 SDDP of the PLP-PET27 transmission planning process (PLP) |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [**Chile**](chile/distribution/README.md) | SEA (Aysén) · SEC, CNE | Hybrid transmission + distribution system: DC backbone, 12 LinDistFlow feeders (2,891 buses), AC check of the dispatch; ships with gtopt 1.3.0 |
+| <img src="https://flagcdn.com/w40/co.png" width="28" align="absmiddle" alt="🇨🇴"> [**Colombia**](colombia/README.md) | SIN · UPME | 1 SDDP of 16 years, monthly, uninodal (UPME Plan 2015-2029, scenario 12; SDDP base not public, case only) |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [**Guatemala**](guatemala/README.md) | SNI · AMM, EOR | 2 daily/weekly dispatches (NCP)<br>6 annual SDDP programmes · 6 PSS®E snapshots |
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [**Ireland**](ireland/README.md) | SEM · SEM Committee (CRU, UR) | 4 weekly unit commitments, one per season of 2025 (PLEXOS), 116 units, 58–69 with commitment; recipe only, fetched and converted on demand |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [**Peru**](peru/README.md) | SEIN · COES | 4 annual SDDP cases (2026-2029 reserve-margin study) |
@@ -80,6 +81,7 @@ redistributed here.
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [Australia](australia/README.md) | 1 week (hourly) · 1 year (1 week per month) · 4 years (1 day per month) | 15 | 18 | 523–765 | 15–32 | 22 | 85–223 |
 | <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [Bolivia](bolivia/README.md) | 1 year (monthly typical days, hourly) | 103 | 133 | 44 | 65 | 6 | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](chile/README.md) | 1 week · 2 years (+ fill) · 4.5 years · 23 years | 237–339 | 305–449 | 933–1,892 | 127–161 | 10–12 | 0–202 |
+| <img src="https://flagcdn.com/w40/co.png" width="28" align="absmiddle" alt="🇨🇴"> [Colombia](colombia/README.md) | 16 years (monthly) | 1 | — | 170 | 1 | 27 | — |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [Guatemala](guatemala/README.md) | 1 hour · 1 week · 1 year | 461–877 | 519–955 | 75–230 | 116–261 | 0–44 | — |
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [Ireland](ireland/README.md) | 1 week (hourly) | 3 | 2–3 | 116 | 3 | — | 23–25 |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [Peru](peru/README.md) | 1 year | 270 | 312–394 | 157–163 | 133–135 | 60 | — |

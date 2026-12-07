@@ -29,6 +29,13 @@ Each release states the minimum gtopt version its cases need.
 
 ### Added
 
+- **Colombia** (SIN · UPME): `colombia/medium_long_term/upme_2015_uninodal`,
+  a 16-year monthly SDDP case (2015-2030, 5 load blocks, 40 historical
+  hydrologies, one bus) converted with `sddp2gtopt` from the UPME PSR
+  SDDP database of the *Plan de Expansión de Referencia Generación –
+  Transmisión 2015-2029*, scenario 12.  The SDDP database is not hosted
+  publicly by the UPME and is not redistributed (file names and sha256 in
+  `source_manifest.json`); only the gtopt case is published.
 - **Chile: the Aysén medium-size system (SEA)**, a second Chilean
   system next to the SEN: a hybrid transmission + distribution case
   (DC backbone, LinDistFlow feeders, AC check) rebuilt from public SEC,

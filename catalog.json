@@ -11719,6 +11719,85 @@
         "Built from public CNDC statistics, not from the CNDC SDDP database (login only).",
         "Line X/R, transformer impedances, start costs and min up/down times are engineering assumptions (README, confidence L)."
       ]
+    },
+    {
+      "id": "colombia/medium_long_term/upme_2015_uninodal",
+      "path": "colombia/medium_long_term/upme_2015_uninodal",
+      "date": "2015-01 to 2030-12 (192 monthly stages)",
+      "country": "colombia",
+      "application": "medium_long_term",
+      "method": "sddp",
+      "case_json": "case/upme_2015_uninodal.json.zst",
+      "profile": null,
+      "size": {
+        "buses": 1,
+        "generators": 170,
+        "lines": 0,
+        "batteries": 0,
+        "reservoirs": 27,
+        "turbines": 67,
+        "blocks": 960,
+        "stages": 192,
+        "phases": 192,
+        "scenarios": 40,
+        "horizon_hours": 140256.0,
+        "lp": {
+          "lps": 7680,
+          "rows": 7372800,
+          "rows_per_lp": 960,
+          "cols_per_lp_avg": 2523,
+          "gtopt_revision": "d13ef0b37ebc"
+        }
+      },
+      "source": {
+        "redistributed": false,
+        "redistribution_note": "The UPME SDDP database is NOT in this repository: the UPME does not host it publicly (none found on upme.gov.co, 2026-12-07) and states no reuse terms. source_manifest.json lists the files of the 'Escenario 12' folder (sha256, bytes) for holders of the same database.",
+        "files": [
+          {
+            "path": "source_manifest.json",
+            "note": "sha256 and size of the 74 SDDP v12 .dat files of baseUPME.mes_15anos_uninodal.rar, folder 'Escenario 12' (not redistributed)"
+          }
+        ],
+        "origin": "UPME PSR SDDP database 'baseUPME.mes_15anos_uninodal', case 'Esc 12' (SDDP v12 legacy .dat, monthly, 192 stages 2015-01..2030-12, 5 blocks, 40 series, uninodal), taken to be long-term scenario 12 of the Plan de Expansión de Referencia Generación - Transmisión 2015-2029; not publicly hosted by the UPME",
+        "url": "https://rise.esmap.org/data/files/library/colombia/Renewable%20Energy/Colombia_Plan_GT_2015-2029_VF_22-12-2015.pdf",
+        "publisher": "UPME (Unidad de Planeación Minero Energética, Colombia)"
+      },
+      "converter": {
+        "tool": "sddp2gtopt",
+        "flags": [],
+        "gtopt_revision": "5c24b9c3a5",
+        "note": "sddp2gtopt -i '<base>/Escenario 12' -o <dir>/gtopt_upme_e12 (default flags); legacy SDDP v12 input and uninodal fixes of gtopt development revision 5c24b9c3a5. The converter output gtopt_upme_e12.json is stored byte for byte as case/upme_2015_uninodal.json.zst.",
+        "planning_json_sha256": "62f94135bff878815cd9f64a20119290bd041d99d5ac152ed42ecf56d7d8d87a"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/colombia/medium_long_term/upme_2015_uninodal/output && cd ~/gtopt-cases-out/colombia/medium_long_term/upme_2015_uninodal/output && gtopt \"$REPO/colombia/medium_long_term/upme_2015_uninodal/case/upme_2015_uninodal.json.zst\" --set input_directory=\"$REPO/colombia/medium_long_term/upme_2015_uninodal/case\" -d . --solver highs --set sddp_options.max_iterations=10 --set sddp_options.alpha_min=0",
+        "output": "~/gtopt-cases-out/colombia/medium_long_term/upme_2015_uninodal",
+        "resources": {
+          "class": "large",
+          "guide": "SDDP over 40 scenes x 192 phases (7,680 phase LPs of 960 rows, 40 apertures); ~11 GB RAM; one iteration ~65 s on 8+ cores (CPLEX); fewer apertures with sddp_options.num_apertures"
+        }
+      },
+      "rights_holders": [
+        {
+          "name": "Unidad de Planeación Minero Energética (UPME), Colombia",
+          "url": "https://www.upme.gov.co"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Unidad de Planeación Minero Energética (UPME), Colombia"
+        ],
+        "licence": "no licence or reuse terms stated by the publisher; the SDDP database is not publicly hosted by the UPME",
+        "attribution": "Source: UPME (Unidad de Planeación Minero Energética, Colombia), SDDP database of the Plan de Expansión de Referencia Generación - Transmisión 2015-2029, scenario 12; converted to gtopt by the gtopt authors.",
+        "modified": "source: not redistributed; case: converted by gtopt sddp2gtopt (historical hydrologies instead of synthetic inflows, single deficit price, relaxed unit commitment; see README)",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "192 monthly stages 2015-2030, 5 load blocks, 40 historical hydrologies (1975-2014), one bus; wind and solar are hydro-file plants with resource series, as in the UPME model.",
+        "The UPME SDDP database is not public; only the derived gtopt case is published."
+      ],
+      "collection": "countries"
     }
   ],
   "results_policy": "No results of any kind are published here; run gtopt and the gtopt analysis tools with their output outside the repository (e.g. ~/gtopt-cases-out)."

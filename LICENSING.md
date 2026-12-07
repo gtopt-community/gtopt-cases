@@ -15,7 +15,9 @@ authors; they are under different terms.
   cases remain subject to the rights and terms of the publishers.
 - **Rights holders**: Australian Energy Market Operator (AEMO),
   Australia; Comité Nacional de Despacho de Carga (CNDC), Bolivia;
-  Coordinador Eléctrico Nacional (CEN), Chile;
+  Coordinador Eléctrico Nacional (CEN), Chile; Unidad de Planeación
+  Minero Energética (UPME), Colombia (SDDP database not redistributed
+  here, derived case only);
   Administrador del Mercado Mayorista (AMM), Guatemala; Ente Operador
   Regional (EOR), Central America; SEM Committee (CRU, Ireland, and
   Utility Regulator, Northern Ireland; data not redistributed here,

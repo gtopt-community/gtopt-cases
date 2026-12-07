@@ -1,0 +1,386 @@
+{
+ "publisher": "Unidad de Planeación Minero Energética (UPME), Colombia",
+ "study": "UPME PSR SDDP database 'baseUPME.mes_15anos_uninodal', case 'Esc 12' (monthly, 2015-2030, uninodal). Taken to be long-term scenario 12 of the Plan de Expansión de Referencia Generación - Transmisión 2015-2029 (same horizon, title and scenario number; not confirmed by UPME).",
+ "plan_url": "https://rise.esmap.org/data/files/library/colombia/Renewable%20Energy/Colombia_Plan_GT_2015-2029_VF_22-12-2015.pdf",
+ "redistributed": false,
+ "publicly_hosted": false,
+ "note": "The UPME SDDP database is not published on upme.gov.co (none found, 2026-12-07); it is NOT redistributed here. This manifest lists the files of the 'Escenario 12' folder of the archive baseUPME.mes_15anos_uninodal.rar (sha256 and size) so a holder of the same database can check it before rebuilding the case with sddp2gtopt. The backup_sddp_v12_* subfolder of the archive is not read by the converter and not listed.",
+ "archive": {
+  "file": "baseUPME.mes_15anos_uninodal.rar",
+  "sha256": "e11b20dfcafc27d7b2b18a0d4d4d95a54606a4dda88c46f4a5261c5ce0ed69a9",
+  "bytes": 728135,
+  "folder": "Escenario 12"
+ },
+ "files": [
+  {
+   "file": "Idioma.dat",
+   "sha256": "3b94edb3c011931b9fe30529fdeb11633357efc160b1c35fad8afbe2954c40b3",
+   "bytes": 3152
+  },
+  {
+   "file": "Sistem.dat",
+   "sha256": "951a1b51ae8313a4861482639c445bf3a90b5061eb82b9977b47102d0f549320",
+   "bytes": 170
+  },
+  {
+   "file": "ccombuco.dat",
+   "sha256": "03bd31b4e69ecb906d2ad67ebf939972179f7fbfb608dfc2bfe2429e6d4856c4",
+   "bytes": 1450
+  },
+  {
+   "file": "ccombuec.dat",
+   "sha256": "f7687884f6a1fda01cba87302262d53fd0cd0833bcdfb2246dd852ec107b81e9",
+   "bytes": 1392
+  },
+  {
+   "file": "ccombupa.dat",
+   "sha256": "f79bd578073334972366eaa6053c7c891b5e508ba4e02668d20efa0f9526e384",
+   "bytes": 116
+  },
+  {
+   "file": "ccommeec.dat",
+   "sha256": "254aa0509f3dfc19b2a7b59a404a042a8478f8cb95f9661ef5709f9fe68498a1",
+   "bytes": 2934
+  },
+  {
+   "file": "ccommees.dat",
+   "sha256": "5ea47faea06d76936565e906dcad6139e4fdf4e1645b502891ad0154b97da4fc",
+   "bytes": 7158
+  },
+  {
+   "file": "cdme05ec.dat",
+   "sha256": "a290e280f3a2e99b5713d0800e880941bab87c9c01473bb93e0cb78f6a79403c",
+   "bytes": 11772
+  },
+  {
+   "file": "cgndec.dat",
+   "sha256": "e9e323fbccc2b3a503ec0c6bc1facd406411106b565fccbef0c32a418bf4ed1e",
+   "bytes": 845
+  },
+  {
+   "file": "chidroco.dat",
+   "sha256": "415fd1f8f792365316391bed68f6d832c2c72afb3a54f94582817d056f6c95d4",
+   "bytes": 93844
+  },
+  {
+   "file": "chidroec.dat",
+   "sha256": "a59c5cbe2033dffb2298e22f0dc034abf4f2b3f047fb3b0eb5200db0167ebebe",
+   "bytes": 34787
+  },
+  {
+   "file": "chidroor.dat",
+   "sha256": "f071a1d2fe63726d12980c1d58bb4f4c8135648f769180f473ae5b7f95cbd838",
+   "bytes": 1618
+  },
+  {
+   "file": "cloadsco.dat",
+   "sha256": "1b0e18756b760d7189d7d09cec3ea7d9b78b7d28b574ddc300d4000b84e13bef",
+   "bytes": 62
+  },
+  {
+   "file": "cloadsec.dat",
+   "sha256": "89766dc4892c496c20babd2b74b2cddb365847be07a5c2cfe6c4036087ba4750",
+   "bytes": 155
+  },
+  {
+   "file": "cloadsor.dat",
+   "sha256": "def3e39109a0434698d27418cc3963c533e41691c33ead76ed3a2673bb5e3a77",
+   "bytes": 62
+  },
+  {
+   "file": "cloadspa.dat",
+   "sha256": "0a403ff5c95baf0bb5185337cd73d61efe9d23951c9b49bb25958efe9155280e",
+   "bytes": 62
+  },
+  {
+   "file": "combmeco.dat",
+   "sha256": "40890b3c6b9594ae6f9aece93dadd04fb53f13913e330aea4bcb5a8d3dc57a0f",
+   "bytes": 44832
+  },
+  {
+   "file": "combmeec.dat",
+   "sha256": "d0779aeca7d27efd629b309dcf97a39a1a2e8b490db52c6e66294c232b2ffcd6",
+   "bytes": 1256
+  },
+  {
+   "file": "csumcirc.dat",
+   "sha256": "021f5248d0cc316433753de4c305453372c237729e83a54a7a320671b51c6c6d",
+   "bytes": 7702
+  },
+  {
+   "file": "ctermico.dat",
+   "sha256": "6a2adb65b01430818115a45306ec5027084a84e342f58f674cf055cf358689fb",
+   "bytes": 24066
+  },
+  {
+   "file": "ctermiec.dat",
+   "sha256": "b9d47dcc6d3982addb6d190da69ba55b430fc4e57f7ab08fd8ea239358160f3c",
+   "bytes": 30396
+  },
+  {
+   "file": "ctermipa.dat",
+   "sha256": "a85bc4d94141b0a195c25af1999cbb0d4891bcf4d34b7348057fe91cf08c9225",
+   "bytes": 434
+  },
+  {
+   "file": "darea.dat",
+   "sha256": "2b785ecc3f4e83726682f660129d3c0744a752a01b7332741b88670670bef83c",
+   "bytes": 174
+  },
+  {
+   "file": "datdgme05.dat",
+   "sha256": "2afe15b08f5b9bcaea0a31c15d386927a08c143486af13a224fbcaa71efd5c92",
+   "bytes": 8428
+  },
+  {
+   "file": "dbf005co.dat",
+   "sha256": "bfe87add6e9b354cfec2405a2dfa42df7fc6577921c9d657cd42046ec63db478",
+   "bytes": 85305
+  },
+  {
+   "file": "dbf005ec.dat",
+   "sha256": "cd5954fde3c53111a3e1c82baa2797280a48a27e66e8964622a470e1befe0f24",
+   "bytes": 36630
+  },
+  {
+   "file": "dbf005pa.dat",
+   "sha256": "48c2e9290e56737e6a4d52d85fd58e686ebb6ba647600118b131bcb33fb06686",
+   "bytes": 330
+  },
+  {
+   "file": "dbfw05co.bak",
+   "sha256": "de8526ee88887856cb757df5070cd6ae3c9603e7aab32c49cdad443c153b833a",
+   "bytes": 85028
+  },
+  {
+   "file": "dbus.dat",
+   "sha256": "6a49c0af9de2f586440fa9b54f7b0effa5a35d2bd2bcbdf9af7c5ff65f2b6af2",
+   "bytes": 150660
+  },
+  {
+   "file": "dcirc.dat",
+   "sha256": "74a736ab4306af54e65a2e0760002a5a1b0d7a03d32ebbaf56d6bbb4e8c69aaa",
+   "bytes": 127595
+  },
+  {
+   "file": "deme05co.dat",
+   "sha256": "0225fdd7a9ab9ccd9b4d2474b469e6f4b1fac4f89aa1ee7533d3ea3a4f435c9e",
+   "bytes": 6786
+  },
+  {
+   "file": "deme05ec.dat",
+   "sha256": "7ed220061c711824758efa2c30ccb144f9bb43e02a99df6c2b4c1f8222d88e61",
+   "bytes": 23624
+  },
+  {
+   "file": "deme05or.dat",
+   "sha256": "5f593ca6a0420a480f0bdbe29807e23d35b3ae0cc30f23dc6c8987f10573cd2e",
+   "bytes": 7196
+  },
+  {
+   "file": "deme05pa.dat",
+   "sha256": "99e7888b50a092653582813280c284e0150f626f7cb83ccd2eb0a50c3e6979a5",
+   "bytes": 5556
+  },
+  {
+   "file": "estima.dat",
+   "sha256": "92591eb9e98eed89919c6b42977fc4b1deed3b0e2effe301ff3182694d9c650d",
+   "bytes": 3007
+  },
+  {
+   "file": "fuelmeec.dat",
+   "sha256": "8d653d16124f213ec6af0da60c9adbd8b8264c4644bfd4abac0fb9257efbfb71",
+   "bytes": 2002
+  },
+  {
+   "file": "furameco_.dat",
+   "sha256": "9daba39dd31b8840b26ff3cf699f18096e325c88c13c7849c4a5dbe09eb3d45e",
+   "bytes": 27162
+  },
+  {
+   "file": "gndme05ec.dat",
+   "sha256": "76d4d81ae1d9e2ded7ab6ecd16fa90d79b6165f8a088e8c72604e235eb0fa7ae",
+   "bytes": 10504
+  },
+  {
+   "file": "graficos.dat",
+   "sha256": "304d2083f89d23de70f87cdb630c4ed95820f6504834db771bf1a8ccdff837f3",
+   "bytes": 759
+  },
+  {
+   "file": "hinflw.dat",
+   "sha256": "edc9d04832b8ea84379f176102dff11402a7be2a8968cc9216d221f72e054f09",
+   "bytes": 945204
+  },
+  {
+   "file": "hparam.dat",
+   "sha256": "380dffcfe046c41980fce527a74485b014300913b2ad008315b62fd5a0c33e95",
+   "bytes": 84672
+  },
+  {
+   "file": "htopol.dat",
+   "sha256": "0f5f7cec03699e3d3c2b94d993cd439e903f7b26bd16efd213414cc9c47c43de",
+   "bytes": 8038
+  },
+  {
+   "file": "index.dat",
+   "sha256": "a743db3b13b637b8eafb3ddccab18148210b8e9c745d6f96312deea1406478bf",
+   "bytes": 13384
+  },
+  {
+   "file": "marea005.dat",
+   "sha256": "b7d4b2fcb214974804d0453bc3ad689f8e0eb0f9c5c468100c2df9d44454cb16",
+   "bytes": 1479
+  },
+  {
+   "file": "masterconverter.ok",
+   "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+   "bytes": 3
+  },
+  {
+   "file": "mcesp005co.dat",
+   "sha256": "faaa3545a49cb70992be6b283af9416d0c228dfed97e16891bfc4a6a1a1de1ee",
+   "bytes": 135
+  },
+  {
+   "file": "mcesp005ec.dat",
+   "sha256": "098152fd106800b1d8734adf154f1a5fd2e1765903bbba8626b8e9911c681d50",
+   "bytes": 1287
+  },
+  {
+   "file": "mcirc.dat",
+   "sha256": "db017114f44eebd13c2f04b69f5323947922f49b5dfe96901e9a6b462fa4b359",
+   "bytes": 20224
+  },
+  {
+   "file": "mgndec.dat",
+   "sha256": "fd6b468f5af3924f5adafb12ca689eb0bce7d699c3edba2a821d1c300de0f2a7",
+   "bytes": 684
+  },
+  {
+   "file": "mhidroco.dat",
+   "sha256": "02f9266a7e0419a05b2437cacfdfab829f4b80e3cb9e1dc951c4c90789a2a72d",
+   "bytes": 66809
+  },
+  {
+   "file": "mhidroec.dat",
+   "sha256": "7610bca3045ec53d25b245f5f02d39e77733c462f33025ac696ed8f1646034b2",
+   "bytes": 68248
+  },
+  {
+   "file": "msumcirc005.dat",
+   "sha256": "fe34f61b1cb5afd11da118066dd01b0508c4fd357bde0cc4daa673a227787201",
+   "bytes": 327
+  },
+  {
+   "file": "mtermico.dat",
+   "sha256": "39ef79ddd82bca3ed4419b619b384ac8b153319fc059b0e5f8c1ce5484cc66d6",
+   "bytes": 19277
+  },
+  {
+   "file": "mtermiec.dat",
+   "sha256": "196198989831eeaae541232d8f7d28a81d8b41519d3c5d8e30d69a4be8b875c8",
+   "bytes": 10504
+  },
+  {
+   "file": "pmhimeco.dat",
+   "sha256": "ad0ec7a17ef2ec511820a70768fbf4c0e53a06094879b991024aa6c55a169301",
+   "bytes": 8826
+  },
+  {
+   "file": "pmhimeec.dat",
+   "sha256": "524a0086eddf6f575a83622fc2eee2f47f0455d5beeb4848a4d0cc6013ed82df",
+   "bytes": 3132
+  },
+  {
+   "file": "pmtrmeco.dat",
+   "sha256": "da57a71064a6862184d4e38421436b1ea3d52eea9e34470d6279120b943b7873",
+   "bytes": 7518
+  },
+  {
+   "file": "pmtrmeec.dat",
+   "sha256": "0dfb619583134b416af1c2c8825ea0cad67226604b36705c7b1389eb3a7de184",
+   "bytes": 78274
+  },
+  {
+   "file": "resgerec.dat",
+   "sha256": "fcf00ce96385fe7d5bcd8e696b198feaeb0048c7146962303a56dabcf0f0e8e7",
+   "bytes": 142
+  },
+  {
+   "file": "rgme05co.dat",
+   "sha256": "3cb3d91baaf196149d2d8dc1b2882dd85b50ab91b6e54114eca37d9457964841",
+   "bytes": 211339
+  },
+  {
+   "file": "rgme05ec.dat",
+   "sha256": "0fe3204e0cb25c87e608402fe09e2b2a198659db35c0cf5281502e7afe6e647a",
+   "bytes": 308632
+  },
+  {
+   "file": "rgme05pe.dat",
+   "sha256": "16ecb8c6fa4fa786f10527a31fc4a92de8d393a4ae059a5e02ff94980b5e67c3",
+   "bytes": 2806
+  },
+  {
+   "file": "riegmeec.dat",
+   "sha256": "a5fe03462a46d724c33493290d75f20c3ad987c8e877549aa36440832f9f40b5",
+   "bytes": 10712
+  },
+  {
+   "file": "rsme05ec.dat",
+   "sha256": "56d050853367eaf276c049c0b871fc9f954d18ec02ebf6b97bf32e7263b61e75",
+   "bytes": 13994
+  },
+  {
+   "file": "sddp.bak",
+   "sha256": "386a134b7250ebc480e5a2c8f97bd59a960faca8301a578f6d4ba073a6e080da",
+   "bytes": 2956
+  },
+  {
+   "file": "sddp.dat",
+   "sha256": "386a134b7250ebc480e5a2c8f97bd59a960faca8301a578f6d4ba073a6e080da",
+   "bytes": 2956
+  },
+  {
+   "file": "stype.dat",
+   "sha256": "a8265ea5e880bf26808b352d5cc8e58baa006265d957ecc2151cdb9d6b3a6687",
+   "bytes": 58
+  },
+  {
+   "file": "unimon.dat",
+   "sha256": "39cbfd0d34cbd577cfae4dcc70c4a474cc5649c9b36c278eaf0f62f036db769b",
+   "bytes": 39
+  },
+  {
+   "file": "valemeco.dat",
+   "sha256": "0e501928821337a833501d58da6e8a0a673207069bc8e07b9bed5e334d5a9313",
+   "bytes": 34778
+  },
+  {
+   "file": "valemeec.dat",
+   "sha256": "5cb425be1fa7a73f6f6e24d81de23444c3fe7170f6ea3eb6a992eba63bdac35e",
+   "bytes": 2248
+  },
+  {
+   "file": "vespmeco.dat",
+   "sha256": "1d5a71fe427f3bcdc6c80c15504036f7d2415c8b58a39d7b079ecf6037c4ca04",
+   "bytes": 3864
+  },
+  {
+   "file": "vminmeco.dat",
+   "sha256": "6765db7e2154469aa0c2804c493d2c4dd6537e10167e71f7bf5669f923ceb315",
+   "bytes": 46382
+  },
+  {
+   "file": "vminmeec.dat",
+   "sha256": "63d7c8d9644859bf9927cae7289231405ca8ec08dd8dd0a676932ce01ebe203d",
+   "bytes": 3470
+  },
+  {
+   "file": "volmorco.dat",
+   "sha256": "af81a553d04aa99a7dd5794666a29ece61f489437030a33a75b1c67daa546b97",
+   "bytes": 86
+  }
+ ]
+}

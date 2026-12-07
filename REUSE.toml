@@ -43,6 +43,16 @@ SPDX-FileCopyrightText = [
 ]
 SPDX-License-Identifier = "LicenseRef-third-party-no-licence AND CC0-1.0"
 
+# ---- Colombia: UPME (SDDP database not redistributed; case derived)
+[[annotations]]
+path = "colombia/**/case/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "Unidad de Planeación Minero Energética (UPME), Colombia",
+  "2026 The gtopt authors (conversion layer only)",
+]
+SPDX-License-Identifier = "LicenseRef-third-party-no-licence AND CC0-1.0"
+
 # ---- Australia: AEMO (used under AEMO's copyright permissions)
 [[annotations]]
 path = "australia/**/source/**"

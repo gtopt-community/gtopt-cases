@@ -38,6 +38,7 @@ rewrite the git history and ask GitHub Support to purge cached views; see
 | CEN — PCP daily programme (PLEXOS model bases) | `chile/daily_scheduling/pcp_*` (28: 14 cases + 14 source-only days) | Coordinador Eléctrico Nacional (CEN), Chile | No open licence stated; public CEN publications, CEN keeps the rights; check CEN terms before redistribution | PLEXOS input bundles (`DATOS*.zip.xz`) + gtopt cases (14 days); input bundles only (4 source-only days); README and catalog entry only (10 source-only days fetched by `tools/get_case.py fetch` from the public `PLEXOS<date>.zip` files on www.coordinador.cl, to keep the repository under its size limit); PLEXOS results (`RES*.zip`) not redistributed |
 | CEN — PLP medium/long-term programme | `chile/medium_long_term/plp_*` (3) | Coordinador Eléctrico Nacional (CEN), Chile | As above | PLP inputs + gtopt cases |
 | CEN — transmission planning PET 2027 (PLP-PET27) | `chile/transmission_planning/plp_pet27/*` (6) | Coordinador Eléctrico Nacional (CEN), Chile | As above | PLP inputs (Diagnóstico Anexo IV.1) + gtopt cases + Anexo II methodology PDF |
+| UPME — PSR SDDP database of the *Plan de Expansión de Referencia Generación – Transmisión 2015-2029*, scenario 12 (monthly, uninodal) | `colombia/medium_long_term/upme_2015_uninodal` | Unidad de Planeación Minero Energética (UPME), Colombia | No licence or reuse terms stated; the SDDP database is not hosted publicly by the UPME; UPME keeps the rights | Source files NOT redistributed (names + sha256 in `source_manifest.json`); gtopt case only |
 | AMM / EOR — PSR NCP daily/weekly programme | `guatemala/daily_scheduling/ncp_*` (2) | Administrador del Mercado Mayorista (AMM) and Ente Operador Regional (EOR) | No open licence stated; public AMM/EOR publications, they keep the rights; check their terms | Selected converter inputs (xz) + gtopt cases; original `.rar` archives and operator results not redistributed |
 | AMM — PSS®E long-term study (BDD 2026-2027) | `guatemala/medium_long_term/psse_bdd_2026-2027/*` (6) | AMM (and EOR for regional data) | As above | PSS®E `.raw` / spreadsheets (xz) + gtopt cases |
 | SEM Committee — SEM-25-010, SEM PLEXOS Forecast Model 2024-2032 (public version) | `ireland/unit_commitment/sem_2025w03`, `w16`, `w29`, `w42` | SEM Committee: Commission for Regulation of Utilities (CRU), Ireland, and Utility Regulator (UR), Northern Ireland; model by NERA Economic Consulting | No licence stated; redistribution needs the publishers' written permission | **Nothing redistributed**: README and catalog entry only; `tools/get_case.py fetch` downloads and converts the public files locally |
@@ -163,6 +164,26 @@ rewrite the git history and ask GitHub Support to purge cached views; see
   Reserva Firme Objetivo 2026-2029, Anexo D; converted to gtopt by the
   gtopt authors."*
 - See [`peru/README.md`](peru/README.md).
+
+### UPME (Colombia)
+
+- Publisher: Unidad de Planeación Minero Energética, <https://www.upme.gov.co>.
+- Source: PSR SDDP database `baseUPME.mes_15anos_uninodal`, case *Esc
+  12* (monthly, 2015-2030, uninodal), taken to be long-term scenario 12
+  of the *Plan de Expansión de Referencia Generación – Transmisión
+  2015-2029* (UPME, December 2015;
+  <https://rise.esmap.org/data/files/library/colombia/Renewable%20Energy/Colombia_Plan_GT_2015-2029_VF_22-12-2015.pdf>,
+  adopted by Resolución MinMinas 40095 de 2016).  The SDDP database is
+  not hosted publicly by the UPME; its file names and sha256 are in
+  `colombia/medium_long_term/upme_2015_uninodal/source_manifest.json`.
+- Terms: no licence or reuse terms stated.  The source files are not
+  redistributed here; the derived gtopt case is, with attribution,
+  removable on request.
+- Attribution: *"Source: UPME (Unidad de Planeación Minero Energética,
+  Colombia), SDDP database of the Plan de Expansión de Referencia
+  Generación – Transmisión 2015-2029, scenario 12; converted to gtopt by
+  the gtopt authors."*
+- See [`colombia/README.md`](colombia/README.md).
 
 ### MATPOWER `case3375wp` (Poland)
 

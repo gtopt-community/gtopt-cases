@@ -24,6 +24,10 @@
   (`Base_de_datos_Programacion_<years>_Definitiva.rar`, AMM programmes
   portal), converted with `sddp2gtopt`; converter inputs kept in `source/`
   (xz), archives not redistributed.
+* **Colombia**: UPME PSR SDDP database of the Plan de Expansión de
+  Referencia Generación – Transmisión 2015-2029, scenario 12, converted
+  with `sddp2gtopt`; the database is not hosted publicly by the UPME and
+  is not redistributed (file names + sha256 in `source_manifest.json`).
 * **Peru**: COES PSR SDDP base cases (`DatosSDDP_CasoBase.zip`, Anexo D of
   the MRFO 2026-2029 study), converted with `sddp2gtopt`; converter inputs
   kept once in `source/` (xz), archive not redistributed.
