@@ -1,0 +1,552 @@
+{
+ "mode": "state",
+ "reservoir": "CL_COLBUN",
+ "upstream": [
+  "CL_CIPRESES",
+  "CL_PEHUENCHE"
+ ],
+ "original_emin": "cl_emin_rules",
+ "physical_emin_hm3": 381.6243,
+ "months": [
+  {
+   "stage": 1,
+   "floor_hm3": 1048.077,
+   "refill_hm3": 238.938,
+   "driest_hydrology": 2021,
+   "lowest_start_hm3": 1119.731,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 1048.077,
+   "deliverable_end_hm3": 1048.077,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    115.771,
+    60.174
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    862.4,
+    1799.9
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 2,
+   "floor_hm3": 1048.077,
+   "refill_hm3": 136.564,
+   "driest_hydrology": 2009,
+   "lowest_start_hm3": 1048.077,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 1048.077,
+   "deliverable_end_hm3": 1048.077,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    779.0,
+    1625.7
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 3,
+   "floor_hm3": 1048.077,
+   "refill_hm3": 143.375,
+   "driest_hydrology": 2009,
+   "lowest_start_hm3": 1048.077,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 1048.077,
+   "deliverable_end_hm3": 1048.077,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    862.4,
+    1799.9
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 4,
+   "floor_hm3": 381.624,
+   "refill_hm3": 140.435,
+   "driest_hydrology": 2009,
+   "lowest_start_hm3": 1048.077,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 381.624,
+   "deliverable_end_hm3": 381.624,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    834.6,
+    1741.8
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 5,
+   "floor_hm3": 381.624,
+   "refill_hm3": 154.463,
+   "driest_hydrology": 2015,
+   "lowest_start_hm3": 381.624,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 381.624,
+   "deliverable_end_hm3": 381.624,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    862.4,
+    1799.9
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 6,
+   "floor_hm3": 381.624,
+   "refill_hm3": 218.039,
+   "driest_hydrology": 2015,
+   "lowest_start_hm3": 381.624,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 381.624,
+   "deliverable_end_hm3": 381.624,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    834.6,
+    1741.8
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 7,
+   "floor_hm3": 587.756,
+   "refill_hm3": 190.89,
+   "driest_hydrology": 2021,
+   "lowest_start_hm3": 381.624,
+   "a": 0.01155,
+   "c_upstream": [
+    0.01155,
+    0.01155
+   ],
+   "b": 566.821,
+   "deliverable_end_hm3": 572.514,
+   "gap_hm3": 15.242,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    862.4,
+    1799.9
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0043,
+   "gaming_ok": true
+  },
+  {
+   "stage": 8,
+   "floor_hm3": 796.036,
+   "refill_hm3": 309.543,
+   "driest_hydrology": 2019,
+   "lowest_start_hm3": 572.514,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 796.036,
+   "deliverable_end_hm3": 796.036,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    862.4,
+    1799.9
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 9,
+   "floor_hm3": 996.2,
+   "refill_hm3": 389.681,
+   "driest_hydrology": 1970,
+   "lowest_start_hm3": 796.036,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 996.2,
+   "deliverable_end_hm3": 996.2,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    834.6,
+    1741.8
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 10,
+   "floor_hm3": 1013.191,
+   "refill_hm3": 644.664,
+   "driest_hydrology": 2019,
+   "lowest_start_hm3": 996.2,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 1013.191,
+   "deliverable_end_hm3": 1013.191,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    862.4,
+    1799.9
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 11,
+   "floor_hm3": 1047.942,
+   "refill_hm3": 480.816,
+   "driest_hydrology": 2021,
+   "lowest_start_hm3": 1013.191,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 1047.942,
+   "deliverable_end_hm3": 1047.942,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    834.6,
+    1741.8
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  },
+  {
+   "stage": 12,
+   "floor_hm3": 1047.942,
+   "refill_hm3": 247.725,
+   "driest_hydrology": 2021,
+   "lowest_start_hm3": 1047.942,
+   "a": 0.0,
+   "c_upstream": [
+    0.0,
+    0.0
+   ],
+   "b": 1047.942,
+   "deliverable_end_hm3": 1047.942,
+   "gap_hm3": 0.0,
+   "upstream_lowest_start_hm3": [
+    4.716,
+    106.583
+   ],
+   "upstream_end_floor_hm3": [
+    4.716,
+    106.583
+   ],
+   "transfer_cap_hm3": [
+    862.4,
+    1799.9
+   ],
+   "transfer_cap_binds": [
+    false,
+    false
+   ],
+   "grid_excess_hm3": 0.0,
+   "probe_infeasible": [],
+   "upstream_link_m3s": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "k_m3s_per_hm3": 0.0,
+   "gaming_ok": true
+  }
+ ]
+}

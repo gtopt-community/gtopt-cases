@@ -1,0 +1,36 @@
+{
+ "peak": {
+  "unit": "BO_T_SantaCruz",
+  "usd_mwh": 99.70400000000001,
+  "gcost": 8.704,
+  "fuel": "BO_gas_SIN",
+  "fuel_price": 6.5,
+  "heat_rate": 14.0
+ },
+ "reservoirs": {
+  "BO_R_Corani": {
+   "mode": "hard",
+   "why": "efin=eini deliverable in every screened hydrology"
+  },
+  "BO_R_Zongo": {
+   "mode": "hard",
+   "why": "efin=eini deliverable in every screened hydrology"
+  },
+  "BO_R_Taquesi": {
+   "mode": "hard",
+   "why": "efin=eini deliverable in every screened hydrology"
+  },
+  "BO_R_Miguillas": {
+   "mode": "hard",
+   "why": "efin=eini deliverable in every screened hydrology"
+  },
+  "BO_R_SanJacinto": {
+   "mode": "hard",
+   "why": "efin=eini deliverable in every screened hydrology"
+  },
+  "BO_R_Misicuni": {
+   "mode": "soft",
+   "why": "efin=eini undeliverable: screen lowered 97.5024 -> 95.25651866586303 (gap 1.270857334136963, hydrologies [1970])"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+# -*- mode: ampl; -*-
+# =============================================================================
+# San Jacinto multipurpose project (Proyecto Multiple San Jacinto, Tarija)
+# Irrigation right of the reservoir for the cl_bo_bid_tor study case
+# =============================================================================
+#
+# PRIVATE STUDY FILE (study/cl-bo-interconnect).  Hand-written; the build
+# script (scripts/tor_bo.py, install_pampl) rewrites only the `# @build`
+# line.
+#
+# Context and sources
+#   * PROMETA / SEDEGIA / GAD Tarija, "Registro de Presas, Embalses ...
+#     Tarija 2022" (prometa.org.bo): 62.9 hm3 total, 45.4 hm3 useful at
+#     design, irrigation 3000 ha, main canals 27.9 km, canal capacity
+#     1710 l/s "para riego"; uses in priority order irrigation, power,
+#     tourism; operator PMSJ (GAD Tarija).  (H)
+#   * Perales et al. 2024, Tecnologia y Ciencias del Agua 15(5): about
+#     3 hm3 of extra sediment.  (H)
+#   * CNDC volumes 2002-2025: drawdown for irrigation in Oct-Nov.  (M)
+#   * CPE Art. 374: irrigation ranks above power.  (H)
+#   * The operating rule itself is not published (gap).
+#
+# Topology (gtopt names in brackets)
+#
+#     San Jacinto reservoir [Reservoir BO_R_SanJacinto, junction BO_J_SanJacinto]
+#        |            \
+#        |             \--> irrigation canal, 1.71 m3/s May-Nov
+#        |                  [FlowRight BO_FR_SanJacinto_irrigation]
+#        v
+#     San Jacinto powerhouse (7.6 MW) [Waterway BO_W_SanJacinto] -> river
+#
+#   The canal is taken at the reservoir, upstream of the turbines (L).
+#
+# Name mapping
+#   Concept                    JSON element (build script)          PAMPL row
+#   -------------------------  -----------------------------------  ------------------------
+#   storage, physical bounds   Reservoir BO_R_SanJacinto            --
+#   irrigation canal           FlowRight BO_FR_SanJacinto_irrigation sanjacinto_irrigation
+#                                (fmax = 1.71 m3/s May-Nov)
+#
+# Units: energy units of the plant, 1 m3/s = 3.6 k MW-eq (k GWh/hm3, the
+# production factor from CNDC 2025, M).  Penalty US$/(m3/s.h) / (3.6 k).
+# =============================================================================
+
+param k_sanjacinto = 0.0974582330221;  # @build  GWh/hm3, San Jacinto production factor (M)
+param c_flow_sj = 3.6 * k_sanjacinto;
+
+param pen_irr_sj_usd = 12000;  # irrigation, REPORT rank 3 (L)
+param h_irr_sj = 1;  # @build  1 = hard (native, hard): 1.71 m3/s is met in all 25 hydrologies with perfect operation
+param pen_irr_sj = (1 - h_irr_sj) * pen_irr_sj_usd / c_flow_sj;
+
+#                     Jan Feb Mar Apr May   Jun   Jul   Aug   Sep   Oct   Nov   Dec
+param irr_sj_m3s = 1.71;   # canal capacity, May-Nov (H/M)
+param irr_sj = c_flow_sj * irr_sj_m3s;   # MW-eq (one named param per product in a constraint)
+param irr_sj_mw[month] = [0, 0, 0, 0, irr_sj, irr_sj, irr_sj, irr_sj, irr_sj, irr_sj, irr_sj, 0];
+#   canal capacity 1.71 m3/s (H) used as the May-Nov requirement (M: dry
+#   season, consistent with the Oct-Nov drawdown)
+
+# =============================================================================
+# 1. Irrigation right
+#    What : the irrigation canal at full capacity in the dry season.
+#    Units: MW-eq per block.
+#    HARD in native / hard (perfect operation meets it in all 25
+#    hydrologies: San Jacinto stays above 32 hm3 in the driest one);
+#    SOFT 12000 US$/(m3/s.h) in native_v1 / soft.
+# =============================================================================
+constraint sanjacinto_irrigation "San Jacinto irrigation canal 1.71 m3/s May-Nov" penalty pen_irr_sj:
+  flow_right('BO_FR_SanJacinto_irrigation').flow >= irr_sj_mw;

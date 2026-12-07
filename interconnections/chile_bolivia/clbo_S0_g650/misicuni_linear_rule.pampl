@@ -1,0 +1,76 @@
+# =============================================================================
+# Misicuni shortage stages as linear rows on the stage-start volume
+# (cl_bo_bid_tor, --misicuni-rule linear, the default)
+# =============================================================================
+#
+# Why: the shortage stages of the Lineamientos are step functions of the
+# reservoir volume (REPORT bolivia_embalses, H thresholds):
+#   community compensation  cap 0.181 m3/s at or below 54.8 hm3 (emergency),
+#                           0.650 m3/s above
+#   irrigation Ramales      cap 0 at or below 92.5 hm3 (scarcity),
+#                           0.98 m3/s above
+# As a native RightBoundRule (--misicuni-rule step) the cap is set outside
+# the LP from the trial volume, so it never enters the Benders cut and the
+# SDDP cuts are not valid: a deterministic 1-year SDDP of the hard case ends
+# with LB > UB (gap -21.7 %; without the rule +1.8 %).  A step is not
+# concave, so no exact convex form exists.
+#
+# What: each step is replaced by its least-relaxing concave majorant, the
+# upper concave hull through the step corners over the state domain
+# [dead volume 19.0 hm3, NAMO]:
+#   cap(V) = min(b, a + (b - a) * (V - V0) / (T - V0)),   V0 = 19.0 hm3
+# The flat part b is the FlowRight's monthly fmax (<= b in every month), so
+# only the sloped row is written here.  V is reservoir('...').eini, the
+# stage-start volume: at a phase start it is the SDDP state column (sini)
+# whose reduced cost forms the cut, so the row's dual enters the cut.
+#
+# Relaxation against the step (worst at V just below T, zero at V0 and >= T):
+#   community   extra = 0.469 * (V - 19.0) / 35.8 m3/s, worst 0.469 m3/s
+#               (below 54.8 hm3; mean over [19.0, 54.8] 0.234 m3/s)
+#   irrigation  extra = 0.98 * (V - 19.0) / 73.5 m3/s, worst 0.98 m3/s
+#               (below 92.5 hm3; mean over [19.0, 92.5] 0.49 m3/s)
+# The caps are upper bounds on withdrawals; the shortfall below the soft
+# demand rows of misicuni.pampl is still paid.
+#
+# Units: flows in MW-eq (m3/s x lr_c_flow, lr_c_flow = 3.6 k), volumes in GWh
+# (hm3 x k); slopes in MW-eq per GWh = 3.6 * dq / dV.  The shortage stages
+# are operating rules (class b): hard in --bo-rules native and hard (perfect
+# operation with the hard targets never reaches them), priced in native_v1 /
+# soft above the use they restrict (community 25000, irrigation 15000
+# US$/(m3/s.h) against 20000 / 12000 for the shortfall, L).  The right-hand side is >= 0 for every volume at or
+# above the dead volume (the element emin).
+# Every param carries the lr_ prefix: gtopt rejects a param that another
+# PAMPL file (misicuni.pampl) already defines.
+# =============================================================================
+
+param lr_k_misicuni = 0.902784101822;  # @build  GWh/hm3, Misicuni production factor (M)
+param lr_c_flow = 3.6 * lr_k_misicuni;     # MW-eq per m3/s
+param lr_h_caps = 1;  # @build  1 = hard caps (--bo-rules native, hard)
+param lr_pen_comm_cap = (1 - lr_h_caps) * 25000 / lr_c_flow;
+param lr_pen_irr_cap = (1 - lr_h_caps) * 15000 / lr_c_flow;
+
+param lr_v0_hm3 = 19.0;          # dead volume = Reservoir.emin (H)
+param lr_t_emerg_hm3 = 54.8;     # emergency volume (H)
+param lr_t_scarc_hm3 = 92.5;     # scarcity volume (H)
+param lr_comm_alert_m3s = 0.181; # cap at or below the emergency volume (H)
+param lr_comm_full_m3s = 0.650;  # cap above it (H)
+param lr_irr_full_m3s = 0.98;    # irrigation cap above the scarcity volume (H/L)
+
+# intercept (MW-eq) of each hull segment.  The slopes (MW-eq per GWh,
+# 3.6 * dq / dV, independent of k) are written as literal arithmetic in the
+# rows: gtopt 963cce3bd8 rejects param * variable in a constraint
+# ("Non-linear product", same limit as param * param).
+param lr_a_comm = lr_c_flow * lr_comm_alert_m3s - lr_c_flow * (lr_comm_full_m3s - lr_comm_alert_m3s) * lr_v0_hm3 / (lr_t_emerg_hm3 - lr_v0_hm3);
+param lr_a_irr = 0 - lr_c_flow * lr_irr_full_m3s * lr_v0_hm3 / (lr_t_scarc_hm3 - lr_v0_hm3);
+
+# =============================================================================
+# Community compensation cap (emergency stage), concave hull
+# =============================================================================
+constraint misicuni_comm_cap "Chijllawiri compensation cap, emergency stage (hull)" penalty lr_pen_comm_cap:
+  flow_right('BO_FR_Misicuni_community').flow - 3.6 * (0.650 - 0.181) / (54.8 - 19.0) * reservoir('BO_R_Misicuni').eini <= lr_a_comm;
+
+# =============================================================================
+# Irrigation cap (scarcity stage), concave hull
+# =============================================================================
+constraint misicuni_irr_cap "Ramales irrigation cap, scarcity stage (hull)" penalty lr_pen_irr_cap:
+  flow_right('BO_FR_Misicuni_irrigation').flow - 3.6 * 0.98 / (92.5 - 19.0) * reservoir('BO_R_Misicuni').eini <= lr_a_irr;

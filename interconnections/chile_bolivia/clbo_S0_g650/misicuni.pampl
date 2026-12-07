@@ -1,0 +1,364 @@
+# -*- mode: ampl; -*-
+# =============================================================================
+# Misicuni multipurpose system (Sistema Multiple Misicuni, Cochabamba)
+# Operating rules of the reservoir for the cl_bo_bid_tor study case
+# =============================================================================
+#
+# PRIVATE STUDY FILE (study/cl-bo-interconnect).  Hand-written; the study
+# build script (scripts/tor_bo.py, install_pampl) copies it into the case and
+# replaces ONLY the lines marked `# @build` (plant factor k, the per-rule
+# hard switches of --bo-rules).  Everything else is read as written.
+#
+# ---------------------------------------------------------------------------
+# Legal and institutional context
+# ---------------------------------------------------------------------------
+#
+# * CPE (Constitution of Bolivia, 2009) Arts. 373-376; Art. 374: water for
+#   human consumption has priority, then irrigation / food security, then
+#   other uses (power).  (H)
+# * "Lineamientos de Gestion y Protocolo de Planificacion, Operacion y
+#   Distribucion de Agua del Sistema Multiple Misicuni", 1st ed. Sept 2019,
+#   working group MMAyA (UD Valles), GAD Cochabamba, Empresa Misicuni, ENDE
+#   (bivica.org/files/5521_gesion-sistema-multiple_Misicuni.pdf): levels,
+#   rule curve, shortage stages, ecological flow, Chijllawiri compensation,
+#   design demands.  (H)
+# * SEMAPA agreement (convenio Misicuni-SEMAPA): raw water to Cercado "up to
+#   1000 l/s" (Misicuni PEE 2024-2025, p. 37).  Actual delivery 2023:
+#   0.49-0.67 m3/s (Rendicion de cuentas 2023).  (H)
+# * SENARI (Servicio Nacional de Riego) Res. Adm. de Directorio 07/2022:
+#   "Autorizacion Transitoria Especial" for the use of Misicuni water for
+#   irrigation, 3 years, zones Este / Central / Oeste (PEE 2024-2025).  (H)
+# * Electric dispatch: the Misicuni hydro plant (CHM, ENDE) turbines all
+#   drinking and irrigation water first; the uses are served below the
+#   powerhouse.  (H, Lineamientos)
+#
+# ---------------------------------------------------------------------------
+# Water-system topology (gtopt names in brackets)
+# ---------------------------------------------------------------------------
+#
+#        Misicuni dam / reservoir            [Reservoir BO_R_Misicuni,
+#        NAMO 182.6 hm3                       junction BO_J_Misicuni]
+#            |            \
+#            |             \--> ecological release 0.20 m3/s -> Misicuni river
+#            |                  [FlowRight BO_FR_Misicuni_ecological]
+#            |
+#        headrace tunnel  [Waterway BO_W_Misicuni]   spillway [BO_W_Misicuni_spill]
+#            |                                                |
+#            v                                                |
+#        Misicuni powerhouse (CHM, 120 MW)                    |
+#        [Turbine / Generator of BO_W_Misicuni]               |
+#            |                                                |
+#            v                                                v
+#        Jove Rancho compensation pond   [Junction BO_J_Misicuni_out, drain]
+#            |       |          |            \
+#            |       |          |             \--> Chijllawiri river (CHM
+#            |       |          |                  discharge canal):
+#            |       |          |                  community compensation
+#            |       |          |                  [FlowRight BO_FR_Misicuni_community]
+#            |       |          v
+#            |       |     irrigation Ramal Este / Central / Oeste
+#            |       |     [FlowRight BO_FR_Misicuni_irrigation, one aggregate]
+#            |       v
+#            |   (PTAP Jove Rancho / Cala Cala)
+#            v
+#        SEMAPA drinking water (raw water to Cercado)
+#        [FlowRight BO_FR_Misicuni_drinking]
+#
+#   The pond (a few 0.1 hm3) is not a storage here: a junction with a free
+#   drain (L).  The Lineamientos give no separate numeric compensation at
+#   the dam; the only compensation value (Chijllawiri) is released through
+#   the CHM discharge canal, so it is drawn at the pond (H for the canal,
+#   L for the modelling choice).
+#
+# ---------------------------------------------------------------------------
+# Name mapping: physical concept <-> gtopt element (JSON) / row (this file)
+# ---------------------------------------------------------------------------
+#
+#   Concept                          JSON element (build script)      PAMPL row
+#   -------------------------------  -------------------------------  ------------------------------
+#   Storage, physical bounds         Reservoir BO_R_Misicuni           --
+#     (emin = dead volume 19.0 hm3,    (emin, emax, eini, efin)
+#      emax = NAMO 182.6 hm3)
+#   NAMINO 26.66 hm3                 --                                misicuni_namino
+#   Drought guard 50.54 hm3          --                                misicuni_drought_guard
+#   Flood guard 162.6 hm3            --                                misicuni_flood_guard
+#   SEMAPA drinking water            FlowRight BO_FR_Misicuni_drinking misicuni_drinking_floor,
+#                                      (fmax 1.0 m3/s, agreement)        misicuni_drinking_target
+#   Ecological flow                  FlowRight BO_FR_Misicuni_ecological misicuni_ecological
+#   Chijllawiri compensation         FlowRight BO_FR_Misicuni_community  misicuni_community
+#     + emergency stage (<= 54.8)      see below                       (cap at 0.181 m3/s)
+#   Irrigation Ramales E/C/O         FlowRight BO_FR_Misicuni_irrigation misicuni_irrigation
+#     + scarcity stage (<= 92.5)       see below                       (irrigation cut to 0)
+#
+#   The two shortage stages are steps of the stage-start volume.  PAMPL
+#   `if` is data-only, so a step cannot be a row.  Build switch
+#   --misicuni-rule (scripts/build_tor.py):
+#     linear (default)  concave-hull rows on reservoir eini (the SDDP state)
+#                       in misicuni_linear_rule.pampl: valid cuts, a
+#                       documented relaxation of the steps;
+#     step              native RightBoundRule of the FlowRight
+#                       (docs/irrigation-agreements.md), as in the Laja /
+#                       Maule agreements: the cap is set outside the LP, so
+#                       the cuts ignore it -- heuristic policy, LB not valid.
+#
+# ---------------------------------------------------------------------------
+# Zones and stages of the reservoir (Lineamientos 2019, H)
+# ---------------------------------------------------------------------------
+#
+#   level m a.s.l.   volume hm3   meaning                     model
+#   --------------   ----------   -------------------------   ------------------
+#   3780 (NAME)        210.0      maximum extraordinary       (above emax: spill)
+#   3774 (NAMO)        182.6      maximum normal operation    Reservoir.emax
+#   3769               162.6      flood guard (Dec-Mar, L)    soft upper row
+#                      92.5       scarcity: reduce use        irrigation cap (hull / RBR)
+#                      54.8       emergency: restrict use     compensation cap (hull / RBR)
+#   3735               50.54      drought guard               soft lower row
+#   3721.8 (NAMINO)    26.66      minimum operating level     HARD (native, hard) / soft
+#                      19.0       dead volume                 Reservoir.emin
+#
+#   Shortage stages are % of 182 hm3 in the Lineamientos (scarcity 50.8 %,
+#   emergency 30.1 %).  The 2025 season exceeded 3769 m, so the flood guard
+#   is treated as soft.
+#
+# ---------------------------------------------------------------------------
+# Units
+# ---------------------------------------------------------------------------
+#
+#   The Bolivian hydro model runs in ENERGY units of the plant: a flow of
+#   1 m3/s is 3.6 * k MW-eq and a volume of 1 hm3 is k GWh, with k the
+#   Misicuni production factor (GWh/hm3, from CNDC 2025 generation and
+#   volumes, M).  Every number below is written in m3/s, hm3 and US$ and
+#   converted with k inside the file.
+#   Penalties: flow rows US$ per (m3/s . h) / (3.6 k) = US$ per MW-eq.h;
+#   volume rows (scope stage) US$ per hm3 / k = US$ per GWh.
+#
+# =============================================================================
+
+# ---- build-time values (the build script rewrites these two lines) --------
+param k_misicuni = 0.902784101822;  # @build  GWh/hm3, Misicuni production factor (M)
+# --bo-rules (scripts/build_tor.py): 1 = HARD row (no slack; an infeasible
+# dry state is cut off by an SDDP feasibility cut), 0 = priced row.
+#   native (default)  hard first (owner 2026-12-06): every rule that
+#                     perfect operation meets in all 25 hydrologies is
+#                     hard (monthly balance screen, README); irrigation
+#                     hard up to irr_hard_m3s = 0.361 m3/s, the rest priced
+#   native_v1         only the rules binding by law, licence, agreement or
+#                     physics hard (drinking minimum, ecological flow,
+#                     Chijllawiri minimum, NAMINO)
+#   soft              everything priced (CNDC / PSR SDDP equivalent)
+#   hard              everything hard, irrigation 0.98 m3/s in full
+#                     (stress test)
+#   The flood guard (row 8) is priced in every mode: exceeded in 2025.
+param h_drink_floor = 1;  # @build  SEMAPA committed minimum 0.50 m3/s
+param h_drink = 1;  # @build  SEMAPA target 0.65 m3/s
+param h_eco = 1;  # @build  licensed ecological flow 0.20 m3/s
+param h_comm_floor = 1;  # @build  Chijllawiri compensation minimum 0.181 m3/s
+param h_comm = 1;  # @build  Chijllawiri full compensation (0.650 Sep-Dec)
+param h_irr = 1;  # @build  hard part of the irrigation target
+param irr_hard_m3s = 0.361;  # @build  m3/s of irrigation that is hard (May-Dec)
+# priced part of the irrigation target (row 5): --infeasible-rules adjust
+# (default) clips the target to the deliverable 0.361 m3/s, so nothing is
+# priced (0); split keeps the full 0.98 m3/s with a tie-breaker penalty on
+# the undeliverable remainder; native_v1 / soft price the full target
+param irr_soft_m3s = 0;  # @build  m3/s, row 5 right-hand side
+param pen_irr_usd = 12000;  # @build  US$/(m3/s.h), row 5 penalty
+param h_namino = 1;  # @build  NAMINO 26.66 hm3 (intake)
+param h_drought = 1;  # @build  drought guard 50.54 hm3
+
+param c_flow = 3.6 * k_misicuni;     # MW-eq per m3/s
+
+# ---- penalties, in the order of the REPORT (L): drinking > ecological ~
+#      compensation > irrigation > drought guard; US$/(m3/s.h) and US$/hm3
+param pen_drink_floor_usd = 60000;   # below the SEMAPA minimum (soft variant only)
+param pen_drink_usd = 30000;         # between minimum and target
+param pen_eco_usd = 20000;           # ecological flow (soft variant only)
+param pen_comm_usd = 20000;          # Chijllawiri compensation
+# pen_irr_usd (irrigation, 10000-15000 in the REPORT) is set at build
+param pen_namino_usd = 9.0e6;        # below NAMINO (soft variant only), US$/hm3
+param pen_drought_usd = 1.0e6;       # below the drought guard, US$/hm3
+param pen_flood_usd = 0.5e6;         # above the flood guard, US$/hm3
+
+# a switch = 1 makes its row hard: penalty 0
+param pen_drink_floor = (1 - h_drink_floor) * pen_drink_floor_usd / c_flow;
+param pen_eco = (1 - h_eco) * pen_eco_usd / c_flow;
+param pen_comm_floor = (1 - h_comm_floor) * pen_comm_usd / c_flow;
+param pen_namino = (1 - h_namino) * pen_namino_usd / k_misicuni;
+param pen_drink = (1 - h_drink) * pen_drink_usd / c_flow;
+param pen_comm = (1 - h_comm) * pen_comm_usd / c_flow;
+param pen_irr = pen_irr_usd / c_flow;
+param pen_irr_min = (1 - h_irr) * 12000 / c_flow;
+param pen_drought = (1 - h_drought) * pen_drought_usd / k_misicuni;
+param pen_flood = pen_flood_usd / k_misicuni;
+
+# ---- data -----------------------------------------------------------------
+param drink_floor_m3s = 0.50;    # SEMAPA actual 2023, low end (H)
+param drink_target_m3s = 0.65;   # SEMAPA actual 2023, high end (H)
+param eco_m3s = 0.20;            # ecological flow, all year (H/M)
+param comm_alert_m3s = 0.181;    # Chijllawiri compensation May-Aug (alert value, H)
+param comm_full_m3s = 0.650;     # Chijllawiri compensation Sep-Dec (H)
+param irr_m3s = 0.98;            # Ramales E/C/O irrigation May-Dec (H value, L months)
+param namino_hm3 = 26.66;        # NAMINO 3721.8 m (H)
+param drought_guard_hm3 = 50.54; # 3735 m (H)
+param flood_wet_hm3 = 162.6;     # flood guard Dec-Mar (H level, L months)
+param namo_hm3 = 182.6;          # NAMO (H)
+
+# --- the same in model units ------------------------------------------------
+# PAMPL constraints accept at most ONE named param in a product (a
+# param * param product is rejected as non-linear, gtopt 963cce3bd8), so
+# every right-hand side is converted here, in the param section, where
+# param expressions and lists of expressions are allowed.
+# A monthly param is used in a constraint by its bare name (`comm`, not
+# `comm[month]`): gtopt picks the value of the stage's month.
+param drink_floor = c_flow * drink_floor_m3s;     # MW-eq
+param drink_target = c_flow * drink_target_m3s;   # MW-eq
+param eco = c_flow * eco_m3s;                     # MW-eq
+param comm_alert = c_flow * comm_alert_m3s;
+param comm_full = c_flow * comm_full_m3s;
+param irr = c_flow * irr_soft_m3s;
+param comm[month] = [0, 0, 0, 0, comm_alert, comm_alert, comm_alert, comm_alert, comm_full, comm_full, comm_full, comm_full];
+param comm_min[month] = [0, 0, 0, 0, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert];
+param irr_mw[month] = [0, 0, 0, 0, irr, irr, irr, irr, irr, irr, irr, irr];
+param irr_hard = c_flow * irr_hard_m3s;
+param irr_hard_mw[month] = [0, 0, 0, 0, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard];
+# 5c (--bo-dry-fmin linear): storage-linked irrigation minimum, May-Dec
+#   irr >= irr_m3s - dry_kq * (dry_vref - V),  V = stage-start volume (hm3)
+# fitted by scripts/fit_bo_dry_fmin.py (25 hydrologies x 10 y, perfect
+# operation, 5 % margin on the part above the 0.361 floor, V >= the clip's
+# own minimum 92.4 hm3): full 0.98 at a full reservoir (182.6 hm3), down to
+# the floor at 153.4 hm3.  Below the scarcity cap hull at every V (dry_kq >=
+# 0.98 / (dry_vref - 19.0) = 0.00599); gaming bound: one hm3 drawn relaxes
+# dry_kq x 2.63 = 0.056 hm3 (< 1).  MW-eq / GWh form:
+#   flow - 3.6 * dry_kq * eini >= c_flow * (irr_m3s - dry_kq * dry_vref)
+# dry_kq is ALSO the literal of the row below (no param x variable).
+param dry_on = 1;  # @build  1 = --bo-dry-fmin linear (native), 0 = none
+param dry_kq = 0.021166;    # m3/s per hm3 (fit, M)
+param dry_vref = 182.6;     # hm3, = emax (fit, M)
+param dry_on_mw = c_flow * (irr_m3s - dry_kq * dry_vref);
+param dry_off_mw = 0 - 3.6 * dry_kq * 200 * k_misicuni;   # never binds
+param dry_a = dry_on * dry_on_mw + (1 - dry_on) * dry_off_mw;
+param dry_a_mw[month] = [dry_off_mw, dry_off_mw, dry_off_mw, dry_off_mw, dry_a, dry_a, dry_a, dry_a, dry_a, dry_a, dry_a, dry_a];
+param namino = k_misicuni * namino_hm3;           # GWh
+param drought_guard = k_misicuni * drought_guard_hm3;
+param flood_wet = k_misicuni * flood_wet_hm3;
+param namo = k_misicuni * namo_hm3;
+param flood[month] = [flood_wet, flood_wet, flood_wet, namo, namo, namo, namo, namo, namo, namo, namo, flood_wet];
+#   flood guard 3769 m = 162.6 hm3 in the wet season Dec-Mar (H level, L
+#   months); NAMO 182.6 hm3 the rest of the year (non-binding)
+
+# =============================================================================
+# 1. SEMAPA drinking water -- minimum delivery
+#    What : raw water to Cercado (SEMAPA), at least the actual 0.50 m3/s.
+#    Units: MW-eq per block (flow_right column).
+#    HARD in native / native_v1 / hard (committed minimum; no slack, an
+#    infeasible dry state is cut off by an SDDP feasibility cut) / SOFT
+#    rank 1 in soft (60000 US$/(m3/s.h)).
+# =============================================================================
+constraint misicuni_drinking_floor "SEMAPA drinking-water minimum 0.50 m3/s" penalty pen_drink_floor:
+  flow_right('BO_FR_Misicuni_drinking').flow >= drink_floor;
+
+# =============================================================================
+# 2. SEMAPA drinking water -- target
+#    What : the top of the actual delivery, 0.65 m3/s (the agreement
+#    ceiling 1.0 m3/s is the FlowRight fmax in the JSON).
+#    Units: MW-eq per block.
+#    HARD in native / hard (met in all hydrologies); SOFT rank 1, 30000
+#    US$/(m3/s.h), in native_v1 / soft.
+# =============================================================================
+constraint misicuni_drinking_target "SEMAPA drinking-water target 0.65 m3/s" penalty pen_drink:
+  flow_right('BO_FR_Misicuni_drinking').flow >= drink_target;
+
+# =============================================================================
+# 3. Ecological flow at the dam
+#    What : 0.20 m3/s to the Misicuni river, all year.
+#    Units: MW-eq per block.
+#    HARD in native / native_v1 / hard (licensed); SOFT rank 2 in soft
+#    (20000 US$/(m3/s.h)).
+# =============================================================================
+constraint misicuni_ecological "Misicuni ecological flow 0.20 m3/s" penalty pen_eco:
+  flow_right('BO_FR_Misicuni_ecological').flow >= eco;
+
+# =============================================================================
+# 4. Chijllawiri community compensation
+#    What : 0.181 m3/s May-Aug, 0.650 m3/s Sep-Dec through the CHM discharge
+#    canal.  At or below the emergency volume (54.8 hm3) the RightBoundRule
+#    of the FlowRight caps it at the alert value 0.181 m3/s (step); the hull
+#    row misicuni_comm_cap tapers the cap to it at the dead volume (linear);
+#    the shortfall below this row is then paid, which is the cost of the emergency stage.
+#    Units: MW-eq per block.
+#    HARD in native / hard (met in all hydrologies); SOFT rank 2, 20000
+#    US$/(m3/s.h), in native_v1 / soft.
+# =============================================================================
+constraint misicuni_community "Chijllawiri community compensation" penalty pen_comm:
+  flow_right('BO_FR_Misicuni_community').flow >= comm;
+
+# 4b. Chijllawiri compensation minimum: the alert value 0.181 m3/s May-Dec,
+#    the level the agreement keeps even in the emergency stage (H value;
+#    reading of the emergency stage, M).  HARD in native / hard, soft
+#    20000 US$/(m3/s.h) in soft.  The full Sep-Dec value above is the
+#    soft target (row 4).
+constraint misicuni_community_min "Chijllawiri compensation minimum 0.181 m3/s" penalty pen_comm_floor:
+  flow_right('BO_FR_Misicuni_community').flow >= comm_min;
+
+# =============================================================================
+# 5. Irrigation, Ramales Este / Central / Oeste (one aggregate right)
+#    What : phase-1 irrigation 0.98 m3/s, May-Dec (SENARI Res. 07/2022).
+#    At or below the scarcity volume (92.5 hm3) the RightBoundRule (step)
+#    cuts it to 0; the hull row misicuni_irr_cap (linear) tapers the cap
+#    from 0.98 m3/s at 92.5 hm3 to 0 at the dead volume (Lineamientos:
+#    reduce use; the full cut is the study's reading, L).
+#    Units: MW-eq per block.
+#    Right-hand side irr_soft_m3s (@build): 0.98 m3/s priced 12000
+#    US$/(m3/s.h) in native_v1 / soft; in native the full 0.98 is not
+#    deliverable in hydrology 22 even with perfect operation, so adjust
+#    (default) sets 0 (the target is the hard row 5b) and split keeps 0.98
+#    with a 1 US$/(m3/s.h) tie-breaker on the remainder.
+# =============================================================================
+constraint misicuni_irrigation "Misicuni irrigation Ramales E/C/O" penalty pen_irr:
+  flow_right('BO_FR_Misicuni_irrigation').flow >= irr_mw;
+
+# 5b. Irrigation, deliverable part: irr_hard_m3s May-Dec.  HARD in native
+#    (0.361 m3/s: with every other target hard, the most irrigation that
+#    keeps Misicuni above the 92.5 hm3 scarcity stage in all 25
+#    hydrologies under perfect operation, so the hard scarcity cap never
+#    conflicts with it; the driest hydrology 22 sets it) and in hard
+#    (0.98, the full target: infeasible with perfect operation in
+#    hydrology 22, stress test); 0 (no row content) in native_v1 / soft.
+#    The remainder up to 0.98 stays priced (row 5).
+constraint misicuni_irrigation_min "Misicuni irrigation, deliverable part" penalty pen_irr_min:
+  flow_right('BO_FR_Misicuni_irrigation').flow >= irr_hard_mw;
+
+# 5c. Irrigation, storage-linked deliverable part (--bo-dry-fmin linear,
+#    native): hard, convex in V (see dry_* above).
+constraint misicuni_irrigation_dry "Misicuni irrigation, storage-linked minimum":
+  flow_right('BO_FR_Misicuni_irrigation').flow - 3.6 * 0.021166 * reservoir('BO_R_Misicuni').eini >= dry_a_mw;
+
+# =============================================================================
+# 6. NAMINO -- minimum operating level
+#    What : stage-end volume >= 26.66 hm3 (3721.8 m); below it the intakes
+#    cannot draw.  The element emin is the dead volume 19.0 hm3.
+#    Units: GWh, one row per stage.
+#    HARD in native / native_v1 / hard (physical intake); SOFT rank 1 in
+#    soft (9 MUS$/hm3).
+# =============================================================================
+constraint misicuni_namino "Misicuni NAMINO 26.66 hm3" scope stage penalty pen_namino:
+  reservoir('BO_R_Misicuni').efin >= namino;
+
+# =============================================================================
+# 7. Drought guard
+#    What : stage-end volume >= 50.54 hm3 (3735 m), the rule-curve floor.
+#    Units: GWh, one row per stage.
+#    HARD in native / hard (perfect operation keeps >= 92.5 hm3); SOFT
+#    rank 4, 1 MUS$/hm3, in native_v1 / soft.
+# =============================================================================
+constraint misicuni_drought_guard "Misicuni drought guard 50.54 hm3" scope stage penalty pen_drought:
+  reservoir('BO_R_Misicuni').efin >= drought_guard;
+
+# =============================================================================
+# 8. Flood guard
+#    What : stage-end volume <= 162.6 hm3 (3769 m) in Dec-Mar (exceeded in
+#    2025, so never hard).
+#    Units: GWh, one row per stage.
+#    SOFT, 0.5 MUS$/hm3, every mode (class b).
+# =============================================================================
+constraint misicuni_flood_guard "Misicuni flood guard 162.6 hm3 (Dec-Mar)" scope stage penalty pen_flood:
+  reservoir('BO_R_Misicuni').efin <= flood;

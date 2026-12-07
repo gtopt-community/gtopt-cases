@@ -16,11 +16,11 @@
 #   * committed CSVs: raw >= 4 KiB stored as <name>.csv.zst (zstd -19),
 #     smaller ones plain; no .csv.xz/.gz/.bz2/.lz4 (tools/check_committed_csv.py,
 #     CONTRIBUTING.md "Compressed CSV files");
-#   * the whole tracked tree stays under MAX_TREE_MB (default 400 MB).
+#   * the whole tracked tree stays under MAX_TREE_MB (default 410 MB).
 set -euo pipefail
 
 MAX_MB="${MAX_MB:-10}"
-MAX_TREE_MB="${MAX_TREE_MB:-400}"
+MAX_TREE_MB="${MAX_TREE_MB:-410}"
 mode="${1:-tree}"   # tree: all tracked files; staged: files staged for commit
 
 if [[ "$mode" == "staged" ]]; then

@@ -33,7 +33,7 @@ profiles and instructions.  It never holds results.
 - [ ] Inputs only: no results, solutions, logs, LP dumps or caches.
 - [ ] `source/` files are unmodified except for compression: every file
       fits the size rules of `tools/check_repo.sh` (≤ 10 MB per file,
-      `xz -6`, or split into `<name>.<N>.xz` parts; tracked tree ≤ 400 MB).
+      `xz -6`, or split into `<name>.<N>.xz` parts; tracked tree ≤ 410 MB).
       CSV files follow the compressed-CSV rule below (`.csv.zst`, never
       `.csv.xz`).
 - [ ] Every `source/` file is listed in `catalog.json` with its `sha256`
@@ -60,7 +60,7 @@ It rejects:
   `*.sol`, `__pycache__`): the repository publishes inputs only;
 - absolute home paths (`/home/...`, Windows user folders) in text files;
 - a CSV that breaks the compressed-CSV rule (next section);
-- a tracked tree larger than 400 MB.
+- a tracked tree larger than 410 MB.
 
 ## Compressed CSV files
 

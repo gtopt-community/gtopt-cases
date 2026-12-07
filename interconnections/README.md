@@ -13,7 +13,7 @@ terms) plus the link parameters below, whose public basis is stated.
 | Pair | Folder | Systems (data from) | Status |
 |---|---|---|---|
 | Chile – Peru | [chile_peru/](chile_peru/README.md) | SEN (CEN PLP) + SEIN (COES SDDP) | in preparation |
-| Chile – Bolivia | [chile_bolivia/](chile_bolivia/README.md) | SEN (CEN PLP) + SIN (CNDC public statistics) | in preparation |
+| Chile – Bolivia | [chile_bolivia/](chile_bolivia/README.md) | SEN (CEN PLP) + SIN (CNDC public statistics) | inputs published (S0, A2 150 MW) |
 
 The single-system parts are already here:
 [`chile/medium_long_term/`](../chile/medium_long_term/README.md),
