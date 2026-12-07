@@ -13,6 +13,9 @@ the system operator.
 | Production cost (year 2025, monthly typical days, unit commitment) | [production_cost/cndc_sin_2025](production_cost/cndc_sin_2025/README.md) | *Memoria y Resultados 2025* + 2025 operating statistics (public); **not** the CNDC SDDP database (login only) | case builder (not yet a public converter) |
 
 
+The Bolivian SIN also appears, coupled to the Chilean SEN, in
+[`../interconnections/`](../interconnections/README.md).
+
 ## Provenance and rights
 
 * **Rights holder: CNDC.**  The CNDC website states "Todos los derechos

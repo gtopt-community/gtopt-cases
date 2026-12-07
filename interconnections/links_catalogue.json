@@ -1,0 +1,85 @@
+{
+ "description": "Candidate international links for the interconnection cases, with the public basis of every parameter. Parameters marked illustrative are assumptions, not published values. No cost data.",
+ "links": [
+  {
+   "pair": "chile_peru",
+   "name": "CL_Parinacota220-PE_LosHeroes220_B2B200",
+   "type": "HVDC LCC back-to-back (50/60 Hz) with 220 kV AC sides",
+   "ends": {
+    "chile": "Parinacota 220 kV (Arica)",
+    "peru": "Los Héroes 220 kV (Tacna)"
+   },
+   "model_buses": {
+    "chile": "Condores220 (CEN PLP cases: Parinacota is not in the reduced PLP network; nearest 220 kV bus, assumption)",
+    "peru": "TACNA220 (COES SDDP cases)"
+   },
+   "mw": 200,
+   "losses": "not stated here; use 1-2 % of flow for an LCC back-to-back (assumption)",
+   "basis": "AF-Mercados EMI for the Ministerio de Energía de Chile / IDB (2019), 'Interconexión Chile-Perú, 2da etapa', Vol. 1",
+   "url": "https://www.energia.gob.cl/sites/default/files/documentos/af_mercados-2019_conexion_chile-peru_2da_etapa.pdf",
+   "confidence": "H for ends, MW and technology (published study); L for the Chilean proxy bus"
+  },
+  {
+   "pair": "chile_peru",
+   "name": "CL_Kimal500-PE_Montalvo500_HVDC1000",
+   "type": "±500 kV HVDC point-to-point, ~610 km",
+   "ends": {
+    "chile": "Kimal 500 kV (Antofagasta region)",
+    "peru": "Montalvo 500 kV (Moquegua)"
+   },
+   "model_buses": {
+    "chile": "Kimal500 (CEN PLP cases)",
+    "peru": "MONTALVO500 (COES SDDP cases)"
+   },
+   "mw": 1000,
+   "mw_range": "1000-1500 (thesis worst cases: 1500 MW PE->CL, 1000 MW CL->PE)",
+   "losses": "lossless or ~3 % at full flow (line + 2 converters; assumption)",
+   "basis": "Universidad de Chile thesis (2017), 'Estudio sistémico de la interconexión entre los sistemas eléctricos de Chile y Perú'; CNE (2015) Anexo 1 'Proyectos de interconexión'",
+   "url": [
+    "https://repositorio.uchile.cl/handle/2250/150333",
+    "https://www.cne.cl/wp-content/uploads/2015/07/ANEXO1-Proyectos-de-interconexion.pdf"
+   ],
+   "confidence": "M (study corridor and size); capacity is a scenario parameter"
+  },
+  {
+   "pair": "chile_bolivia",
+   "name": "BO_Pagador230-CL_NuevaLagunas220_A1",
+   "type": "230 kV AC double circuit (both systems 50 Hz)",
+   "ends": {
+    "bolivia": "Pagador 230 kV (Oruro)",
+    "chile": "Nueva Lagunas 220 kV (Tarapacá)"
+   },
+   "model_buses": {
+    "bolivia": "PAG230 (bolivia/production_cost/cndc_sin_2025)",
+    "chile": "NuevaLagunas220 (CEN PLP / PET27 cases)"
+   },
+   "mw": null,
+   "mw_range": "illustrative 2 x 150-250 MW (thermal limit of 2 x 230 kV ACSR RAIL/FLINT ~ 2 x 300 MVA, N-1 ~ 250 MW); NOT published",
+   "length_km": "illustrative 350-400 km (via Pisiga/Colchane); NOT published",
+   "basis": "Ministerio de Hidrocarburos y Energías de Bolivia, Plan Eléctrico Referencial 2035 (Oct 2025), sec. 6.4.3, Alternative 1 (ends and voltage only)",
+   "url": "https://www.mhe.gob.bo/wp-content/uploads/2025/10/PLAN-ELECTRICO-REFERENCIAL-2035-FINAL.pdf",
+   "confidence": "H for ends and voltage; L (illustrative assumption) for MW and length"
+  },
+  {
+   "pair": "chile_bolivia",
+   "name": "BO_Litio230-CL_NuevaCerroPabellon220_A2",
+   "type": "230 kV AC single circuit (both systems 50 Hz)",
+   "ends": {
+    "bolivia": "Litio 230 kV (Uyuni salt flat, Potosí)",
+    "chile": "Nueva Cerro Pabellón 220 kV (Antofagasta)"
+   },
+   "model_buses": {
+    "bolivia": "LIT230 (bolivia/production_cost/cndc_sin_2025)",
+    "chile": "Encuentro220 (CEN PLP cases: Nueva Cerro Pabellón is not in the reduced network; nearest bus, assumption)"
+   },
+   "mw": 150,
+   "mw_range": "illustrative 150-250 MW; NOT published for this alternative",
+   "basis": "Plan Eléctrico Referencial 2035 (ends, voltage); CIER 'Interconexiones eléctricas internacionales' map (Jul 2023), ref. 16: Laguna Colorada (BO) - Chuquicamata (CL) 220 kV, 150 MW, 194 km, under study (the nearest published size for a southern Bolivia - Antofagasta link)",
+   "url": [
+    "https://www.mhe.gob.bo/wp-content/uploads/2025/10/PLAN-ELECTRICO-REFERENCIAL-2035-FINAL.pdf",
+    "https://cierstaging.org/wp-content/uploads/2024/08/MapaInterconexiones.pdf"
+   ],
+   "confidence": "H for ends and voltage; M for 150 MW as a size class (CIER, different southern route); L for the Chilean proxy bus"
+  }
+ ]
+}

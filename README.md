@@ -78,12 +78,15 @@ redistributed here.
 | Country | Horizon | Buses | Lines | Generators | Demands | Reservoirs | Batteries |
 |---|---|---:|---:|---:|---:|---:|---:|
 | <img src="https://flagcdn.com/w40/au.png" width="28" align="absmiddle" alt="🇦🇺"> [Australia](australia/README.md) | 1 week (hourly) · 1 year (1 week per month) · 4 years (1 day per month) | 15 | 18 | 523–765 | 15–32 | 22 | 85–223 |
-| <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [Bolivia](bolivia/README.md) | 103 | 133 | 44 | 65 | 6 | — |
+| <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> [Bolivia](bolivia/README.md) | 1 year (monthly typical days, hourly) | 103 | 133 | 44 | 65 | 6 | — |
 | <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> [Chile](chile/README.md) | 1 week · 2 years (+ fill) · 4.5 years · 23 years | 237–339 | 305–449 | 933–1,892 | 127–161 | 10–12 | 0–202 |
 | <img src="https://flagcdn.com/w40/gt.png" width="28" align="absmiddle" alt="🇬🇹"> [Guatemala](guatemala/README.md) | 1 hour · 1 week · 1 year | 461–877 | 519–955 | 75–230 | 116–261 | 0–44 | — |
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [Ireland](ireland/README.md) | 1 week (hourly) | 3 | 2–3 | 116 | 3 | — | 23–25 |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [Peru](peru/README.md) | 1 year | 270 | 312–394 | 157–163 | 133–135 | 60 | — |
 | <img src="https://flagcdn.com/w40/pl.png" width="28" align="absmiddle" alt="🇵🇱"> [Poland](poland/README.md) | 1 hour | 3,374 | 4,161 | 489 | 2,414 | — | — |
+
+Interconnection cases (several systems joined by international links)
+are in [`interconnections/`](interconnections/README.md).
 
 Per-case detail (demands, turbines,
 water rights, unit commitments, blocks, scenarios, LP size) is in the
