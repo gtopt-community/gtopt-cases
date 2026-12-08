@@ -1,0 +1,136 @@
+# -*- mode: ampl; -*-
+# dry_fmin.pampl: operating rules of the Peruvian reservoirs, written for the
+# gtopt case (see the case README, section 'Operating rules').
+# Comments of the authoring tool removed; constraint labels kept.
+param pe_dry_pen = 0;
+constraint dry_atarjea_m05 "PE_out_La_Atarjea hydrology-dependent minimum, month 5 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_La_Atarjea').flow
+    - 0.109737 * flow('PE_in_Eulalia14_Em').flow
+    - 0.109737 * flow('PE_in_Eulalia2_Em').flow
+    - 0.109737 * flow('PE_in_Huanchor').flow
+    - 0.109737 * flow('PE_in_Reser_Huanza').flow
+    - 0.109737 * flow('PE_in_Reser_Sheque').flow
+    - 0.109737 * flow('PE_in_Yuracmayo_Em').flow
+    >= 16.2326, for(stage in {5});
+constraint dry_atarjea_m06 "PE_out_La_Atarjea hydrology-dependent minimum, month 6 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_La_Atarjea').flow
+    - 0.189276 * flow('PE_in_Eulalia14_Em').flow
+    - 0.189276 * flow('PE_in_Eulalia2_Em').flow
+    - 0.189276 * flow('PE_in_Huanchor').flow
+    - 0.189276 * flow('PE_in_Reser_Huanza').flow
+    - 0.189276 * flow('PE_in_Reser_Sheque').flow
+    - 0.189276 * flow('PE_in_Yuracmayo_Em').flow
+    >= 15.5718, for(stage in {6});
+constraint dry_atarjea_m07 "PE_out_La_Atarjea hydrology-dependent minimum, month 7 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_La_Atarjea').flow
+    - 0.218438 * flow('PE_in_Eulalia14_Em').flow
+    - 0.218438 * flow('PE_in_Eulalia2_Em').flow
+    - 0.218438 * flow('PE_in_Huanchor').flow
+    - 0.218438 * flow('PE_in_Reser_Huanza').flow
+    - 0.218438 * flow('PE_in_Reser_Sheque').flow
+    - 0.218438 * flow('PE_in_Yuracmayo_Em').flow
+    >= 15.8702, for(stage in {7});
+constraint dry_mantaro_dry_m06 "PE_out_Mantaro hydrology-dependent minimum, month 6 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Mantaro').flow
+    - 0.013767 * flow('PE_in_Junin_Lago').flow
+    - 0.013767 * flow('PE_in_LagunasEP_Em').flow
+    - 0.013767 * flow('PE_in_Malpaso').flow
+    - 0.013767 * flow('PE_in_Mantaro').flow
+    - 0.013767 * flow('PE_in_Oroya').flow
+    - 0.013767 * flow('PE_in_Pachachaca').flow
+    - 0.013767 * flow('PE_in_Pomacocha_Em').flow
+    >= 98.2917, for(stage in {6});
+constraint dry_mantaro_dry_m07 "PE_out_Mantaro hydrology-dependent minimum, month 7 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Mantaro').flow
+    - 0.01849 * flow('PE_in_Junin_Lago').flow
+    - 0.01849 * flow('PE_in_LagunasEP_Em').flow
+    - 0.01849 * flow('PE_in_Malpaso').flow
+    - 0.01849 * flow('PE_in_Mantaro').flow
+    - 0.01849 * flow('PE_in_Oroya').flow
+    - 0.01849 * flow('PE_in_Pachachaca').flow
+    - 0.01849 * flow('PE_in_Pomacocha_Em').flow
+    >= 98.1743, for(stage in {7});
+constraint dry_mantaro_dry_m08 "PE_out_Mantaro hydrology-dependent minimum, month 8 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Mantaro').flow
+    - 1.139031 * flow('PE_in_Junin_Lago').flow
+    - 1.139031 * flow('PE_in_LagunasEP_Em').flow
+    - 1.139031 * flow('PE_in_Malpaso').flow
+    - 1.139031 * flow('PE_in_Mantaro').flow
+    - 1.139031 * flow('PE_in_Oroya').flow
+    - 1.139031 * flow('PE_in_Pachachaca').flow
+    - 1.139031 * flow('PE_in_Pomacocha_Em').flow
+    >= -5.1798, for(stage in {8});
+constraint dry_platanal_out_m09 "PE_out_Platanal hydrology-dependent minimum, month 9 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Platanal').flow
+    - 1.302902 * flow('PE_in_Paucar_Em').flow
+    - 1.302902 * flow('PE_in_Platanal').flow
+    >= -2.5384, for(stage in {9});
+constraint dry_platanal_out_m10 "PE_out_Platanal hydrology-dependent minimum, month 10 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Platanal').flow
+    - 0.743619 * flow('PE_in_Paucar_Em').flow
+    - 0.743619 * flow('PE_in_Platanal').flow
+    >= 0.6328, for(stage in {10});
+constraint dry_platanal_out_m11 "PE_out_Platanal hydrology-dependent minimum, month 11 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Platanal').flow
+    - 0.206916 * flow('PE_in_Paucar_Em').flow
+    - 0.206916 * flow('PE_in_Platanal').flow
+    >= 3.4844, for(stage in {11});
+constraint dry_platanal_out_m12 "PE_out_Platanal hydrology-dependent minimum, month 12 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Platanal').flow
+    - 0.018529 * flow('PE_in_Paucar_Em').flow
+    - 0.018529 * flow('PE_in_Platanal').flow
+    >= 12.7895, for(stage in {12});
+constraint dry_platanal_irr_m07 "PE_irr_Platanal hydrology-dependent minimum, month 7 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_irr_Platanal').flow
+    - 0.194384 * flow('PE_in_Paucar_Em').flow
+    - 0.194384 * flow('PE_in_Platanal').flow
+    >= -1.6366, for(stage in {7});
+constraint dry_platanal_irr_m08 "PE_irr_Platanal hydrology-dependent minimum, month 8 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_irr_Platanal').flow
+    - 0.256849 * flow('PE_in_Paucar_Em').flow
+    - 0.256849 * flow('PE_in_Platanal').flow
+    >= -1.6768, for(stage in {8});
+constraint dry_platanal_irr_m09 "PE_irr_Platanal hydrology-dependent minimum, month 9 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_irr_Platanal').flow
+    - 0.30125 * flow('PE_in_Paucar_Em').flow
+    - 0.30125 * flow('PE_in_Platanal').flow
+    >= -1.9396, for(stage in {9});
+constraint dry_platanal_irr_m10 "PE_irr_Platanal hydrology-dependent minimum, month 10 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_irr_Platanal').flow
+    - 0.199412 * flow('PE_in_Paucar_Em').flow
+    - 0.199412 * flow('PE_in_Platanal').flow
+    >= -1.7187, for(stage in {10});
+constraint dry_platanal_irr_m11 "PE_irr_Platanal hydrology-dependent minimum, month 11 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_irr_Platanal').flow
+    - 0.050232 * flow('PE_in_Paucar_Em').flow
+    - 0.050232 * flow('PE_in_Platanal').flow
+    >= -0.6725, for(stage in {11});
+constraint dry_platanal_irr_m12 "PE_irr_Platanal hydrology-dependent minimum, month 12 (inflow-linked)" penalty pe_dry_pen:
+  waterway('PE_irr_Platanal').flow
+    - 0.025333 * flow('PE_in_Paucar_Em').flow
+    - 0.025333 * flow('PE_in_Platanal').flow
+    >= -0.3385, for(stage in {12});
+constraint dry_gciego_irr_m10 "PE_out_GCiego hydrology-dependent minimum, month 10 (storage-linked)" penalty pe_dry_pen:
+  waterway('PE_out_GCiego').flow
+    - 0.053269 * reservoir('PE_r_GCiego').eini
+    >= -0.4023, for(stage in {10});
+constraint dry_gciego_irr_m11 "PE_out_GCiego hydrology-dependent minimum, month 11 (storage-linked)" penalty pe_dry_pen:
+  waterway('PE_out_GCiego').flow
+    - 0.077564 * reservoir('PE_r_GCiego').eini
+    >= 0.2749, for(stage in {11});
+constraint dry_poechos_chira_m09 "PE_out_Poechos_Rgo1 hydrology-dependent minimum, month 9 (storage-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Poechos_Rgo1').flow
+    - 0.124213 * reservoir('PE_r_Poechos1').eini
+    >= -1.557, for(stage in {9});
+constraint dry_poechos_chira_m10 "PE_out_Poechos_Rgo1 hydrology-dependent minimum, month 10 (storage-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Poechos_Rgo1').flow
+    - 0.141916 * reservoir('PE_r_Poechos1').eini
+    >= 0, for(stage in {10});
+constraint dry_poechos_chira_m11 "PE_out_Poechos_Rgo1 hydrology-dependent minimum, month 11 (storage-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Poechos_Rgo1').flow
+    - 0.173658 * reservoir('PE_r_Poechos1').eini
+    >= 0, for(stage in {11});
+constraint dry_poechos_chira_m12 "PE_out_Poechos_Rgo1 hydrology-dependent minimum, month 12 (storage-linked)" penalty pe_dry_pen:
+  waterway('PE_out_Poechos_Rgo1').flow
+    - 0.189937 * reservoir('PE_r_Poechos1').eini
+    >= 0, for(stage in {12});

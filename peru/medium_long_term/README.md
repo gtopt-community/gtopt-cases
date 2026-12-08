@@ -11,3 +11,9 @@ historical hydrologies, DC network with losses) converted with
 study.  The inputs, which differ between years only in `sddp.dat`, are
 stored once in `coes_mrfo_2026-2029/source/`.
 
+[`coes_mrfo_interconnect_base/`](coes_mrfo_interconnect_base/README.md):
+the 2026 system transformed into a monthly SDDP with 16 hydrologies, the
+COES operating rules as hard rows and a cascade of reduced-network
+levels, exactly as the Peruvian side of the gtopt Chile-Peru case
+without the interconnector.  Its sources are those of
+`coes_mrfo_2026-2029/source/`.

@@ -26,6 +26,15 @@ plp_<n>/
 `sen_2026` has no `source/`: it is the Chilean part of
 [`interconnections/chile_bolivia`](../../interconnections/chile_bolivia/README.md),
 derived from the `plp_5y` inputs (see its README).
+
+[sen_interconnect_base](sen_interconnect_base) is a derived case, not a
+PLP folder: the `plp_5y` system transformed into a one-year (2026)
+monthly SDDP with 16 hydrologies, hard operating rules and a cascade of
+reduced-network levels, exactly as the Chilean side of the gtopt
+multi-country cases (Chile-Peru, Chile-Bolivia) without the
+interconnector.  Its README lists every transformation; its sources are
+those of `plp_5y`.
+
 Every case is self-contained (no profile: method and SDDP options are in
 the case JSON) and loads the PLP boundary cuts through
 `system.future_cost_array` (`case/boundary_cuts.csv`).  Other horizons,

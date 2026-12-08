@@ -1,0 +1,23 @@
+CPLEX Parameter File Version 22.1.1.0
+# plp2gtopt iterative (sddp / cascade) cplex.prm -- METHOD-NEUTRAL.
+#
+# This file pins NO LPMethod, Advance, SolutionType or
+# Preprocessing_Presolve, and none of the MIP_* knobs of the bundled
+# monolithic prm.  The per-solve method and presolve come from gtopt:
+#
+#   forward pass          barrier, crossover resolved per run (none when
+#                         nothing needs a vertex), presolve on, threads 1
+#                         (gtopt's SDDP pass defaults)
+#   backward 1st aperture barrier + primal crossover, presolve on
+#                         (cold anchor of the aperture chain, set in code)
+#   warm aperture chain   dual simplex off the resident basis, presolve
+#                         off (set in code); cplex_warmstart.prm (next to
+#                         this file) adds Advance 1 on those warm solves
+#
+# Override a pass with sddp_options.forward_solver_options /
+# backward_solver_options, not here: gtopt applies this file FIRST and its
+# typed options on top of it, so a method / presolve / threads line in
+# this file is overridden anyway (gtopt warns about such dead lines).
+# Keep only parameters gtopt has no typed option for (tolerances, ...).
+# The file must exist: gtopt finds cplex_warmstart.prm through it.
+# --- plp2gtopt iterative (method-neutral) ---

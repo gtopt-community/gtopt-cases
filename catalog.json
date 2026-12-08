@@ -4963,6 +4963,250 @@
       "collection": "countries"
     },
     {
+      "id": "chile/medium_long_term/sen_interconnect_base",
+      "path": "chile/medium_long_term/sen_interconnect_base",
+      "date": "2026 (calendar year)",
+      "country": "chile",
+      "application": "medium_long_term",
+      "method": "cascade",
+      "case_json": "case/sen_2026.json",
+      "profile": null,
+      "size": {
+        "buses": 241,
+        "generators": 1880,
+        "lines": 345,
+        "batteries": 68,
+        "blocks": 108,
+        "stages": 12,
+        "phases": 12,
+        "scenarios": 16,
+        "horizon_hours": 8760.0,
+        "lp": {
+          "lps": 192,
+          "rows": 1403440,
+          "cols": 3802304,
+          "nnz": 5829056,
+          "gtopt_revision": "70769bdf49"
+        }
+      },
+      "source": {
+        "files": [
+          {
+            "path": "../plp_5y/source/indhor.csv.zst",
+            "sha256": "3ddb25f4e60e7e8116515bc6d8eda21d1d784499f86a7d2206528688f9923695",
+            "bytes": 30366
+          },
+          {
+            "path": "../plp_5y/source/plpaflce.dat.xz",
+            "sha256": "783bd01872f0ce854b86cf0ef462515980ec8b90a86603b5d9554715f4d51711",
+            "bytes": 481292
+          },
+          {
+            "path": "../plp_5y/source/plpbar.dat.xz",
+            "sha256": "53d15ec177835aaac6cf5c5e9a3708b8b0fe100e654f7009547d749576452665",
+            "bytes": 1784
+          },
+          {
+            "path": "../plp_5y/source/plpblo.dat.xz",
+            "sha256": "646f7fc8c72d958ca725ee15add4273d3f1505179522fa0bbeeb76b52ae461eb",
+            "bytes": 1152
+          },
+          {
+            "path": "../plp_5y/source/plpcenbat.dat.xz",
+            "sha256": "b9cc2de74d23827feba19892a3f19d93e99834c6087931b5134616ae2019879f",
+            "bytes": 1660
+          },
+          {
+            "path": "../plp_5y/source/plpcenpmax.dat.xz",
+            "sha256": "51270a21f0276e1ac8e893a97f0f8d6221c1544e2358dc1f6207432eb2bbf430",
+            "bytes": 612
+          },
+          {
+            "path": "../plp_5y/source/plpcenre.dat.xz",
+            "sha256": "77950e3f19c3e27829dc263934ded2ce84e2e46a2830b5b00f2351420cbdc6cb",
+            "bytes": 372
+          },
+          {
+            "path": "../plp_5y/source/plpcnfce.dat.xz",
+            "sha256": "c6dff1fee0442185a2b5d2e31a244b7f45c55ca66da86ec9a75eddcfde742d2e",
+            "bytes": 28220
+          },
+          {
+            "path": "../plp_5y/source/plpcnfli.dat.xz",
+            "sha256": "2589522e41b660ee705ca996716792cf239846d3d0e6674c4a86ea228cbe4c2a",
+            "bytes": 7292
+          },
+          {
+            "path": "../plp_5y/source/plpcosce.dat.xz",
+            "sha256": "cf450c0a768db30919b28f794a7a47a2fd0185395297514a5ea7a9a98ed86f90",
+            "bytes": 21612
+          },
+          {
+            "path": "../plp_5y/source/plpdeb.dat.xz",
+            "sha256": "3300490492547bb06689542da3e926867f1dd807757feaeb19e9f707475f3a6e",
+            "bytes": 240
+          },
+          {
+            "path": "../plp_5y/source/plpdem.dat.xz",
+            "sha256": "fa21019a1b30edc9c4e9cd10d5002218dfcfaf1693f6b748027102c3ea59bca5",
+            "bytes": 70260
+          },
+          {
+            "path": "../plp_5y/source/plpeta.dat.xz",
+            "sha256": "f9b4719b2f9f9e771cded9287a0de12a24331bced384d327210b4a55ad22a3a2",
+            "bytes": 676
+          },
+          {
+            "path": "../plp_5y/source/plpextrac.dat.xz",
+            "sha256": "5b4bd03717f804a033626457761480e3c41e84120cff35e7831e58ae72b04b3d",
+            "bytes": 268
+          },
+          {
+            "path": "../plp_5y/source/plpfilemb.dat.xz",
+            "sha256": "0420ca56233189d0088b0587f0fe743db4b8d1d1c251bb23e0585dfb8651b45f",
+            "bytes": 552
+          },
+          {
+            "path": "../plp_5y/source/plpidap2.dat.xz",
+            "sha256": "f1cb3424cbc8971e01a45e425f186e6a6aad1dbb1e1a63311b8f2f6f900ecdff",
+            "bytes": 436
+          },
+          {
+            "path": "../plp_5y/source/plpidape.dat.xz",
+            "sha256": "eeabaf0610c07b57cbbca3eab1fb32136d4eac0b95a7f1a8458d36c91c561854",
+            "bytes": 3164
+          },
+          {
+            "path": "../plp_5y/source/plpidsim.dat.xz",
+            "sha256": "9d38c2a1836e4d5663d8fec71059f414541a455a20457b7fc2b4b3358af60e2d",
+            "bytes": 444
+          },
+          {
+            "path": "../plp_5y/source/plplajam.dat.xz",
+            "sha256": "261a44dbe0b8ec0257e485e738ed4e6bcc68592e7324408f38439bde80cb0789",
+            "bytes": 1100
+          },
+          {
+            "path": "../plp_5y/source/plpmance.dat.xz",
+            "sha256": "5eb8e0c541371d6185ee5b88b2f96b7b903a6232abd643512a7c5b7d60d9aff1",
+            "bytes": 476488
+          },
+          {
+            "path": "../plp_5y/source/plpmanem.dat.xz",
+            "sha256": "25a7be95afb6c21472368e31ace1fbbbf864c4084b3cb4f9316ac78635960d82",
+            "bytes": 920
+          },
+          {
+            "path": "../plp_5y/source/plpmanli.dat.xz",
+            "sha256": "1031fe9e07d1ccae6ac085f45af13e62092b8c636057d759bd7ae7414ba7c11d",
+            "bytes": 3000
+          },
+          {
+            "path": "../plp_5y/source/plpmantbat.dat.xz",
+            "sha256": "830f3155824388b25ba7b34f01abeb191a53dd3f890788dab092d26e36588f85",
+            "bytes": 564
+          },
+          {
+            "path": "../plp_5y/source/plpmat.dat.xz",
+            "sha256": "ee6ae292ae8c258c94ab5159522dacfbfec17598f07f226b16f8f539d9e2db55",
+            "bytes": 384
+          },
+          {
+            "path": "../plp_5y/source/plpmaulen.dat.xz",
+            "sha256": "dd69e1842fc1ac4b65e8bec3aba6078194c7e7f39b7b56b02816ced87e0789fc",
+            "bytes": 1380
+          },
+          {
+            "path": "../plp_5y/source/plpminembh.dat.xz",
+            "sha256": "9e46e0234db6560886e1275839b07391425367079dccde72bcd4075ab0e1f77e",
+            "bytes": 644
+          },
+          {
+            "path": "../plp_5y/source/plpplem1.dat.xz",
+            "sha256": "abcc94da2555787174a1078fccca63fca29453679d670c199eb175e99a0cb2be",
+            "bytes": 464
+          },
+          {
+            "path": "../plp_5y/source/plpplem2.dat.xz",
+            "sha256": "f4cd41e01b9d86ba9934bf0a7b777791939a66642118026cc5b4db589b73e6e0",
+            "bytes": 17800
+          },
+          {
+            "path": "../plp_5y/source/plpralco.dat.xz",
+            "sha256": "a220ca6ed80c18509cdc062e1285a64781f86a0dc0fade558347f3f285e34194",
+            "bytes": 252
+          },
+          {
+            "path": "../plp_5y/source/plprun.dat.xz",
+            "sha256": "c75a9f60942454d60c68a5f6fac08d7a7d03f54f80ae89cd1e64fa50a39a3ebe",
+            "bytes": 240
+          },
+          {
+            "path": "../plp_5y/source/plpvrebemb.dat.xz",
+            "sha256": "1a856c7a700994162539850f8689d41acfd33f04d2dc5d897f6c732a9ca42f4f",
+            "bytes": 416
+          }
+        ],
+        "origin": "the CEN PLP 5-year input set of chile/medium_long_term/plp_5y (shared, not duplicated) plus ten end-of-December reservoir volumes from the CNE Reporte Mensual (2019-2025)",
+        "publisher": "CEN (Coordinador Eléctrico Nacional); CNE (Comisión Nacional de Energía)"
+      },
+      "converter": {
+        "tool": "plp2gtopt + case transformations",
+        "flags": [
+          "-y",
+          "1-65",
+          "-a",
+          "all",
+          "--method",
+          "sddp",
+          "--rules-mode",
+          "hard_first",
+          "--infeasible-rules",
+          "adjust",
+          "--pmin-min-flow",
+          "on"
+        ],
+        "note": "plp2gtopt hard_first options from a gtopt development branch; then monthly aggregation, base adjustments, 2026 calendar, rule and LP screens, cascade levels and the country cut (README, 'How it differs from plp_5y')"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/chile/medium_long_term/sen_interconnect_base/output && cd ~/gtopt-cases-out/chile/medium_long_term/sen_interconnect_base/output && gtopt \"$REPO/chile/medium_long_term/sen_interconnect_base/case/sen_2026.json\" --set input_directory=\"$REPO/chile/medium_long_term/sen_interconnect_base/case\" -d . --solver cplex",
+        "smoke": "cd ~/gtopt-cases-out/chile/medium_long_term/sen_interconnect_base/output && gtopt \"$REPO/chile/medium_long_term/sen_interconnect_base/case/sen_2026.json\" --set input_directory=\"$REPO/chile/medium_long_term/sen_interconnect_base/case\" -d . --solver cplex --lp-only",
+        "output": "~/gtopt-cases-out/chile/medium_long_term/sen_interconnect_base",
+        "solver_note": "the authors solve national systems with CPLEX; any gtopt LP plugin reads the case",
+        "resources": {
+          "class": "large",
+          "guide": "4-level SDDP cascade, 16 scenes x 12 phases per level; plan for 8+ cores and 16+ GB RAM"
+        },
+        "rebuild": "not rebuildable with public converters alone; the README documents every transformation; tools/split_country_case.py is the country cut"
+      },
+      "rights_holders": [
+        {
+          "name": "Coordinador Eléctrico Nacional (CEN)",
+          "url": "https://www.coordinador.cl"
+        },
+        {
+          "name": "Comisión Nacional de Energía (CNE)",
+          "url": "https://www.cne.cl"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Coordinador Eléctrico Nacional (CEN)",
+          "Comisión Nacional de Energía (CNE)"
+        ],
+        "licence": "no licence stated by the publishers",
+        "attribution": "Source: Coordinador Eléctrico Nacional (CEN), PLP model bases, and Comisión Nacional de Energía (CNE), Reporte Mensual; transformed and converted to gtopt by the gtopt authors.",
+        "modified": "case: converted and transformed by the gtopt authors (README); sources: those of plp_5y",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "The Chilean side of the gtopt multi-country cases (Chile-Peru, Chile-Bolivia) without interconnector: 2026, 12 monthly phases x 9 blocks, 16 historical years (2021, 1970, 1978, 1993, 2001, 2011, 2013, 2015, 1969, 1979, 1980, 1982, 1985, 1987, 2009, 2019), 16 apertures.",
+        "Hard operating rules (hard_first, strict_storage_emin, COLBUN physical minimum 381.6243 hm3 hard, state-linked COLBUN agreement floor); soft end-of-year volumes with efin_cost; no boundary cuts.",
+        "Cascade L0_1node -> L1_r03 -> L2_full_u1 -> L3_full in the case JSON."
+      ]
+    },
+    {
       "id": "guatemala/daily_scheduling/ncp_pdd_2026-06-22",
       "path": "guatemala/daily_scheduling/ncp_pdd_2026-06-22",
       "date": "2026-06-22",
@@ -8035,6 +8279,266 @@
         "12 monthly stages of 2029, 5 load blocks, 56 historical hydrologies (1966-2021), DC network with losses; simplified relative to the PSR model (see README)."
       ],
       "collection": "countries"
+    },
+    {
+      "id": "peru/medium_long_term/coes_mrfo_interconnect_base",
+      "path": "peru/medium_long_term/coes_mrfo_interconnect_base",
+      "date": "2026 (calendar year)",
+      "country": "peru",
+      "application": "medium_long_term",
+      "method": "cascade",
+      "case_json": "case/sein_2026.json",
+      "profile": null,
+      "size": {
+        "buses": 270,
+        "generators": 157,
+        "lines": 312,
+        "batteries": 0,
+        "blocks": 108,
+        "stages": 12,
+        "phases": 12,
+        "scenarios": 16,
+        "horizon_hours": 8760.0,
+        "lp": {
+          "lps": 192,
+          "rows": 1024720,
+          "cols": 1778560,
+          "nnz": 3128192,
+          "gtopt_revision": "70769bdf49"
+        }
+      },
+      "source": {
+        "files": [
+          {
+            "path": "../coes_mrfo_2026-2029/source/Sistem.dat.xz",
+            "sha256": "437720333761299ac1a09fe64859083022a4a25907643744da330e7ca321b43e",
+            "bytes": 100
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/blrenw005pe.dat.1.xz",
+            "sha256": "f1a4d3d3165d9d3396f4e0da2d6b7076a8f01dd1a1fb45c18516efdf65bd6a88",
+            "bytes": 6561112
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/blrenw005pe.dat.2.xz",
+            "sha256": "4cad817ed13bebee379bf4f7c8e238b05f0d607957fbae6ebb68b3b627157876",
+            "bytes": 6565860
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/blrenw005pe.dat.3.xz",
+            "sha256": "51393173e8a2712706c553cd37089096c5193bc495b0afedbcfce7432a299a35",
+            "bytes": 6567296
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/blrenw005pe.dat.4.xz",
+            "sha256": "c80815b27b8a8e11d5b5cb720c71e1a37e4e11dabdace0dba733da9d62448353",
+            "bytes": 6566728
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/blrenw005pe0.dat.xz",
+            "sha256": "9f375f30f76ed762418a07598f55bfae784876a5303ec5eb042c56b437db177f",
+            "bytes": 594308
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/cbatterype.dat.xz",
+            "sha256": "4c315561a8c19f66b69967acf1fce0c491e9baa78cf4138fcfed5f89b498f3ac",
+            "bytes": 284
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/ccombupe.dat.xz",
+            "sha256": "75fb56131ca4dcb5856eee8c005c1de1122e1799cf3937ba3686a149bbd38d76",
+            "bytes": 780
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/cgndpe.dat.xz",
+            "sha256": "d93d166949e8635c8bdc6f78c0f843054656f7feee90e38dfc9139c6d024c26d",
+            "bytes": 2840
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/chidrope.dat.xz",
+            "sha256": "563a7c5ac148df7de6f818a5435f061f5878408c7296653ec9debec03ef8ac1f",
+            "bytes": 4788
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/csumcirc.dat.xz",
+            "sha256": "8b2a1e912738b4cb120d559069cb27bd992ab5a87c69245675d8313da9be4631",
+            "bytes": 196
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/ctermipe.dat.xz",
+            "sha256": "e5082f3c69508fcbe136c340dd3b714495839d4f8d0e90fd3c3425255af849e0",
+            "bytes": 2948
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/dbf005pe.dat.xz",
+            "sha256": "4ad1e27d18de3953ad711374e4b79c4abd6fffe478992461ff035cba59b1201c",
+            "bytes": 515332
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/dbus.dat.xz",
+            "sha256": "3a3395a7a86ddecb9ce32c48cbf18adcac560c38622da83656c71faa526b3065",
+            "bytes": 6088
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/dcirc.dat.xz",
+            "sha256": "15cf030cd5243d56858d7619e3562f07788539ae15324f7de0da38319f96db78",
+            "bytes": 9084
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/deme05pe.dat.xz",
+            "sha256": "ead7d1be94e416ad45312fe80434eda49df447317cdabf9721a5b12f1541cb6c",
+            "bytes": 18704
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/durfix005.dat.xz",
+            "sha256": "7c901a6695498871e5b39acea8b7e232073be7f08f3cb2cdf78bf6d59731ab64",
+            "bytes": 92
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/duvame05.dat.xz",
+            "sha256": "98985fa49508a108d0bd0bd419b0de4bc2d6383505ac304233e18997207e97fb",
+            "bytes": 332
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/gmme05pe.dat.xz",
+            "sha256": "5af5a45fcb66e6d4a3aa2b0b24b2dd2d98f8e8bbe814c5343214ec33da97ea3e",
+            "bytes": 300
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/gndsitepe.dat.xz",
+            "sha256": "ade3dd5c104f583b26e0bf16a578d581cef29255554de7b7cf203b8d054407c0",
+            "bytes": 1580
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/hinflw.dat.xz",
+            "sha256": "b90ce2ae5bee52b82ae146139648e26cf3013f400386fcfe1a5333c4b6007b1a",
+            "bytes": 230180
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mbatterype.dat.xz",
+            "sha256": "ccaba720df82f84b23f430cc1505aa2fe3396f57bf9f1aecdd0df6f26d99a4f0",
+            "bytes": 288
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mcirc.dat.xz",
+            "sha256": "05ea581062ea1fe85adeb9eb7f178eeccf9cedb418e7bf5e97c75a1fed9967ac",
+            "bytes": 5856
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mgndpe.dat.xz",
+            "sha256": "20e1b644956c7399ed914fb345382c2d6977b6282be78e6c3bcc488beb0efcf1",
+            "bytes": 1096
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mhidrope.dat.xz",
+            "sha256": "2414f4237d392bcdb432a597c99c27f0d0d1411847cfecfae62461e82f2a25d8",
+            "bytes": 1232
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mntomepe.dat.xz",
+            "sha256": "0ff729b37e6797aa64bb4bf284b1555d68741f587436402861eb0f3760dbaa72",
+            "bytes": 996
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mtermipe.dat.xz",
+            "sha256": "0aa68aabf4dd562b093ddf9cf0a5371418489419d014ffa52964abfe0cfec986",
+            "bytes": 756
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mxtbmepe.dat.xz",
+            "sha256": "834527ebba493a40fc1b1f579d4a8cb25f01a19a0874aa112ace79055ef40b8f",
+            "bytes": 160
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/mxtomepe.dat.xz",
+            "sha256": "3087dfbfa2eef7fa98f692cc1632107c3a28dd4b8a658460a8f547994267d0d4",
+            "bytes": 968
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/pmhimepe.dat.xz",
+            "sha256": "823a8a1f311a303f3b42b7db12c0d80050a3b4f31da33e46617c53068f7fdc43",
+            "bytes": 2888
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/pmtrmepe.dat.xz",
+            "sha256": "740f47096739f4a4df86dbfbaec28349688c54676ac170fca2c9e11cbf151206",
+            "bytes": 1740
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/rgme05pe.dat.xz",
+            "sha256": "b9a1d3739c762f5d90392edb95ba4288708e9066980b977b23a7c71eda02b999",
+            "bytes": 2952
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/riegmepe.dat.xz",
+            "sha256": "8a47625885858738420f8c92e351bf58d523f9919fc8c89ed1707480a95e17a1",
+            "bytes": 696
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/rrme05pe.dat.xz",
+            "sha256": "2cd27f1dc67b3f179bad6e2272f610204ce9bb82069a7175cf443562b8604f28",
+            "bytes": 2276
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/vminmepe.dat.xz",
+            "sha256": "ee92ff6fa51eb93742a6faeb35f240b148654ea9015b780ae0e4310e6b4995a8",
+            "bytes": 448
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/vmxomepe.dat.xz",
+            "sha256": "636534f754067b7450b697318ae6f4e640403da2b6180f53d864725e8ec069b8",
+            "bytes": 380
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/volt.dat.xz",
+            "sha256": "fd19d4ae92940b398c1c510ecbb58483fc22c2057d9ffbf3531198a932c56d62",
+            "bytes": 2080
+          },
+          {
+            "path": "../coes_mrfo_2026-2029/source/2026/sddp.dat.xz",
+            "sha256": "87b6bc4350144b9d2416dae677c1dea3423c68d1af73e15bbe806ac9db170c26",
+            "bytes": 1360
+          }
+        ],
+        "origin": "the COES MRFO 2026-2029 Anexo D inputs of peru/medium_long_term/coes_mrfo_2026-2029 (2026 overlay; shared, not duplicated) plus the 31-December useful volumes of the COES Evaluación Anual 2016-2025",
+        "publisher": "COES (Comité de Operación Económica del Sistema Interconectado Nacional, Perú)"
+      },
+      "converter": {
+        "tool": "sddp2gtopt + case transformations",
+        "flags": [],
+        "note": "sddp2gtopt (reservoir spill to the sink), then 2026 block grid, 16 hydrologies, small-reservoir cycling and scaling, native hard COES rules, LP screen, cascade levels and the country cut (README, 'How it differs')"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/peru/medium_long_term/coes_mrfo_interconnect_base/output && cd ~/gtopt-cases-out/peru/medium_long_term/coes_mrfo_interconnect_base/output && gtopt \"$REPO/peru/medium_long_term/coes_mrfo_interconnect_base/case/sein_2026.json\" --set input_directory=\"$REPO/peru/medium_long_term/coes_mrfo_interconnect_base/case\" -d . --solver cplex",
+        "smoke": "cd ~/gtopt-cases-out/peru/medium_long_term/coes_mrfo_interconnect_base/output && gtopt \"$REPO/peru/medium_long_term/coes_mrfo_interconnect_base/case/sein_2026.json\" --set input_directory=\"$REPO/peru/medium_long_term/coes_mrfo_interconnect_base/case\" -d . --solver cplex --lp-only",
+        "output": "~/gtopt-cases-out/peru/medium_long_term/coes_mrfo_interconnect_base",
+        "solver_note": "the authors solve national systems with CPLEX; any gtopt LP plugin reads the case",
+        "resources": {
+          "class": "large",
+          "guide": "4-level SDDP cascade, 16 scenes x 12 phases per level; plan for 8+ cores and 16+ GB RAM"
+        },
+        "rebuild": "not rebuildable with public converters alone; the README documents every transformation; tools/split_country_case.py is the country cut"
+      },
+      "rights_holders": [
+        {
+          "name": "Comité de Operación Económica del Sistema Interconectado Nacional (COES)",
+          "url": "https://www.coes.org.pe"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Comité de Operación Económica del Sistema Interconectado Nacional (COES)"
+        ],
+        "licence": "no licence stated by the publisher",
+        "attribution": "Source: COES, Estudio de Verificación del Margen de Reserva Firme Objetivo 2026-2029, Anexo D, and COES Evaluación Anual 2016-2025; transformed and converted to gtopt by the gtopt authors.",
+        "modified": "case: converted and transformed by the gtopt authors (README); sources: those of coes_mrfo_2026-2029",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "The Peruvian side of the gtopt Chile-Peru case without interconnector: 2026, 12 monthly phases x 9 blocks, 16 historical years (2021, 1970, 1978, 1993, 2001, 2011, 2013, 2015, 1969, 1979, 1980, 1982, 1985, 1987, 2009, 2019), 16 apertures.",
+        "COES rules as native hard rows (class_a, pe_hard = rule minus perfect-operation envelope, dry_fmin); small reservoirs daily-cycled or stage-closed; energy scale 0.1 for state reservoirs below 50 hm3."
+      ]
     },
     {
       "id": "poland/dc_opf/case3375wp",
@@ -11735,7 +12239,7 @@
       },
       "source": {
         "redistributed": false,
-        "redistribution_note": "The CNDC files are NOT in this repository (website footer 'Todos los derechos reservados', no reuse terms). source_manifest.json lists every file read (URL, sha256, bytes); case/derived/ holds the tables extracted from them.",
+        "redistribution_note": "The CNDC files are kept out of the repository only for size (public-access CNDC data, reproducible citing the source, https://www.cndc.bo/). source_manifest.json lists every file read (URL, sha256, bytes); case/derived/ holds the tables extracted from them.",
         "files": [
           {
             "path": "source_manifest.json",
@@ -11770,15 +12274,443 @@
         "rights_holders": [
           "Comité Nacional de Despacho de Carga (CNDC), Bolivia"
         ],
-        "licence": "no licence or reuse terms stated by the publisher; website footer: '© CNDC — Comité Nacional de Despacho de Carga de Bolivia. Todos los derechos reservados.'",
+        "licence": "CNDC: operational, statistical and regulatory data of public access, reproducible citing the source (https://www.cndc.bo/)",
         "attribution": "Source: CNDC (Comité Nacional de Despacho de Carga, Bolivia), Memoria y Resultados de la Operación del SIN 2025 and 2025 operating statistics, www.cndc.bo; converted to gtopt by the gtopt authors.",
-        "modified": "source: not redistributed; case: built from the CNDC data with engineering assumptions for unpublished parameters (listed in the README)",
+        "modified": "source: fetched on demand, not vendored (size); case: built from the CNDC data with engineering assumptions for unpublished parameters (listed in the README)",
         "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
         "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
       },
       "notes": [
         "Built from public CNDC statistics, not from the CNDC SDDP database (login only).",
         "Line X/R, transformer impedances, start costs and min up/down times are engineering assumptions (README, confidence L)."
+      ]
+    },
+    {
+      "id": "bolivia/medium_long_term/sin_2026_sddp",
+      "path": "bolivia/medium_long_term/sin_2026_sddp",
+      "date": "2026 (calendar year)",
+      "country": "bolivia",
+      "application": "medium_long_term",
+      "method": "cascade",
+      "case_json": "case/sin_2026.json",
+      "profile": null,
+      "size": {
+        "buses": 103,
+        "generators": 44,
+        "lines": 133,
+        "batteries": 0,
+        "blocks": 108,
+        "stages": 12,
+        "phases": 12,
+        "scenarios": 16,
+        "horizon_hours": 8760.0,
+        "lp": {
+          "lps": 192,
+          "rows": 353376,
+          "cols": 552672,
+          "nnz": 1053312,
+          "gtopt_revision": "70769bdf49"
+        }
+      },
+      "source": {
+        "redistributed": false,
+        "redistribution_note": "The CNDC operational, statistical and regulatory data published on its portal are of public access and may be reproduced citing the source (https://www.cndc.bo/); MHE states no terms. The files are kept out of the repository only for size: source_manifest.json lists every file (URL, sha256, size, fetch date: CNDC annual, hydrological and daily statistics, Memoria 2025; MHE Plan Eléctrico Referencial 2035; reservoir-rule documents); fetch_sources.py downloads and checks them.",
+        "manifest": "source_manifest.json",
+        "files": [
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/dmax_2025.xlsx",
+            "sha256": "42110236536b898a0f2536bdaac0d1af8de4c2ac67e4de52ea4a29ca8c5efdf2",
+            "bytes": 15624
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/dcoinc_2025.xlsx",
+            "sha256": "b5cf601773981a454dcae7401be9443dc1349fe45bf2e50cd3322bb05f08bbbf",
+            "bytes": 16981
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/cmargen_2025.xlsx",
+            "sha256": "5781b5452c386eebfb1e1bce9ddf79f272f10060fd4f5c6e0ba8f7181918d4b5",
+            "bytes": 8337
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/cmarg_nodos_2025.xlsx",
+            "sha256": "407d01b80f67b892d219be753a609bb53a017ec5074bbeadd3f6bae94a96195b",
+            "bytes": 13355
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/pgas_2025.xlsx",
+            "sha256": "3f2646ea6dc900c5897fc224411052e3055bffc862857027610cd80a1da7f9d5",
+            "bytes": 10669
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/pcalorifico_2025.xlsx",
+            "sha256": "3b9e249bede97fcd8e151c7bd88ceb7346ef40f45096494c0bfe86532be515ff",
+            "bytes": 11275
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/tasa_indisp_2025.xls",
+            "sha256": "e6675db587f43a8972db16f451ede9fe170455e8a8516a8d67a65ff1dee7dbdb",
+            "bytes": 415744
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/dem_prevreal_2025.xlsx",
+            "sha256": "65586af2c7ad9a628be00cd2e3acb9735f54fefa8283feadab4a008141eaf827",
+            "bytes": 10117
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/genbruta_2025.xlsx",
+            "sha256": "b135abb7bccd249cecf641674c6433f2158e280cd6f5dd780c02c7cb5e98e4fb",
+            "bytes": 31055
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/consgas_2025.xlsx",
+            "sha256": "09528be97a1dbced151ec66d13c6f074b79bde283a853f2e89d2f60e05f7153d",
+            "bytes": 13801
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/consdiesel_2025.xlsx",
+            "sha256": "60a9e09bcca6b3ca45495db04f811a04e05d6e19937ba1b5a34d79f4734cd2dd",
+            "bytes": 10929
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/inretkw_2025.xlsx",
+            "sha256": "f6086d5d5e807fe8240dc81fd4c46a17b7cfb79edd9b58e1059e592a83ba331c",
+            "bytes": 22538
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2026/caudales_2026.xlsx",
+            "sha256": "8ae5bbc74f3c75575c7536041acdcfba7163e6b400b41e767bfc94d0c13ebed0",
+            "bytes": 31230
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/caudales_2025.zip",
+            "sha256": "6c9a07a93563d72876341effb9ff983dc828e0f5e9988cd5b380e0ea3e2e98d6",
+            "bytes": 19701
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2024/caudales_2024.zip",
+            "sha256": "126456d499f6ebf389b0aad1ce9091c94c7975bccc2ac0f0ff8883ac57a9f119",
+            "bytes": 22705
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2023/caudales_2023.zip",
+            "sha256": "9c630205238b402bf30224c8b59c268c58a8cc24444b93a081c817dce2e6c49b",
+            "bytes": 20042
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2022/caudales_2022.zip",
+            "sha256": "e89fa0198e94f1d4bb6227823e207670d0fc21e0243982846089c8e0ec013b4c",
+            "bytes": 22189
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2005/caudales_2005.xls",
+            "sha256": "2a2d666fc226fb8293ab4a2294d59b6b6e8963a706f4f7e7fa6c6a541eef54a3",
+            "bytes": 35328
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2004/caudales_2004.xls",
+            "sha256": "c39b09202717476d155823d3069403380d49bbc1bd73aa87bd4eaec9e2105ac7",
+            "bytes": 34304
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2003/caudales_2003.xls",
+            "sha256": "530f97ddc87f327bac059774b9e1e8579e62562d22a676398a2ec109424b839e",
+            "bytes": 33280
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2002/caudales_2002.xls",
+            "sha256": "9832cbb218fb0c03339bcbfe2386d9fae5a54a2f375fa9c22e9ca3d641520984",
+            "bytes": 29184
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2026/volumen_2026.xlsx",
+            "sha256": "ccb8903b421838e80daace6b4381670045a92bc35ae642869b89f40d4a49fe15",
+            "bytes": 19429
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/volumen_2025.zip",
+            "sha256": "896b70c67f727e30445770fffef18a1f048baa9b74e21ff45641a337a27e49dd",
+            "bytes": 12002
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2024/volumen_2024.zip",
+            "sha256": "848fe2fbb7a50299107245a2621e598a712c71c9867d25bdcfbd2902e3d69e6e",
+            "bytes": 14522
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2023/volumen_2023.zip",
+            "sha256": "ed5147c8cb8e19f72852ad838456bd12c3c002d75cf9c9f6faf853761ee1fde2",
+            "bytes": 12269
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2022/volumen_2022.zip",
+            "sha256": "f91b8ac14616e7e75bc3327445e3681481800a583e0db7be0ba63ba31a7f859b",
+            "bytes": 14571
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2005/volumen_2005.xls",
+            "sha256": "42f4849c9d7bf6130d2ddca0b50ac055182df8f1347835d42c96bf735b215f4d",
+            "bytes": 24064
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2004/volumen_2004.xls",
+            "sha256": "fc4134e6a14c836661a0e3aed7c8b105fde857de1c9786be9df32920265894c3",
+            "bytes": 27648
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2003/volumen_2003.xls",
+            "sha256": "b636454bdac19e0bb9b261bf6bd8c63952efcd36ff44fc64536753ceb00bc873",
+            "bytes": 26624
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2002/volumen_2002.xls",
+            "sha256": "bcc8581d0b1ad9ec76f3704cc4721d03d044518afa16d2a13766ea42feb06f66",
+            "bytes": 22528
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/memorias/memyres_2025.pdf",
+            "sha256": "676a7d05b6b2fd5a50a104dbf64792b1df29a1f11965c58f16f70c5b86607382",
+            "bytes": 10327105
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2005/caudales_201205.xls",
+            "sha256": "33462c6844555bd5aef6709f1f02ce06bf125420ba178f75c0c28000fd33b388",
+            "bytes": 34816
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2006/caudales_291206.xls",
+            "sha256": "92e33cc019f16eee28a6fa5602bd858f361d2b6d2e68a288bac8ae3497ca965f",
+            "bytes": 36864
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2007/caudales_281207.zip",
+            "sha256": "2e224fdbfc91bccaeb9f9ad8a994f94c798e294d99926efdb6050a0c0d3e95f8",
+            "bytes": 14186
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2008/caudales_261208.zip",
+            "sha256": "d8bdddd715c7af4636eac8b09b34bfd7bf6b4425968e286db35108d5a1c707d4",
+            "bytes": 14744
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2009/caudales_251209.zip",
+            "sha256": "3222d6f3b5f88466a1426f68adb4cbfc30a2d6393d9a37f1ed1a12c72e8801d5",
+            "bytes": 15442
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2010/caudales_311210.zip",
+            "sha256": "9bdfccd5ee6bb4b55cd331cd2b2e8d76fa87ea6e2cbb5df5c4e58b2a7fd31ae3",
+            "bytes": 17788
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2011/caudales_301211.zip",
+            "sha256": "c72444e6133ae7b76569834c28d7714d798ad41faa687f69ba49b8c405563bba",
+            "bytes": 17800
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2012/caudales_281212.xls",
+            "sha256": "dd3b74e6d69058f241bb2b93087c15d135385d0090057cd1524a850d2d44522a",
+            "bytes": 55296
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2013/caudales_271213.zip",
+            "sha256": "3ff037b61a8e5345a2af07867475f90cef8d488f22707299e710f2853ebfc4c6",
+            "bytes": 19164
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2014/caudales_261214.xls",
+            "sha256": "6df623084a24a3a5563783aa9d1e3fc669e0b4dd7e0629338820d032881ed4a9",
+            "bytes": 49664
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2015/caudales_251215.xls",
+            "sha256": "6a7912d9aa195e3054daf5988a257d2f5c7ac0f017ac3955b4421218f1a8e107",
+            "bytes": 55808
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2016/caudales_301216.zip",
+            "sha256": "abb62e5e99aca2fb2a76b8f202b6c810fc85dcc7f484815c0bc7677fe69b56d9",
+            "bytes": 19308
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2017/caudales_291217.zip",
+            "sha256": "92084e75144a68abb5fe3d7a72cc276dc886f879e93d495f80457ded07bb4a09",
+            "bytes": 17863
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2018/caudales_281218.zip",
+            "sha256": "c2782aabc7dd00a67eec966259f6a208e85bf75098894c033f271efbb25bd1e0",
+            "bytes": 18500
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2019/caudales_271219.zip",
+            "sha256": "95340f91808a1ed7d63f7343747e32a2b592721257ac5eb8459a677e81a8b732",
+            "bytes": 18694
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2020/caudales_181220.zip",
+            "sha256": "ec8f376fd8614845417ea896da9f0b773a0554f69190c4f79254a78ffe444984",
+            "bytes": 18823
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2021/caudales_311221.zip",
+            "sha256": "dfcd494aa0df5d0988fb5f4114c4fbe445944533bc2e706a5ba2ac46f8802244",
+            "bytes": 18723
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2005/volumen_201205.xls",
+            "sha256": "c87b5c0e69d61861420ac83b523e2a76d464472da3e12465a1fca8a09344a864",
+            "bytes": 24064
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2006/volumen_291206.xls",
+            "sha256": "8a3f10c23418ad6a7bf0027b3a80e88cbaae1ea864ff3b16560a8fedbc9c9372",
+            "bytes": 25600
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2007/volumen_281207.zip",
+            "sha256": "17caf3b052540e5196c2bf74d518bd43a0067a79b3fdad86a2e8db5c98f4fb03",
+            "bytes": 6396
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2008/volumen_261208.zip",
+            "sha256": "181996b718b5e74abef3642ba330fdaf3d852c9e9ab99a6261961b354c43e46f",
+            "bytes": 7235
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2009/volumen_251209.zip",
+            "sha256": "18a839cf5f016346e18e300bdcbe4de62e5f3d6db086ffea2ca236ddce017b9f",
+            "bytes": 7148
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2010/volumen_311210.zip",
+            "sha256": "452c0b978c026310363936b918e1a9775b939285b08c2033a5c52ce7867d5b6a",
+            "bytes": 9659
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2011/volumen_301211.zip",
+            "sha256": "07725d5ae43a1c3a3c232ddece93e575e05952459d20c71da37aa056204d0b94",
+            "bytes": 9379
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2012/volumen_281212.xls",
+            "sha256": "2e3d629ec3d9fc4b1e14a5b2d882232cb86b20714903ad44218e3fcee1b1d154",
+            "bytes": 38400
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2013/volumen_271213.zip",
+            "sha256": "4290356857f00fc1fe1d50f5492a286d992f8bea008b750d0c1676897cd83208",
+            "bytes": 10114
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2014/volumen_261214.xls",
+            "sha256": "4f28fe011c4d018928d1912f7890f138837d76c33d4eaab6de1e6168a620ae9a",
+            "bytes": 32256
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2015/volumen_251215.xls",
+            "sha256": "fb50ee77c56c1009ef5adc42af316a6c2a30a9c6049dcd9ff0991784fd9b778b",
+            "bytes": 39424
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2016/volumen_301216.zip",
+            "sha256": "ad4cdbe9f98981edbbc6553673e9770951bc0a7ae49368899a2172873eb838f3",
+            "bytes": 10867
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2017/volumen_291217.zip",
+            "sha256": "6133aad0545ae01d468a4d3b677e9ceac311028a055d3864d85d2c46de4ea0cc",
+            "bytes": 10840
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2018/volumen_281218.zip",
+            "sha256": "10e76f09e3cf034cad2e1a6eb6bc742e577c45969918b990a43b7f55ae5e929d",
+            "bytes": 11110
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2019/volumen_271219.zip",
+            "sha256": "3c13e3c911d9b16b914a864d98aa518aeb39a3c3f6b636f95150722e3c8e0951",
+            "bytes": 11193
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2020/volumen_181220.zip",
+            "sha256": "ce498c35363502f6b7cfffb41fd70572bcff08a730907e886daf24dd0039a8fe",
+            "bytes": 11329
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2021/volumen_311221.zip",
+            "sha256": "4b7239fb8276c895e73bcd3dfa231ccbc01311a5a1a0cd63c308fb9efb2de32a",
+            "bytes": 11397
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2026/inretkw_2026.xlsx",
+            "sha256": "e801c2e6ec60120833f233497c65087891725ac967cf86033a674c9124989942",
+            "bytes": 22360
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2026/genbruta_2026.xlsx",
+            "sha256": "7d44cdfab20942d3c09e74cb7b663401c32fd1c847e2f8f0d925f3d438583e4b",
+            "bytes": 26944
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2026/consgas_2026.xlsx",
+            "sha256": "3976586624f736f2b9e54c69da226ead3775106b915e6df333a5e30fafad4d53",
+            "bytes": 13589
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2026/dmax_2026.xlsx",
+            "sha256": "3b9cacfdebdd42f53a8605613c26336b50ea816c4e8b6f2cc4228be23ec55ec6",
+            "bytes": 15186
+          },
+          {
+            "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2026/cmargen_2026.xlsx",
+            "sha256": "f08a37b6e747f030172d6de2a4ec989e52cb0f4a97dc287db9b1e840250d6849",
+            "bytes": 8300
+          }
+        ],
+        "origin": "CNDC Memoria y Resultados 2025 and public statistics (www.cndc.bo/estadisticas), MHE Plan Eléctrico Referencial 2035",
+        "publisher": "CNDC (Comité Nacional de Despacho de Carga, Bolivia); Ministerio de Hidrocarburos y Energías (MHE)"
+      },
+      "converter": {
+        "tool": "Python builder (json + pandas), not part of the public gtopt converters",
+        "flags": [],
+        "note": "README documents every input and assumption; tools/split_country_case.py is the country cut"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/bolivia/medium_long_term/sin_2026_sddp/output && cd ~/gtopt-cases-out/bolivia/medium_long_term/sin_2026_sddp/output && gtopt \"$REPO/bolivia/medium_long_term/sin_2026_sddp/case/sin_2026.json\" --set input_directory=\"$REPO/bolivia/medium_long_term/sin_2026_sddp/case\" -d . --solver cplex",
+        "smoke": "cd ~/gtopt-cases-out/bolivia/medium_long_term/sin_2026_sddp/output && gtopt \"$REPO/bolivia/medium_long_term/sin_2026_sddp/case/sin_2026.json\" --set input_directory=\"$REPO/bolivia/medium_long_term/sin_2026_sddp/case\" -d . --solver cplex --lp-only",
+        "output": "~/gtopt-cases-out/bolivia/medium_long_term/sin_2026_sddp",
+        "solver_note": "the authors solve national systems with CPLEX; any gtopt LP plugin reads the case",
+        "resources": {
+          "class": "medium",
+          "guide": "4-level SDDP cascade on a ~100-bus system, 16 scenes x 12 phases per level"
+        },
+        "rebuild": "not rebuildable with public converters alone; the README documents every transformation; tools/split_country_case.py is the country cut"
+      },
+      "rights_holders": [
+        {
+          "name": "Comité Nacional de Despacho de Carga (CNDC)",
+          "url": "https://www.cndc.bo"
+        },
+        {
+          "name": "Ministerio de Hidrocarburos y Energías (MHE)",
+          "url": "https://www.mhe.gob.bo"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Comité Nacional de Despacho de Carga (CNDC)",
+          "Ministerio de Hidrocarburos y Energías (MHE)"
+        ],
+        "licence": "CNDC: operational, statistical and regulatory data of public access, reproducible citing the source (https://www.cndc.bo/); MHE: no terms stated; source files fetched on demand (size), not vendored",
+        "attribution": "Source: CNDC (Comité Nacional de Despacho de Carga, Bolivia), Memoria y Resultados de la Operación del SIN 2025 and operating and hydrological statistics, www.cndc.bo; Ministerio de Hidrocarburos y Energías, Plan Eléctrico Referencial 2035; converted to gtopt by the gtopt authors.",
+        "modified": "case built by the gtopt authors from the public files, with the engineering assumptions listed in the README",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "The Bolivian side of the gtopt Chile-Bolivia case without interconnector: 2026, 12 monthly phases x 9 blocks, 16 scenarios (2021, 1970, 1978, 1993, 2001, 2011, 2013, 2015, 1969, 1979, 1980, 1982, 1985, 1987, 2009, 2019), each with the CNDC inflows of one Bolivian year (case/scenario_inflow_years.csv).",
+        "Not built from the CNDC SDDP database; line and transformer impedances, start costs and some hydro parameters are engineering assumptions (README)."
       ]
     },
     {

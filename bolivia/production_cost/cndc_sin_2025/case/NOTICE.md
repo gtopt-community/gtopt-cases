@@ -6,7 +6,7 @@ This directory holds the gtopt case `bolivia/production_cost/cndc_sin_2025`.
   de Carga (CNDC), Bolivia: *Memoria y Resultados de la Operación del SIN
   2025* and the 2025 operating statistics of <https://www.cndc.bo>
   (files listed with URL and sha256 in
-  [`../source_manifest.json`](../source_manifest.json); not redistributed).
+  [`../source_manifest.json`](../source_manifest.json); fetched on demand).
   `derived/` holds the tables extracted from them; `build_info.json` the
   per-plant parameters the builder computed.
 - **Not the original model:** the CNDC SDDP/NCP database was not used.
@@ -14,9 +14,10 @@ This directory holds the gtopt case `bolivia/production_cost/cndc_sin_2025`.
   does not publish are engineering assumptions, listed in
   [`../README.md`](../README.md).  The case has **not** been reviewed,
   validated or endorsed by the CNDC.
-- **Rights:** the case remains subject to the rights of the CNDC, whose
-  website states "Todos los derechos reservados".  No licence over the
-  third-party data is granted.
+- **Rights:** the operational, statistical and regulatory data that the
+  CNDC publishes on its portal are of public access and may be reproduced
+  citing the source (<https://www.cndc.bo/>).  No further licence over
+  the third-party data is granted.
 - **Conversion layer:** to the extent the gtopt authors hold any rights in
   what they add (file layout, assumptions, metadata), they dedicate them to
   the public domain under CC0-1.0

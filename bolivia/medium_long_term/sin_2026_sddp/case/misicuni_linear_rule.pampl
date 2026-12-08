@@ -1,0 +1,21 @@
+# -*- mode: ampl; -*-
+# misicuni_linear_rule.pampl: operating rules of the Bolivian reservoirs, written for the
+# gtopt case (see the case README, section 'Operating rules').
+# Comments of the authoring tool removed; constraint labels kept.
+param lr_k_misicuni = 0.902784101822;
+param lr_c_flow = 3.6 * lr_k_misicuni;
+param lr_h_caps = 1;
+param lr_pen_comm_cap = (1 - lr_h_caps) * 25000 / lr_c_flow;
+param lr_pen_irr_cap = (1 - lr_h_caps) * 15000 / lr_c_flow;
+param lr_v0_hm3 = 19.0;
+param lr_t_emerg_hm3 = 54.8;
+param lr_t_scarc_hm3 = 92.5;
+param lr_comm_alert_m3s = 0.181;
+param lr_comm_full_m3s = 0.650;
+param lr_irr_full_m3s = 0.98;
+param lr_a_comm = lr_c_flow * lr_comm_alert_m3s - lr_c_flow * (lr_comm_full_m3s - lr_comm_alert_m3s) * lr_v0_hm3 / (lr_t_emerg_hm3 - lr_v0_hm3);
+param lr_a_irr = 0 - lr_c_flow * lr_irr_full_m3s * lr_v0_hm3 / (lr_t_scarc_hm3 - lr_v0_hm3);
+constraint misicuni_comm_cap "Chijllawiri compensation cap, emergency stage (hull)" penalty lr_pen_comm_cap:
+  flow_right('BO_FR_Misicuni_community').flow - 3.6 * (0.650 - 0.181) / (54.8 - 19.0) * reservoir('BO_R_Misicuni').eini <= lr_a_comm;
+constraint misicuni_irr_cap "Ramales irrigation cap, scarcity stage (hull)" penalty lr_pen_irr_cap:
+  flow_right('BO_FR_Misicuni_irrigation').flow - 3.6 * 0.98 / (92.5 - 19.0) * reservoir('BO_R_Misicuni').eini <= lr_a_irr;

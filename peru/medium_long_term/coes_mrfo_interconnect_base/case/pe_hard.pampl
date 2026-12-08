@@ -1,0 +1,53 @@
+# -*- mode: ampl; -*-
+# pe_hard.pampl: operating rules of the Peruvian reservoirs, written for the
+# gtopt case (see the case README, section 'Operating rules').
+# Comments of the authoring tool removed; constraint labels kept.
+param pe_hard_pen = 0;
+param pe_a_atarjea_hard[month] = [20, 20, 20, 20, 17.8, 17.8, 17.8, 18, 18, 18, 20, 20];
+constraint pe_a_atarjea_hard "Rimac at La Atarjea >= 20 m3/s (18 Aug-Oct), SEDAPAL Lima (hard part)" penalty pe_hard_pen:
+  waterway('PE_out_La_Atarjea').flow >= pe_a_atarjea_hard;
+param pe_chili_release_cap_hard[month] = [1000, 1000, 1000, 1000, 34.6, 12.8, 12.8, 14, 15, 15, 15, 15];
+constraint pe_chili_release_cap_hard "Chili system release programme at Charcani V (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_q_Charcani6').flow + waterway('PE_s_Charcani6').flow <= pe_chili_release_cap_hard;
+param pe_aricota_release_cap_hard[month] = [3.6331, 178.3038, 121.7552, 20.6796, 3.6331, 9.4169, 9.8185, 8.7098, 3.6128, 3.8281, 22.3618, 9.2898];
+constraint pe_aricota_release_cap_hard "Aricota release = irrigation delivery (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_irr_Aricota_rieg').flow + junction('PE_j_Aricota_rieg').drain <= pe_aricota_release_cap_hard;
+param pe_gciego_release_cap_hard[month] = [89.34, 914.1688, 1879.239, 1953.9124, 30, 22, 22, 22, 22, 30, 40, 40];
+constraint pe_gciego_release_cap_hard "Gallito Ciego maximum release (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_out_GCiego').flow <= pe_gciego_release_cap_hard;
+param pe_junin_release_cap_hard[month] = [78, 78, 78, 78, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000];
+constraint pe_junin_release_cap_hard "Junin (Upamayo) maximum release 78 m3/s Jan-Apr (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_q_Junin_Lago').flow <= pe_junin_release_cap_hard;
+param pe_huachon_release_cap_hard[month] = [16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16];
+constraint pe_huachon_release_cap_hard "Huachon maximum release 16 m3/s (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_q_Huachon_Em').flow <= pe_huachon_release_cap_hard;
+param pe_paucar_release_cap_hard[month] = [1000, 1000, 1000, 10, 10, 10, 10, 10, 11.6142, 10, 28, 100];
+constraint pe_paucar_release_cap_hard "Paucarcocha maximum release (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_out_Paucar_Em').flow <= pe_paucar_release_cap_hard;
+param pe_poechos_release_cap_hard[month] = [44.3468, 612.6879, 1159.9497, 831.3439, 423.8328, 258.596, 90.7384, 31, 31, 31, 31, 31];
+constraint pe_poechos_release_cap_hard "Poechos maximum release to the Chira (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_out_Poechos_Rgo1').flow <= pe_poechos_release_cap_hard;
+param pe_atarjea_release_cap_hard[month] = [1000, 1000, 1000, 1000, 1000, 22, 22, 20, 20, 20, 37.6, 100];
+constraint pe_atarjea_release_cap_hard "Rimac upper band at La Atarjea (COES mxtome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_out_La_Atarjea').flow <= pe_atarjea_release_cap_hard;
+param pe_mantaro_dry_release_hard[month] = [0, 0, 0, 0, 0, 98.2512, 98.2512, 56.8625, 0, 0, 0, 0];
+constraint pe_mantaro_dry_release_hard "Mantaro at Tablachaca >= 100 m3/s Jun-Aug (COES mntome) (hard part)" penalty pe_hard_pen:
+  waterway('PE_out_Mantaro').flow >= pe_mantaro_dry_release_hard;
+param pe_chili_release_plan_hard[month] = [10.41, 11.19, 10.42, 10.68, 9.7, 9.92, 9.69, 10.74, 11.4, 10.78, 11.05, 10.8];
+constraint pe_chili_release_plan_hard "Chili Regulado release from Aguada Blanca (ANA water-use plan) (hard part)" penalty pe_hard_pen:
+  waterway('PE_q_Charcani6').flow + waterway('PE_s_Charcani6').flow >= pe_chili_release_plan_hard;
+param pe_sibinacocha_season_hard[month] = [0, 0, 0, 0, 0, 0, 10, 10, 10, 10, 10, 0];
+constraint pe_sibinacocha_season_hard "Sibinacocha release Jul-Nov only, <= 10 m3/s (EGEMSA practice) (hard part)" penalty pe_hard_pen:
+  waterway('PE_q_Sibinacoc_Em').flow <= pe_sibinacocha_season_hard;
+param pe_gciego_flood_cushion_hard[month] = [379.7, 278.5, 278.5, 278.5, 379.7, 379.7, 379.7, 379.7, 379.7, 379.7, 379.7, 379.7];
+constraint pe_gciego_flood_cushion_hard "Gallito Ciego flood-safety volume Feb-Apr (PEJEZA) (hard part)" scope stage penalty pe_hard_pen:
+  reservoir('PE_r_GCiego').efin <= pe_gciego_flood_cushion_hard;
+param junin_rule_curve_hard[month] = [130.4831, 144.345, 144.345, 144.345, 144.345, 372.395, 318.961, 269.439, 258.43, 215.65, 172.87, 152.9];
+constraint junin_rule_curve_hard "Lago Junin rule curve 144-395 hm3 monthly (COES vminme 50 k$ (hard part)" scope stage penalty pe_hard_pen:
+  reservoir('PE_r_Junin_Lago').efin >= junin_rule_curve_hard;
+param lagunasep_rule_curve_hard[month] = [10.28, 10.28, 10.28, 10.28, 10.28, 34.928, 62.768883, 62.42, 32.43, 13.555, 10.28, 10.28];
+constraint lagunasep_rule_curve_hard "Electroperu lagoons rule curve 10-66 hm3 (COES vminme, 10 k$ (hard part)" scope stage penalty pe_hard_pen:
+  reservoir('PE_r_LagunasEP_Em').efin >= lagunasep_rule_curve_hard;
+param eulalia14_min_hard[month] = [107.355, 122.187, 135, 135, 135, 135, 135, 135, 135, 128.512481, 121.066487, 135];
+constraint eulalia14_min_hard "Santa Eulalia lagoons alert volume 135 hm3 (COES vminme, pen (hard part)" scope stage penalty pe_hard_pen:
+  reservoir('PE_r_Eulalia14_Em').efin >= eulalia14_min_hard;

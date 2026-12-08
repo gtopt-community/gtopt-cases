@@ -100,13 +100,15 @@ every number it used.
 
 ## Data terms
 
-The CNDC website states *"© CNDC — Comité Nacional de Despacho de Carga de
-Bolivia. Todos los derechos reservados"* and publishes no licence or reuse
-terms for its statistics.  The source files are therefore not
-redistributed; only the gtopt case derived from them is, with
-attribution.  The CNDC keeps all rights; this repository grants no
-licence over the data.  Removal on request of the rights holder (see
-[`DISCLAIMER.md`](../../../LICENSING.md#removal-requests)).
+The operational, statistical and regulatory data that the CNDC
+(*Comité Nacional de Despacho de Carga*) publishes on its portal are of
+public access and may be reproduced citing the source,
+<https://www.cndc.bo/>.  The CNDC is a public legal entity (non-state,
+non-profit) in charge of administering the Bolivian Wholesale
+Electricity Market with transparency.  The source files are not vendored
+only to keep the repository small (URLs and sha256 in
+`source_manifest.json`); this repository grants no further licence over
+the data.
 
 Attribution: *"Source: CNDC (Comité Nacional de Despacho de Carga,
 Bolivia), Memoria y Resultados de la Operación del SIN 2025 and 2025

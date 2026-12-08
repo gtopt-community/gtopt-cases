@@ -1,0 +1,17 @@
+scenario,bolivian_inflow_year,rule,bolivian_inflow_energy_gwh
+2021,2021,same year,2720.2
+1970,2016,quantile,1455.9
+1978,2006,quantile,2018.6
+1993,2024,quantile,2551.2
+2001,2020,quantile,2281.7
+2011,2011,same year,2533.2
+2013,2013,same year,2418.5
+2015,2015,same year,2281.6
+1969,2003,quantile,1926.0
+1979,2007,quantile,1955.3
+1980,2022,quantile,2117.3
+1982,2025,quantile,3366.5
+1985,2010,quantile,1801.5
+1987,2023,quantile,1990.3
+2009,2009,same year,2026.4
+2019,2019,same year,2695.1

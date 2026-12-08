@@ -1,0 +1,89 @@
+# -*- mode: ampl; -*-
+# misicuni.pampl: operating rules of the Bolivian reservoirs, written for the
+# gtopt case (see the case README, section 'Operating rules').
+# Comments of the authoring tool removed; constraint labels kept.
+param k_misicuni = 0.902784101822;
+param h_drink_floor = 1;
+param h_drink = 1;
+param h_eco = 1;
+param h_comm_floor = 1;
+param h_comm = 1;
+param h_irr = 1;
+param irr_hard_m3s = 0.361;
+param irr_soft_m3s = 0;
+param pen_irr_usd = 12000;
+param h_namino = 1;
+param h_drought = 1;
+param c_flow = 3.6 * k_misicuni;
+param pen_drink_floor_usd = 60000;
+param pen_drink_usd = 30000;
+param pen_eco_usd = 20000;
+param pen_comm_usd = 20000;
+param pen_namino_usd = 9.0e6;
+param pen_drought_usd = 1.0e6;
+param pen_flood_usd = 0.5e6;
+param pen_drink_floor = (1 - h_drink_floor) * pen_drink_floor_usd / c_flow;
+param pen_eco = (1 - h_eco) * pen_eco_usd / c_flow;
+param pen_comm_floor = (1 - h_comm_floor) * pen_comm_usd / c_flow;
+param pen_namino = (1 - h_namino) * pen_namino_usd / k_misicuni;
+param pen_drink = (1 - h_drink) * pen_drink_usd / c_flow;
+param pen_comm = (1 - h_comm) * pen_comm_usd / c_flow;
+param pen_irr = pen_irr_usd / c_flow;
+param pen_irr_min = (1 - h_irr) * 12000 / c_flow;
+param pen_drought = (1 - h_drought) * pen_drought_usd / k_misicuni;
+param pen_flood = pen_flood_usd / k_misicuni;
+param drink_floor_m3s = 0.50;
+param drink_target_m3s = 0.65;
+param eco_m3s = 0.20;
+param comm_alert_m3s = 0.181;
+param comm_full_m3s = 0.650;
+param irr_m3s = 0.98;
+param namino_hm3 = 26.66;
+param drought_guard_hm3 = 50.54;
+param flood_wet_hm3 = 162.6;
+param namo_hm3 = 182.6;
+param drink_floor = c_flow * drink_floor_m3s;
+param drink_target = c_flow * drink_target_m3s;
+param eco = c_flow * eco_m3s;
+param comm_alert = c_flow * comm_alert_m3s;
+param comm_full = c_flow * comm_full_m3s;
+param irr = c_flow * irr_soft_m3s;
+param comm[month] = [0, 0, 0, 0, comm_alert, comm_alert, comm_alert, comm_alert, comm_full, comm_full, comm_full, comm_full];
+param comm_min[month] = [0, 0, 0, 0, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert, comm_alert];
+param irr_mw[month] = [0, 0, 0, 0, irr, irr, irr, irr, irr, irr, irr, irr];
+param irr_hard = c_flow * irr_hard_m3s;
+param irr_hard_mw[month] = [0, 0, 0, 0, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard, irr_hard];
+param dry_on = 1;
+param dry_kq = 0.021166;
+param dry_vref = 182.6;
+param dry_on_mw = c_flow * (irr_m3s - dry_kq * dry_vref);
+param dry_off_mw = 0 - 3.6 * dry_kq * 200 * k_misicuni;
+param dry_a = dry_on * dry_on_mw + (1 - dry_on) * dry_off_mw;
+param dry_a_mw[month] = [dry_off_mw, dry_off_mw, dry_off_mw, dry_off_mw, dry_a, dry_a, dry_a, dry_a, dry_a, dry_a, dry_a, dry_a];
+param namino = k_misicuni * namino_hm3;
+param drought_guard = k_misicuni * drought_guard_hm3;
+param flood_wet = k_misicuni * flood_wet_hm3;
+param namo = k_misicuni * namo_hm3;
+param flood[month] = [flood_wet, flood_wet, flood_wet, namo, namo, namo, namo, namo, namo, namo, namo, flood_wet];
+constraint misicuni_drinking_floor "SEMAPA drinking-water minimum 0.50 m3/s" penalty pen_drink_floor:
+  flow_right('BO_FR_Misicuni_drinking').flow >= drink_floor;
+constraint misicuni_drinking_target "SEMAPA drinking-water target 0.65 m3/s" penalty pen_drink:
+  flow_right('BO_FR_Misicuni_drinking').flow >= drink_target;
+constraint misicuni_ecological "Misicuni ecological flow 0.20 m3/s" penalty pen_eco:
+  flow_right('BO_FR_Misicuni_ecological').flow >= eco;
+constraint misicuni_community "Chijllawiri community compensation" penalty pen_comm:
+  flow_right('BO_FR_Misicuni_community').flow >= comm;
+constraint misicuni_community_min "Chijllawiri compensation minimum 0.181 m3/s" penalty pen_comm_floor:
+  flow_right('BO_FR_Misicuni_community').flow >= comm_min;
+constraint misicuni_irrigation "Misicuni irrigation Ramales E/C/O" penalty pen_irr:
+  flow_right('BO_FR_Misicuni_irrigation').flow >= irr_mw;
+constraint misicuni_irrigation_min "Misicuni irrigation, deliverable part" penalty pen_irr_min:
+  flow_right('BO_FR_Misicuni_irrigation').flow >= irr_hard_mw;
+constraint misicuni_irrigation_dry "Misicuni irrigation, storage-linked minimum":
+  flow_right('BO_FR_Misicuni_irrigation').flow - 3.6 * 0.021166 * reservoir('BO_R_Misicuni').eini >= dry_a_mw;
+constraint misicuni_namino "Misicuni NAMINO 26.66 hm3" scope stage penalty pen_namino:
+  reservoir('BO_R_Misicuni').efin >= namino;
+constraint misicuni_drought_guard "Misicuni drought guard 50.54 hm3" scope stage penalty pen_drought:
+  reservoir('BO_R_Misicuni').efin >= drought_guard;
+constraint misicuni_flood_guard "Misicuni flood guard 162.6 hm3 (Dec-Mar)" scope stage penalty pen_flood:
+  reservoir('BO_R_Misicuni').efin <= flood;

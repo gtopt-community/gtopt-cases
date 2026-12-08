@@ -2,7 +2,7 @@
  "publisher": "Comité Nacional de Despacho de Carga (CNDC), Bolivia",
  "index": "https://www.cndc.bo/estadisticas/",
  "redistributed": false,
- "note": "Public CNDC files read by the case builder (directly or through the derived tables in case/derived/). Not redistributed here; download them from the URLs below.",
+ "note": "Public CNDC files read by the case builder (directly or through the derived tables in case/derived/). Public-access CNDC data, reproducible citing the source (https://www.cndc.bo/); not vendored here (size): download them from the URLs below.",
  "files": [
   {
    "url": "https://www.cndc.bo/wp-content/uploads/mem/estadisticas/anual/2025/dmax_2025.xlsx",

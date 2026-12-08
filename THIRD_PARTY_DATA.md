@@ -34,15 +34,18 @@ rewrite the git history and ask GitHub Support to purge cached views; see
 | Data source | Cases | Rights holder / author | Licence or terms | In this repo |
 |---|---|---|---|---|
 | AEMO — 2026 Integrated System Plan (ISP) PLEXOS model, Step Change scenario | `australia/production_cost/isp2026_sc_2027w03`, `w16`, `w29`, `w42` | Australian Energy Market Operator (AEMO) | AEMO copyright permissions: general permission to use AEMO material for any purpose, with accurate and appropriate attribution of the material and of AEMO as its author (confidential and third-party commissioned reports excluded) | Scenario XML unchanged (xz) + the 250 to 264 trace files read by each case, cut to the case week + gtopt case |
-| CNDC — public operating statistics 2025 and *Memoria y Resultados 2025* | `bolivia/production_cost/cndc_sin_2025` | Comité Nacional de Despacho de Carga (CNDC), Bolivia | No licence or reuse terms stated; website footer "Todos los derechos reservados"; CNDC keeps the rights | Source files NOT redistributed (URLs + sha256 in `source_manifest.json`); derived tables + gtopt case |
+| CNDC — public operating statistics 2025 and *Memoria y Resultados 2025* | `bolivia/production_cost/cndc_sin_2025` | Comité Nacional de Despacho de Carga (CNDC), Bolivia | Operational, statistical and regulatory data published on the CNDC portal are of public access and may be reproduced citing the source (<https://www.cndc.bo/>) | Source files fetched on demand, not vendored (URLs + sha256 in `source_manifest.json`); derived tables + gtopt case |
+| CNDC — public operating and hydrological statistics, *Memoria y Resultados 2025*; MHE *Plan Eléctrico Referencial 2035* | `bolivia/medium_long_term/sin_2026_sddp` | Comité Nacional de Despacho de Carga (CNDC), Bolivia; Ministerio de Hidrocarburos y Energías (MHE), Bolivia | CNDC: as above.  MHE: no terms stated | Source files fetched on demand, not vendored (URLs + sha256 in `source_manifest.json`, `fetch_sources.py`); gtopt case derived from them, with attribution |
 | CEN — PCP daily programme (PLEXOS model bases) | `chile/daily_scheduling/pcp_*` (28: 14 cases + 14 source-only days) | Coordinador Eléctrico Nacional (CEN), Chile | No open licence stated; public CEN publications, CEN keeps the rights; check CEN terms before redistribution | PLEXOS input bundles (`DATOS*.zip.xz`) + gtopt cases (14 days); input bundles only (4 source-only days); README and catalog entry only (10 source-only days fetched by `tools/get_case.py fetch` from the public `PLEXOS<date>.zip` files on www.coordinador.cl, to keep the repository under its size limit); PLEXOS results (`RES*.zip`) not redistributed |
 | CEN — PLP medium/long-term programme | `chile/medium_long_term/plp_*` (3) | Coordinador Eléctrico Nacional (CEN), Chile | As above | PLP inputs + gtopt cases |
+| CEN — PLP 5-year base (via `plp_5y`) + CNE *Reporte Mensual* (end-of-December reservoir volumes) | `chile/medium_long_term/sen_interconnect_base` | CEN; Comisión Nacional de Energía (CNE), Chile | As above (CNE: public publication, no licence stated) | gtopt case only (sources = `plp_5y/source`; ten CNE volume figures in the case) |
 | CEN — transmission planning PET 2027 (PLP-PET27) | `chile/transmission_planning/plp_pet27/*` (6) | Coordinador Eléctrico Nacional (CEN), Chile | As above | PLP inputs (Diagnóstico Anexo IV.1) + gtopt cases + Anexo II methodology PDF |
 | UPME — PSR SDDP database of the *Plan de Expansión de Referencia Generación – Transmisión 2015-2029*, scenario 12 (monthly, uninodal) | `colombia/medium_long_term/upme_2015_uninodal` | Unidad de Planeación Minero Energética (UPME), Colombia | No licence or reuse terms stated; the SDDP database is not hosted publicly by the UPME; UPME keeps the rights | Source files NOT redistributed (names + sha256 in `source_manifest.json`); gtopt case only |
 | AMM / EOR — PSR NCP daily/weekly programme | `guatemala/daily_scheduling/ncp_*` (2) | Administrador del Mercado Mayorista (AMM) and Ente Operador Regional (EOR) | No open licence stated; public AMM/EOR publications, they keep the rights; check their terms | Selected converter inputs (xz) + gtopt cases; original `.rar` archives and operator results not redistributed |
 | AMM — PSS®E long-term study (BDD 2026-2027) | `guatemala/medium_long_term/psse_bdd_2026-2027/*` (6) | AMM (and EOR for regional data) | As above | PSS®E `.raw` / spreadsheets (xz) + gtopt cases |
 | SEM Committee — SEM-25-010, SEM PLEXOS Forecast Model 2024-2032 (public version) | `ireland/unit_commitment/sem_2025w03`, `w16`, `w29`, `w42` | SEM Committee: Commission for Regulation of Utilities (CRU), Ireland, and Utility Regulator (UR), Northern Ireland; model by NERA Economic Consulting | No licence stated; redistribution needs the publishers' written permission | **Nothing redistributed**: README and catalog entry only; `tools/get_case.py fetch` downloads and converts the public files locally |
 | COES — MRFO 2026-2029 study, Anexo D (PSR SDDP base cases) | `peru/medium_long_term/coes_mrfo_2026-2029/*` (4) | Comité de Operación Económica del Sistema Interconectado Nacional (COES), Peru | No open licence stated; public COES publication, COES keeps the rights; cite COES; check its terms | SDDP inputs read by the converter (xz) + gtopt cases; original zip and PSR results not redistributed |
+| COES — MRFO 2026-2029 Anexo D (via `coes_mrfo_2026-2029`) + COES *Evaluación Anual* 2016-2025 (31-December useful volumes) | `peru/medium_long_term/coes_mrfo_interconnect_base` | COES, Peru | As above | gtopt case only (sources = `coes_mrfo_2026-2029/source`) |
 | MATPOWER `case3375wp` (Polish system, winter 2007-08 evening peak) | `poland/dc_opf/case3375wp` | Roman Korab, Silesian University of Technology; distributed by MATPOWER (PSERC / R. D. Zimmerman, C. E. Murillo-Sánchez) | **No explicit licence**: MATPOWER's BSD-3-Clause licence explicitly does **not** cover its case files; distributed with MATPOWER *"with the permission of Roman Korab"*; MATPOWER asks users of its data files to cite the MATPOWER paper | `.m` file unchanged (xz) + gtopt case |
 | PGLib-OPF v23.07 (IEEE PES Power Grid Library) | `benchmarks/ieee/pglib_opf_*` (9) | Authors named in each file: R. D. Christie, University of Washington (IEEE 14, 30, 57, 118, 300); IEEE (RTS-79, RTS-96, New England 39, PJM 5-bus); distributed by PGLib-OPF | **CC BY 4.0** (data licence of PGLib-OPF, repeated in each file header) | `.m` files unchanged (xz) + gtopt cases |
 | UnitCommitment.jl test fixtures | `benchmarks/unitcommitment_jl/*` (3) | UChicago Argonne, LLC (Argonne National Laboratory) | **BSD-3-Clause** (UnitCommitment.jl `LICENSE.md`, reproduced in each `source/NOTICE.md`) | fixtures unchanged (gzip) + gtopt cases |
@@ -53,23 +56,35 @@ rewrite the git history and ask GitHub Support to purge cached views; see
 
 ## Details and attribution
 
-### CNDC (Bolivia)
+### CNDC and MHE (Bolivia)
 
-- Publisher: Comité Nacional de Despacho de Carga, <https://www.cndc.bo>.
-- Source: *Memoria y Resultados de la Operación del SIN 2025*
+- Publishers: Comité Nacional de Despacho de Carga, <https://www.cndc.bo/>;
+  Ministerio de Hidrocarburos y Energías, <https://www.mhe.gob.bo>.
+- Sources: CNDC *Memoria y Resultados de la Operación del SIN 2025*
   (<https://www.cndc.bo/wp-content/uploads/memorias/memyres_2025.pdf>) and
-  the 2025 annual, daily and hydrological statistics of
-  <https://www.cndc.bo/estadisticas/> (each file with URL and sha256 in
-  `bolivia/production_cost/cndc_sin_2025/source_manifest.json`).  The CNDC
-  SDDP/NCP programming database (agents' login) was not used.
-- Terms: no licence or reuse terms stated; the website footer reads
-  *"© CNDC — Comité Nacional de Despacho de Carga de Bolivia. Todos los
-  derechos reservados."*  The source files are not redistributed here;
-  the derived gtopt case is, with attribution, removable on request.
+  the annual, daily and hydrological statistics of
+  <https://www.cndc.bo/estadisticas/>; for `sin_2026_sddp` also the MHE
+  *Plan Eléctrico Referencial 2035*
+  (<https://www.mhe.gob.bo/wp-content/uploads/2025/10/PLAN-ELECTRICO-REFERENCIAL-2035-FINAL.pdf>)
+  and public reservoir-rule documents (Empresa Misicuni, PROMETA / GAD
+  Tarija).  Every file with URL and sha256 in the `source_manifest.json`
+  of `bolivia/production_cost/cndc_sin_2025` and
+  `bolivia/medium_long_term/sin_2026_sddp`.  The CNDC SDDP/NCP programming
+  database (agents' login) was not used.
+- Terms: the operational, statistical and regulatory data that the CNDC
+  publishes on its portal are of public access and may be reproduced
+  citing the source, <https://www.cndc.bo/>.  The CNDC is a public legal
+  entity (non-state, non-profit) in charge of administering the Bolivian
+  Wholesale Electricity Market (*Mercado Eléctrico Mayorista*) with
+  transparency.  The MHE site states no terms; two figures of its plan
+  are used.  The source files are not vendored only to keep the
+  repository small: each case's `source_manifest.json` lists them
+  (`fetch_sources.py` of `sin_2026_sddp` downloads and checks them).
 - Attribution: *"Source: CNDC (Comité Nacional de Despacho de Carga,
-  Bolivia), Memoria y Resultados de la Operación del SIN 2025 and 2025
-  operating statistics, www.cndc.bo; converted to gtopt by the gtopt
-  authors."*
+  Bolivia), Memoria y Resultados de la Operación del SIN 2025 and
+  operating and hydrological statistics, www.cndc.bo; converted to gtopt
+  by the gtopt authors."*  For `sin_2026_sddp` add *"Ministerio de
+  Hidrocarburos y Energías, Plan Eléctrico Referencial 2035"*.
 - See [`bolivia/README.md`](bolivia/README.md).
 
 ### AEMO (Australia)
@@ -116,6 +131,10 @@ rewrite the git history and ask GitHub Support to purge cached views; see
 - Attribution: *"Source: Coordinador Eléctrico Nacional (CEN), Programa
   de Operación, PCP/PLP model bases of <date>; converted to gtopt by the
   gtopt authors."*
+- `chile/medium_long_term/sen_interconnect_base` also uses ten
+  end-of-December reservoir volumes from the CNE *Reporte Mensual*
+  (Comisión Nacional de Energía, <https://www.cne.cl>; public publication,
+  no licence stated).
 - See [`chile/README.md`](chile/README.md).
 
 ### AMM and EOR (Guatemala)
@@ -163,6 +182,9 @@ rewrite the git history and ask GitHub Support to purge cached views; see
 - Attribution: *"Source: COES, Estudio de Verificación del Margen de
   Reserva Firme Objetivo 2026-2029, Anexo D; converted to gtopt by the
   gtopt authors."*
+- `peru/medium_long_term/coes_mrfo_interconnect_base` also uses the
+  31-December useful volumes of the COES *Evaluación Anual* 2016-2025
+  (<https://www.coes.org.pe>).
 - See [`peru/README.md`](peru/README.md).
 
 ### UPME (Colombia)

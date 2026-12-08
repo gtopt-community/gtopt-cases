@@ -1,0 +1,14 @@
+# -*- mode: ampl; -*-
+# san_jacinto.pampl: operating rules of the Bolivian reservoirs, written for the
+# gtopt case (see the case README, section 'Operating rules').
+# Comments of the authoring tool removed; constraint labels kept.
+param k_sanjacinto = 0.0974582330221;
+param c_flow_sj = 3.6 * k_sanjacinto;
+param pen_irr_sj_usd = 12000;
+param h_irr_sj = 1;
+param pen_irr_sj = (1 - h_irr_sj) * pen_irr_sj_usd / c_flow_sj;
+param irr_sj_m3s = 1.71;
+param irr_sj = c_flow_sj * irr_sj_m3s;
+param irr_sj_mw[month] = [0, 0, 0, 0, irr_sj, irr_sj, irr_sj, irr_sj, irr_sj, irr_sj, irr_sj, 0];
+constraint sanjacinto_irrigation "San Jacinto irrigation canal 1.71 m3/s May-Nov" penalty pen_irr_sj:
+  flow_right('BO_FR_SanJacinto_irrigation').flow >= irr_sj_mw;

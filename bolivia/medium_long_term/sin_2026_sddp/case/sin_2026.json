@@ -1,0 +1,4968 @@
+{
+ "options": {
+  "method": "cascade",
+  "input_directory": ".",
+  "input_format": "parquet",
+  "output_format": "parquet",
+  "output_compression": "zstd",
+  "model_options": {
+   "use_single_bus": false,
+   "use_kirchhoff": true,
+   "demand_fail_cost": 0.0,
+   "state_violation_cost": 1000.0,
+   "strict_storage_emin": true,
+   "auto_scale": true,
+   "scale_objective": 1000.0,
+   "line_losses_mode": "tangent_signed_flow",
+   "battery_cost_eps": 0.1,
+   "loss_cost_eps": 0.1,
+   "line_losses_pwl": "centered",
+   "kirchhoff_mode": "node_angle",
+   "lp_reduction": true
+  },
+  "sddp_options": {
+   "cut_sharing_mode": "multicut",
+   "elastic_mode": "multi_cut",
+   "max_iterations": 15,
+   "convergence_tol": 0.001,
+   "cut_coeff_eps": 1e-08,
+   "aperture_solve_mode": "warm",
+   "basis_cross_mode": "full_cross",
+   "aperture_chunk_size": 0,
+   "low_memory_mode": "off",
+   "forward_solver_options": {
+    "algorithm": "dual",
+    "advanced_basis": true
+   },
+   "backward_solver_options": {
+    "algorithm": "dual"
+   },
+   "alpha_min": 0.0,
+   "aperture_timeout": 1800
+  },
+  "lp_matrix_options": {
+   "equilibration_method": "ruiz"
+  },
+  "write_out": "sol,dual,rc:Generator,Line",
+  "cascade_options": {
+   "sddp_options": {
+    "max_iterations": 95,
+    "stationary_gap_ceiling": 0.4
+   },
+   "level_array": [
+    {
+     "uid": 1,
+     "name": "L0_1node",
+     "sddp_options": {
+      "max_iterations": 60,
+      "min_iterations": 5,
+      "num_apertures": 16,
+      "aperture_selection_mode": "stride",
+      "convergence_tol": 0.01
+     },
+     "system_file": "sin_2026.L0_1node.json",
+     "model_options": {
+      "use_kirchhoff": false,
+      "use_line_losses": false,
+      "line_losses_mode": "none",
+      "line_losses_override": true
+     }
+    },
+    {
+     "uid": 2,
+     "name": "L1_r03",
+     "sddp_options": {
+      "max_iterations": 15,
+      "min_iterations": 3,
+      "num_apertures": 16,
+      "aperture_selection_mode": "stride",
+      "convergence_tol": 0.01
+     },
+     "system_file": "sin_2026.L1_r03.json",
+     "model_options": {
+      "use_kirchhoff": false,
+      "use_line_losses": false,
+      "line_losses_mode": "none",
+      "line_losses_override": true
+     },
+     "transition": {
+      "inherit_optimality_cuts": -1
+     }
+    },
+    {
+     "uid": 3,
+     "name": "L2_full_u1",
+     "model_options_inherit": "base",
+     "model_options": {
+      "use_kirchhoff": true,
+      "use_line_losses": false,
+      "line_losses_mode": "none",
+      "line_losses_override": true
+     },
+     "sddp_options": {
+      "max_iterations": 8,
+      "min_iterations": 3,
+      "num_apertures": 16,
+      "aperture_selection_mode": "stride",
+      "convergence_tol": 0.01
+     },
+     "transition": {
+      "inherit_optimality_cuts": -1
+     },
+     "system_file": "sin_2026.L2_full_u1.json"
+    },
+    {
+     "uid": 4,
+     "name": "L3_full",
+     "sddp_options": {
+      "max_iterations": 12,
+      "min_iterations": 4,
+      "num_apertures": 16,
+      "aperture_selection_mode": "stride"
+     },
+     "model_options_inherit": "base",
+     "model_options": {
+      "use_kirchhoff": true,
+      "use_line_losses": true
+     },
+     "transition": {
+      "inherit_optimality_cuts": -1
+     }
+    }
+   ],
+   "write_level_outputs": true
+  }
+ },
+ "simulation": {
+  "annual_discount_rate": 0.0,
+  "block_array": [
+   {
+    "uid": 1,
+    "duration": 62.0
+   },
+   {
+    "uid": 2,
+    "duration": 186.0
+   },
+   {
+    "uid": 3,
+    "duration": 47.0
+   },
+   {
+    "uid": 4,
+    "duration": 201.0
+   },
+   {
+    "uid": 5,
+    "duration": 62.0
+   },
+   {
+    "uid": 6,
+    "duration": 22.0
+   },
+   {
+    "uid": 7,
+    "duration": 22.0
+   },
+   {
+    "uid": 8,
+    "duration": 86.0
+   },
+   {
+    "uid": 9,
+    "duration": 56.0
+   },
+   {
+    "uid": 10,
+    "duration": 56.0
+   },
+   {
+    "uid": 11,
+    "duration": 168.0
+   },
+   {
+    "uid": 12,
+    "duration": 39.0
+   },
+   {
+    "uid": 13,
+    "duration": 185.0
+   },
+   {
+    "uid": 14,
+    "duration": 56.0
+   },
+   {
+    "uid": 15,
+    "duration": 20.0
+   },
+   {
+    "uid": 16,
+    "duration": 20.0
+   },
+   {
+    "uid": 17,
+    "duration": 81.0
+   },
+   {
+    "uid": 18,
+    "duration": 47.0
+   },
+   {
+    "uid": 19,
+    "duration": 62.0
+   },
+   {
+    "uid": 20,
+    "duration": 186.0
+   },
+   {
+    "uid": 21,
+    "duration": 42.0
+   },
+   {
+    "uid": 22,
+    "duration": 206.0
+   },
+   {
+    "uid": 23,
+    "duration": 62.0
+   },
+   {
+    "uid": 24,
+    "duration": 19.0
+   },
+   {
+    "uid": 25,
+    "duration": 19.0
+   },
+   {
+    "uid": 26,
+    "duration": 94.0
+   },
+   {
+    "uid": 27,
+    "duration": 54.0
+   },
+   {
+    "uid": 28,
+    "duration": 34.0
+   },
+   {
+    "uid": 29,
+    "duration": 206.0
+   },
+   {
+    "uid": 30,
+    "duration": 63.0
+   },
+   {
+    "uid": 31,
+    "duration": 203.0
+   },
+   {
+    "uid": 32,
+    "duration": 34.0
+   },
+   {
+    "uid": 33,
+    "duration": 22.0
+   },
+   {
+    "uid": 34,
+    "duration": 22.0
+   },
+   {
+    "uid": 35,
+    "duration": 65.0
+   },
+   {
+    "uid": 36,
+    "duration": 71.0
+   },
+   {
+    "uid": 37,
+    "duration": 31.0
+   },
+   {
+    "uid": 38,
+    "duration": 217.0
+   },
+   {
+    "uid": 39,
+    "duration": 67.0
+   },
+   {
+    "uid": 40,
+    "duration": 212.0
+   },
+   {
+    "uid": 41,
+    "duration": 31.0
+   },
+   {
+    "uid": 42,
+    "duration": 22.0
+   },
+   {
+    "uid": 43,
+    "duration": 22.0
+   },
+   {
+    "uid": 44,
+    "duration": 66.0
+   },
+   {
+    "uid": 45,
+    "duration": 76.0
+   },
+   {
+    "uid": 46,
+    "duration": 30.0
+   },
+   {
+    "uid": 47,
+    "duration": 210.0
+   },
+   {
+    "uid": 48,
+    "duration": 56.0
+   },
+   {
+    "uid": 49,
+    "duration": 214.0
+   },
+   {
+    "uid": 50,
+    "duration": 30.0
+   },
+   {
+    "uid": 51,
+    "duration": 19.0
+   },
+   {
+    "uid": 52,
+    "duration": 19.0
+   },
+   {
+    "uid": 53,
+    "duration": 75.0
+   },
+   {
+    "uid": 54,
+    "duration": 67.0
+   },
+   {
+    "uid": 55,
+    "duration": 31.0
+   },
+   {
+    "uid": 56,
+    "duration": 217.0
+   },
+   {
+    "uid": 57,
+    "duration": 68.0
+   },
+   {
+    "uid": 58,
+    "duration": 211.0
+   },
+   {
+    "uid": 59,
+    "duration": 31.0
+   },
+   {
+    "uid": 60,
+    "duration": 21.0
+   },
+   {
+    "uid": 61,
+    "duration": 21.0
+   },
+   {
+    "uid": 62,
+    "duration": 66.0
+   },
+   {
+    "uid": 63,
+    "duration": 78.0
+   },
+   {
+    "uid": 64,
+    "duration": 31.0
+   },
+   {
+    "uid": 65,
+    "duration": 217.0
+   },
+   {
+    "uid": 66,
+    "duration": 65.0
+   },
+   {
+    "uid": 67,
+    "duration": 214.0
+   },
+   {
+    "uid": 68,
+    "duration": 31.0
+   },
+   {
+    "uid": 69,
+    "duration": 20.0
+   },
+   {
+    "uid": 70,
+    "duration": 20.0
+   },
+   {
+    "uid": 71,
+    "duration": 70.0
+   },
+   {
+    "uid": 72,
+    "duration": 76.0
+   },
+   {
+    "uid": 73,
+    "duration": 55.0
+   },
+   {
+    "uid": 74,
+    "duration": 185.0
+   },
+   {
+    "uid": 75,
+    "duration": 44.0
+   },
+   {
+    "uid": 76,
+    "duration": 201.0
+   },
+   {
+    "uid": 77,
+    "duration": 55.0
+   },
+   {
+    "uid": 78,
+    "duration": 21.0
+   },
+   {
+    "uid": 79,
+    "duration": 21.0
+   },
+   {
+    "uid": 80,
+    "duration": 85.0
+   },
+   {
+    "uid": 81,
+    "duration": 53.0
+   },
+   {
+    "uid": 82,
+    "duration": 62.0
+   },
+   {
+    "uid": 83,
+    "duration": 186.0
+   },
+   {
+    "uid": 84,
+    "duration": 47.0
+   },
+   {
+    "uid": 85,
+    "duration": 201.0
+   },
+   {
+    "uid": 86,
+    "duration": 62.0
+   },
+   {
+    "uid": 87,
+    "duration": 22.0
+   },
+   {
+    "uid": 88,
+    "duration": 22.0
+   },
+   {
+    "uid": 89,
+    "duration": 86.0
+   },
+   {
+    "uid": 90,
+    "duration": 56.0
+   },
+   {
+    "uid": 91,
+    "duration": 60.0
+   },
+   {
+    "uid": 92,
+    "duration": 180.0
+   },
+   {
+    "uid": 93,
+    "duration": 43.0
+   },
+   {
+    "uid": 94,
+    "duration": 197.0
+   },
+   {
+    "uid": 95,
+    "duration": 60.0
+   },
+   {
+    "uid": 96,
+    "duration": 20.0
+   },
+   {
+    "uid": 97,
+    "duration": 20.0
+   },
+   {
+    "uid": 98,
+    "duration": 87.0
+   },
+   {
+    "uid": 99,
+    "duration": 53.0
+   },
+   {
+    "uid": 100,
+    "duration": 62.0
+   },
+   {
+    "uid": 101,
+    "duration": 186.0
+   },
+   {
+    "uid": 102,
+    "duration": 51.0
+   },
+   {
+    "uid": 103,
+    "duration": 197.0
+   },
+   {
+    "uid": 104,
+    "duration": 62.0
+   },
+   {
+    "uid": 105,
+    "duration": 20.0
+   },
+   {
+    "uid": 106,
+    "duration": 20.0
+   },
+   {
+    "uid": 107,
+    "duration": 84.0
+   },
+   {
+    "uid": 108,
+    "duration": 62.0
+   }
+  ],
+  "stage_array": [
+   {
+    "uid": 1,
+    "name": "2026-01_s1",
+    "first_block": 0,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 1.0,
+    "month": "january"
+   },
+   {
+    "uid": 2,
+    "name": "2026-02_s2",
+    "first_block": 9,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9920893556011934,
+    "month": "february"
+   },
+   {
+    "uid": 3,
+    "name": "2026-03_s3",
+    "first_block": 18,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9842404508549636,
+    "month": "march"
+   },
+   {
+    "uid": 4,
+    "name": "2026-04_s4",
+    "first_block": 27,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9764542447671597,
+    "month": "april"
+   },
+   {
+    "uid": 5,
+    "name": "2026-05_s5",
+    "first_block": 36,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9687297809627952,
+    "month": "may"
+   },
+   {
+    "uid": 6,
+    "name": "2026-06_s6",
+    "first_block": 45,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9610661391401293,
+    "month": "june"
+   },
+   {
+    "uid": 7,
+    "name": "2026-07_s7",
+    "first_block": 54,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9534633213511977,
+    "month": "july"
+   },
+   {
+    "uid": 8,
+    "name": "2026-08_s8",
+    "first_block": 63,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9459195596052333,
+    "month": "august"
+   },
+   {
+    "uid": 9,
+    "name": "2026-09_s9",
+    "first_block": 72,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9384366140137708,
+    "month": "september"
+   },
+   {
+    "uid": 10,
+    "name": "2026-10_s10",
+    "first_block": 81,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9310127272727272,
+    "month": "october"
+   },
+   {
+    "uid": 11,
+    "name": "2026-11_s11",
+    "first_block": 90,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9236470617944897,
+    "month": "november"
+   },
+   {
+    "uid": 12,
+    "name": "2026-12_s12",
+    "first_block": 99,
+    "count_block": 9,
+    "active": 1,
+    "discount_factor": 0.9163404505853099,
+    "month": "december"
+   }
+  ],
+  "scenario_array": [
+   {
+    "uid": 2021,
+    "name": "hydro_2021",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1970,
+    "name": "hydro_1970",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1978,
+    "name": "hydro_1978",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1993,
+    "name": "hydro_1993",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 2001,
+    "name": "hydro_2001",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 2011,
+    "name": "hydro_2011",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 2013,
+    "name": "hydro_2013",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 2015,
+    "name": "hydro_2015",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1969,
+    "name": "hydro_1969",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1979,
+    "name": "hydro_1979",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1980,
+    "name": "hydro_1980",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1982,
+    "name": "hydro_1982",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1985,
+    "name": "hydro_1985",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 1987,
+    "name": "hydro_1987",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 2009,
+    "name": "hydro_2009",
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 2019,
+    "name": "hydro_2019",
+    "probability_factor": 0.0625
+   }
+  ],
+  "scene_array": [
+   {
+    "uid": 1,
+    "first_scenario": 0,
+    "count_scenario": 1
+   },
+   {
+    "uid": 2,
+    "first_scenario": 1,
+    "count_scenario": 1
+   },
+   {
+    "uid": 3,
+    "first_scenario": 2,
+    "count_scenario": 1
+   },
+   {
+    "uid": 4,
+    "first_scenario": 3,
+    "count_scenario": 1
+   },
+   {
+    "uid": 5,
+    "first_scenario": 4,
+    "count_scenario": 1
+   },
+   {
+    "uid": 6,
+    "first_scenario": 5,
+    "count_scenario": 1
+   },
+   {
+    "uid": 7,
+    "first_scenario": 6,
+    "count_scenario": 1
+   },
+   {
+    "uid": 8,
+    "first_scenario": 7,
+    "count_scenario": 1
+   },
+   {
+    "uid": 9,
+    "first_scenario": 8,
+    "count_scenario": 1
+   },
+   {
+    "uid": 10,
+    "first_scenario": 9,
+    "count_scenario": 1
+   },
+   {
+    "uid": 11,
+    "first_scenario": 10,
+    "count_scenario": 1
+   },
+   {
+    "uid": 12,
+    "first_scenario": 11,
+    "count_scenario": 1
+   },
+   {
+    "uid": 13,
+    "first_scenario": 12,
+    "count_scenario": 1
+   },
+   {
+    "uid": 14,
+    "first_scenario": 13,
+    "count_scenario": 1
+   },
+   {
+    "uid": 15,
+    "first_scenario": 14,
+    "count_scenario": 1
+   },
+   {
+    "uid": 16,
+    "first_scenario": 15,
+    "count_scenario": 1
+   }
+  ],
+  "phase_array": [
+   {
+    "uid": 1,
+    "first_stage": 0,
+    "count_stage": 1,
+    "apertures": [
+     14,
+     5,
+     2,
+     1,
+     7,
+     6,
+     12,
+     8,
+     3,
+     16,
+     13,
+     15,
+     10,
+     4,
+     11,
+     9
+    ]
+   },
+   {
+    "uid": 2,
+    "first_stage": 1,
+    "count_stage": 1,
+    "apertures": [
+     6,
+     16,
+     7,
+     12,
+     5,
+     3,
+     15,
+     14,
+     8,
+     10,
+     2,
+     13,
+     4,
+     1,
+     9,
+     11
+    ]
+   },
+   {
+    "uid": 3,
+    "first_stage": 2,
+    "count_stage": 1,
+    "apertures": [
+     5,
+     7,
+     6,
+     16,
+     10,
+     15,
+     8,
+     1,
+     4,
+     13,
+     12,
+     11,
+     2,
+     3,
+     14,
+     9
+    ]
+   },
+   {
+    "uid": 4,
+    "first_stage": 3,
+    "count_stage": 1,
+    "apertures": [
+     6,
+     13,
+     15,
+     1,
+     5,
+     8,
+     4,
+     11,
+     10,
+     16,
+     7,
+     2,
+     9,
+     12,
+     3,
+     14
+    ]
+   },
+   {
+    "uid": 5,
+    "first_stage": 4,
+    "count_stage": 1,
+    "apertures": [
+     11,
+     4,
+     13,
+     5,
+     15,
+     2,
+     12,
+     8,
+     6,
+     16,
+     7,
+     10,
+     3,
+     9,
+     1,
+     14
+    ]
+   },
+   {
+    "uid": 6,
+    "first_stage": 5,
+    "count_stage": 1,
+    "apertures": [
+     4,
+     11,
+     5,
+     12,
+     9,
+     13,
+     2,
+     15,
+     8,
+     16,
+     7,
+     3,
+     14,
+     6,
+     1,
+     10
+    ]
+   },
+   {
+    "uid": 7,
+    "first_stage": 6,
+    "count_stage": 1,
+    "apertures": [
+     3,
+     5,
+     14,
+     12,
+     4,
+     11,
+     13,
+     10,
+     9,
+     15,
+     2,
+     7,
+     8,
+     6,
+     16,
+     1
+    ]
+   },
+   {
+    "uid": 8,
+    "first_stage": 7,
+    "count_stage": 1,
+    "apertures": [
+     10,
+     5,
+     14,
+     4,
+     12,
+     11,
+     8,
+     15,
+     3,
+     9,
+     6,
+     7,
+     2,
+     13,
+     16,
+     1
+    ]
+   },
+   {
+    "uid": 9,
+    "first_stage": 8,
+    "count_stage": 1,
+    "apertures": [
+     12,
+     10,
+     3,
+     4,
+     5,
+     14,
+     13,
+     9,
+     15,
+     11,
+     6,
+     7,
+     8,
+     2,
+     16,
+     1
+    ]
+   },
+   {
+    "uid": 10,
+    "first_stage": 9,
+    "count_stage": 1,
+    "apertures": [
+     12,
+     4,
+     3,
+     14,
+     11,
+     6,
+     5,
+     9,
+     7,
+     10,
+     15,
+     13,
+     2,
+     8,
+     16,
+     1
+    ]
+   },
+   {
+    "uid": 11,
+    "first_stage": 10,
+    "count_stage": 1,
+    "apertures": [
+     12,
+     4,
+     3,
+     14,
+     15,
+     5,
+     9,
+     10,
+     11,
+     6,
+     13,
+     2,
+     7,
+     8,
+     16,
+     1
+    ]
+   },
+   {
+    "uid": 12,
+    "first_stage": 11,
+    "count_stage": 1,
+    "apertures": [
+     4,
+     15,
+     12,
+     9,
+     16,
+     3,
+     14,
+     6,
+     2,
+     7,
+     5,
+     11,
+     8,
+     10,
+     13,
+     1
+    ]
+   }
+  ],
+  "aperture_array": [
+   {
+    "uid": 1,
+    "source_scenario": 2021,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 2,
+    "source_scenario": 1970,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 3,
+    "source_scenario": 1978,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 4,
+    "source_scenario": 1993,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 5,
+    "source_scenario": 2001,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 6,
+    "source_scenario": 2011,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 7,
+    "source_scenario": 2013,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 8,
+    "source_scenario": 2015,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 9,
+    "source_scenario": 1969,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 10,
+    "source_scenario": 1979,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 11,
+    "source_scenario": 1980,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 12,
+    "source_scenario": 1982,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 13,
+    "source_scenario": 1985,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 14,
+    "source_scenario": 1987,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 15,
+    "source_scenario": 2009,
+    "probability_factor": 0.0625
+   },
+   {
+    "uid": 16,
+    "source_scenario": 2019,
+    "probability_factor": 0.0625
+   }
+  ],
+  "block_hour_map": "BlockHourMap/block_hour_map"
+ },
+ "system": {
+  "name": "sin_2026",
+  "bus_array": [
+   {
+    "uid": 300001,
+    "name": "BO_CAR500",
+    "voltage": 500
+   },
+   {
+    "uid": 300002,
+    "name": "BO_SA2500",
+    "voltage": 500
+   },
+   {
+    "uid": 300003,
+    "name": "BO_BEL230",
+    "voltage": 230
+   },
+   {
+    "uid": 300004,
+    "name": "BO_GCH230",
+    "voltage": 230
+   },
+   {
+    "uid": 300005,
+    "name": "BO_TRN230",
+    "voltage": 230
+   },
+   {
+    "uid": 300006,
+    "name": "BO_BRE230",
+    "voltage": 230
+   },
+   {
+    "uid": 300007,
+    "name": "BO_EDO230",
+    "voltage": 230
+   },
+   {
+    "uid": 300008,
+    "name": "BO_CAR230",
+    "voltage": 230
+   },
+   {
+    "uid": 300009,
+    "name": "BO_YAP230",
+    "voltage": 230
+   },
+   {
+    "uid": 300010,
+    "name": "BO_CHI230",
+    "voltage": 230
+   },
+   {
+    "uid": 300011,
+    "name": "BO_SAN230",
+    "voltage": 230
+   },
+   {
+    "uid": 300012,
+    "name": "BO_VTU230",
+    "voltage": 230
+   },
+   {
+    "uid": 300015,
+    "name": "BO_GUA230",
+    "voltage": 230
+   },
+   {
+    "uid": 300016,
+    "name": "BO_PRA230",
+    "voltage": 230
+   },
+   {
+    "uid": 300017,
+    "name": "BO_LCA230",
+    "voltage": 230
+   },
+   {
+    "uid": 300018,
+    "name": "BO_TAJ230",
+    "voltage": 230
+   },
+   {
+    "uid": 300019,
+    "name": "BO_THU230",
+    "voltage": 230
+   },
+   {
+    "uid": 300020,
+    "name": "BO_MAZ230",
+    "voltage": 230
+   },
+   {
+    "uid": 300021,
+    "name": "BO_VIN230",
+    "voltage": 230
+   },
+   {
+    "uid": 300022,
+    "name": "BO_MGO230",
+    "voltage": 230
+   },
+   {
+    "uid": 300023,
+    "name": "BO_PCA230",
+    "voltage": 230
+   },
+   {
+    "uid": 300024,
+    "name": "BO_SJO230",
+    "voltage": 230
+   },
+   {
+    "uid": 300025,
+    "name": "BO_VHE230",
+    "voltage": 230
+   },
+   {
+    "uid": 300026,
+    "name": "BO_SJU230",
+    "voltage": 230
+   },
+   {
+    "uid": 300028,
+    "name": "BO_PAG230",
+    "voltage": 230
+   },
+   {
+    "uid": 300029,
+    "name": "BO_LIT230",
+    "voltage": 230
+   },
+   {
+    "uid": 300030,
+    "name": "BO_UYU230",
+    "voltage": 230
+   },
+   {
+    "uid": 300031,
+    "name": "BO_SUY230",
+    "voltage": 230
+   },
+   {
+    "uid": 300032,
+    "name": "BO_WAR230",
+    "voltage": 230
+   },
+   {
+    "uid": 300033,
+    "name": "BO_URU230",
+    "voltage": 230
+   },
+   {
+    "uid": 300034,
+    "name": "BO_CUM230",
+    "voltage": 230
+   },
+   {
+    "uid": 300035,
+    "name": "BO_PUN230",
+    "voltage": 230
+   },
+   {
+    "uid": 300036,
+    "name": "BO_YAG230",
+    "voltage": 230
+   },
+   {
+    "uid": 300037,
+    "name": "BO_ARB230",
+    "voltage": 230
+   },
+   {
+    "uid": 300038,
+    "name": "BO_SUC230",
+    "voltage": 230
+   },
+   {
+    "uid": 300039,
+    "name": "BO_ARO115",
+    "voltage": 115
+   },
+   {
+    "uid": 300040,
+    "name": "BO_VHE115",
+    "voltage": 115
+   },
+   {
+    "uid": 300041,
+    "name": "BO_CRN115",
+    "voltage": 115
+   },
+   {
+    "uid": 300042,
+    "name": "BO_CHS115",
+    "voltage": 115
+   },
+   {
+    "uid": 300043,
+    "name": "BO_CAI115",
+    "voltage": 115
+   },
+   {
+    "uid": 300044,
+    "name": "BO_JER115",
+    "voltage": 115
+   },
+   {
+    "uid": 300045,
+    "name": "BO_VIN115",
+    "voltage": 115
+   },
+   {
+    "uid": 300046,
+    "name": "BO_CAT115",
+    "voltage": 115
+   },
+   {
+    "uid": 300047,
+    "name": "BO_OCU115",
+    "voltage": 115
+   },
+   {
+    "uid": 300048,
+    "name": "BO_SAC115",
+    "voltage": 115
+   },
+   {
+    "uid": 300049,
+    "name": "BO_CTR115",
+    "voltage": 115
+   },
+   {
+    "uid": 300050,
+    "name": "BO_CUM115",
+    "voltage": 115
+   },
+   {
+    "uid": 300051,
+    "name": "BO_COR115",
+    "voltage": 115
+   },
+   {
+    "uid": 300052,
+    "name": "BO_SIS115",
+    "voltage": 115
+   },
+   {
+    "uid": 300053,
+    "name": "BO_EPO115",
+    "voltage": 115
+   },
+   {
+    "uid": 300054,
+    "name": "BO_POT115",
+    "voltage": 115
+   },
+   {
+    "uid": 300055,
+    "name": "BO_HUA115",
+    "voltage": 115
+   },
+   {
+    "uid": 300056,
+    "name": "BO_KEN115",
+    "voltage": 115
+   },
+   {
+    "uid": 300057,
+    "name": "BO_SEN115",
+    "voltage": 115
+   },
+   {
+    "uid": 300058,
+    "name": "BO_PUN115",
+    "voltage": 115
+   },
+   {
+    "uid": 300059,
+    "name": "BO_PAY115",
+    "voltage": 115
+   },
+   {
+    "uid": 300060,
+    "name": "BO_QOL115",
+    "voltage": 115
+   },
+   {
+    "uid": 300061,
+    "name": "BO_PAG115",
+    "voltage": 115
+   },
+   {
+    "uid": 300062,
+    "name": "BO_ORU115",
+    "voltage": 115
+   },
+   {
+    "uid": 300063,
+    "name": "BO_PRA115",
+    "voltage": 115
+   },
+   {
+    "uid": 300064,
+    "name": "BO_TRI115",
+    "voltage": 115
+   },
+   {
+    "uid": 300065,
+    "name": "BO_PLA115",
+    "voltage": 115
+   },
+   {
+    "uid": 300066,
+    "name": "BO_LIT115",
+    "voltage": 115
+   },
+   {
+    "uid": 300067,
+    "name": "BO_SAL115",
+    "voltage": 115
+   },
+   {
+    "uid": 300068,
+    "name": "BO_ATO115",
+    "voltage": 115
+   },
+   {
+    "uid": 300069,
+    "name": "BO_SCB115",
+    "voltage": 115
+   },
+   {
+    "uid": 300070,
+    "name": "BO_SJO115",
+    "voltage": 115
+   },
+   {
+    "uid": 300071,
+    "name": "BO_MAZ115",
+    "voltage": 115
+   },
+   {
+    "uid": 300072,
+    "name": "BO_SUC115",
+    "voltage": 115
+   },
+   {
+    "uid": 300073,
+    "name": "BO_IRP115",
+    "voltage": 115
+   },
+   {
+    "uid": 300074,
+    "name": "BO_YUC115",
+    "voltage": 115
+   },
+   {
+    "uid": 300075,
+    "name": "BO_LUC115",
+    "voltage": 115
+   },
+   {
+    "uid": 300076,
+    "name": "BO_SBO115",
+    "voltage": 115
+   },
+   {
+    "uid": 300077,
+    "name": "BO_MOX115",
+    "voltage": 115
+   },
+   {
+    "uid": 300078,
+    "name": "BO_SBU115",
+    "voltage": 115
+   },
+   {
+    "uid": 300079,
+    "name": "BO_ARJ069",
+    "voltage": 69
+   },
+   {
+    "uid": 300080,
+    "name": "BO_MAR069",
+    "voltage": 69
+   },
+   {
+    "uid": 300081,
+    "name": "BO_SUC069",
+    "voltage": 69
+   },
+   {
+    "uid": 300082,
+    "name": "BO_ATO069",
+    "voltage": 69
+   },
+   {
+    "uid": 300083,
+    "name": "BO_TEL069",
+    "voltage": 69
+   },
+   {
+    "uid": 300084,
+    "name": "BO_DDI069",
+    "voltage": 69
+   },
+   {
+    "uid": 300085,
+    "name": "BO_KAR069",
+    "voltage": 69
+   },
+   {
+    "uid": 300086,
+    "name": "BO_POT069",
+    "voltage": 69
+   },
+   {
+    "uid": 300087,
+    "name": "BO_PLA069",
+    "voltage": 69
+   },
+   {
+    "uid": 300088,
+    "name": "BO_POR069",
+    "voltage": 69
+   },
+   {
+    "uid": 300089,
+    "name": "BO_CHL069",
+    "voltage": 69
+   },
+   {
+    "uid": 300090,
+    "name": "BO_THU069",
+    "voltage": 69
+   },
+   {
+    "uid": 300091,
+    "name": "BO_BRE115",
+    "voltage": 115
+   },
+   {
+    "uid": 300092,
+    "name": "BO_SJU115",
+    "voltage": 115
+   },
+   {
+    "uid": 300093,
+    "name": "BO_SAN115",
+    "voltage": 115
+   },
+   {
+    "uid": 300094,
+    "name": "BO_URU115",
+    "voltage": 115
+   },
+   {
+    "uid": 300095,
+    "name": "BO_TAJ115",
+    "voltage": 115
+   },
+   {
+    "uid": 300096,
+    "name": "BO_TRN115",
+    "voltage": 115
+   },
+   {
+    "uid": 300097,
+    "name": "BO_WAR115",
+    "voltage": 115
+   },
+   {
+    "uid": 300098,
+    "name": "BO_PCA115",
+    "voltage": 115
+   },
+   {
+    "uid": 300099,
+    "name": "BO_ARB115",
+    "voltage": 115
+   },
+   {
+    "uid": 300100,
+    "name": "BO_BRE069",
+    "voltage": 69
+   },
+   {
+    "uid": 300101,
+    "name": "BO_GCH069",
+    "voltage": 69
+   },
+   {
+    "uid": 300102,
+    "name": "BO_URU069",
+    "voltage": 69
+   },
+   {
+    "uid": 300103,
+    "name": "BO_YAG069",
+    "voltage": 69
+   },
+   {
+    "uid": 300104,
+    "name": "BO_PUN069",
+    "voltage": 69
+   },
+   {
+    "uid": 300105,
+    "name": "BO_CAT069",
+    "voltage": 69
+   },
+   {
+    "uid": 300106,
+    "name": "BO_VIN069",
+    "voltage": 69
+   }
+  ],
+  "line_array": [
+   {
+    "uid": 300001,
+    "name": "BO_L_CAR500_SA2500",
+    "bus_a": "BO_CAR500",
+    "bus_b": "BO_SA2500",
+    "voltage": 500,
+    "reactance": 65.996,
+    "resistance": 4.714,
+    "tmax_ab": 830.3,
+    "tmax_ba": 830.3,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300002,
+    "name": "BO_L_BEL230_GCH230",
+    "bus_a": "BO_BEL230",
+    "bus_b": "BO_GCH230",
+    "voltage": 230,
+    "reactance": 14.3851,
+    "resistance": 2.3528,
+    "tmax_ab": 142.5,
+    "tmax_ba": 142.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300003,
+    "name": "BO_L_BEL230_TRN230_I",
+    "bus_a": "BO_BEL230",
+    "bus_b": "BO_TRN230",
+    "voltage": 230,
+    "reactance": 41.9654,
+    "resistance": 8.892,
+    "tmax_ab": 160.0,
+    "tmax_ba": 160.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300004,
+    "name": "BO_L_BEL230_TRN230_II",
+    "bus_a": "BO_BEL230",
+    "bus_b": "BO_TRN230",
+    "voltage": 230,
+    "reactance": 41.9654,
+    "resistance": 8.892,
+    "tmax_ab": 160.0,
+    "tmax_ba": 160.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300005,
+    "name": "BO_L_BRE230_EDO230",
+    "bus_a": "BO_BRE230",
+    "bus_b": "BO_EDO230",
+    "voltage": 230,
+    "reactance": 10.9161,
+    "resistance": 2.313,
+    "tmax_ab": 678.3,
+    "tmax_ba": 678.3,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300006,
+    "name": "BO_L_CAR230_YAP230",
+    "bus_a": "BO_CAR230",
+    "bus_b": "BO_YAP230",
+    "voltage": 230,
+    "reactance": 31.0985,
+    "resistance": 5.0864,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300007,
+    "name": "BO_L_YAP230_BEL230",
+    "bus_a": "BO_YAP230",
+    "bus_b": "BO_BEL230",
+    "voltage": 230,
+    "reactance": 29.4355,
+    "resistance": 4.8144,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300008,
+    "name": "BO_L_CAR230_CHI230",
+    "bus_a": "BO_CAR230",
+    "bus_b": "BO_CHI230",
+    "voltage": 230,
+    "reactance": 31.3064,
+    "resistance": 5.1204,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300009,
+    "name": "BO_L_CAR230_SAN230",
+    "bus_a": "BO_CAR230",
+    "bus_b": "BO_SAN230",
+    "voltage": 230,
+    "reactance": 93.7944,
+    "resistance": 15.3408,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300010,
+    "name": "BO_L_CHI230_VTU230",
+    "bus_a": "BO_CHI230",
+    "bus_b": "BO_VTU230",
+    "voltage": 230,
+    "reactance": 13.9694,
+    "resistance": 2.2848,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300014,
+    "name": "BO_L_GUA230_PRA230_I",
+    "bus_a": "BO_GUA230",
+    "bus_b": "BO_PRA230",
+    "voltage": 230,
+    "reactance": 97.9475,
+    "resistance": 20.754,
+    "tmax_ab": 70.0,
+    "tmax_ba": 70.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300015,
+    "name": "BO_L_GUA230_PRA230_II",
+    "bus_a": "BO_GUA230",
+    "bus_b": "BO_PRA230",
+    "voltage": 230,
+    "reactance": 97.9475,
+    "resistance": 20.754,
+    "tmax_ab": 70.0,
+    "tmax_ba": 70.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300016,
+    "name": "BO_L_LCA230_TAJ230_II",
+    "bus_a": "BO_LCA230",
+    "bus_b": "BO_TAJ230",
+    "voltage": 230,
+    "reactance": 35.2118,
+    "resistance": 7.461,
+    "tmax_ab": 185.3,
+    "tmax_ba": 185.3,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300017,
+    "name": "BO_L_LCA230_THU230",
+    "bus_a": "BO_LCA230",
+    "bus_b": "BO_THU230",
+    "voltage": 230,
+    "reactance": 34.8296,
+    "resistance": 7.38,
+    "tmax_ab": 175.8,
+    "tmax_ba": 175.8,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300018,
+    "name": "BO_L_MAZ230_VIN230",
+    "bus_a": "BO_MAZ230",
+    "bus_b": "BO_VIN230",
+    "voltage": 230,
+    "reactance": 80.4903,
+    "resistance": 13.1648,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300019,
+    "name": "BO_L_MGO230_SAN230_I",
+    "bus_a": "BO_MGO230",
+    "bus_b": "BO_SAN230",
+    "voltage": 230,
+    "reactance": 33.5553,
+    "resistance": 7.11,
+    "tmax_ab": 219.5,
+    "tmax_ba": 219.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300020,
+    "name": "BO_L_MGO230_SAN230_II",
+    "bus_a": "BO_MGO230",
+    "bus_b": "BO_SAN230",
+    "voltage": 230,
+    "reactance": 33.5553,
+    "resistance": 7.11,
+    "tmax_ab": 219.5,
+    "tmax_ba": 219.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300021,
+    "name": "BO_L_PCA230_MAZ230",
+    "bus_a": "BO_PCA230",
+    "bus_b": "BO_MAZ230",
+    "voltage": 230,
+    "reactance": 7.4836,
+    "resistance": 1.224,
+    "tmax_ab": 189.1,
+    "tmax_ba": 189.1,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300022,
+    "name": "BO_L_SJO230_MGO230",
+    "bus_a": "BO_SJO230",
+    "bus_b": "BO_MGO230",
+    "voltage": 230,
+    "reactance": 1.4442,
+    "resistance": 0.306,
+    "tmax_ab": 333.8,
+    "tmax_ba": 333.8,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300023,
+    "name": "BO_L_SJO230_VHE230",
+    "bus_a": "BO_SJO230",
+    "bus_b": "BO_VHE230",
+    "voltage": 230,
+    "reactance": 24.779,
+    "resistance": 4.0528,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300024,
+    "name": "BO_L_SJU230_BRE230_I",
+    "bus_a": "BO_SJU230",
+    "bus_b": "BO_BRE230",
+    "voltage": 230,
+    "reactance": 27.354,
+    "resistance": 5.796,
+    "tmax_ab": 163.0,
+    "tmax_ba": 163.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300025,
+    "name": "BO_L_SJU230_BRE230_II",
+    "bus_a": "BO_SJU230",
+    "bus_b": "BO_BRE230",
+    "voltage": 230,
+    "reactance": 27.354,
+    "resistance": 5.796,
+    "tmax_ab": 163.0,
+    "tmax_ba": 163.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300028,
+    "name": "BO_L_SAN230_PAG230",
+    "bus_a": "BO_SAN230",
+    "bus_b": "BO_PAG230",
+    "voltage": 230,
+    "reactance": 49.3297,
+    "resistance": 13.225,
+    "tmax_ab": 219.5,
+    "tmax_ba": 219.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300029,
+    "name": "BO_L_PAG230_VIN230",
+    "bus_a": "BO_PAG230",
+    "bus_b": "BO_VIN230",
+    "voltage": 230,
+    "reactance": 10.6381,
+    "resistance": 2.852,
+    "tmax_ab": 229.9,
+    "tmax_ba": 229.9,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300030,
+    "name": "BO_L_THU230_LIT230",
+    "bus_a": "BO_THU230",
+    "bus_b": "BO_LIT230",
+    "voltage": 230,
+    "reactance": 66.7284,
+    "resistance": 14.139,
+    "tmax_ab": 155.8,
+    "tmax_ba": 155.8,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300031,
+    "name": "BO_L_TRN230_GUA230_I",
+    "bus_a": "BO_TRN230",
+    "bus_b": "BO_GUA230",
+    "voltage": 230,
+    "reactance": 60.1447,
+    "resistance": 12.744,
+    "tmax_ab": 76.4,
+    "tmax_ba": 76.4,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300032,
+    "name": "BO_L_TRN230_GUA230_II",
+    "bus_a": "BO_TRN230",
+    "bus_b": "BO_GUA230",
+    "voltage": 230,
+    "reactance": 60.1447,
+    "resistance": 12.744,
+    "tmax_ab": 76.4,
+    "tmax_ba": 76.4,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300033,
+    "name": "BO_L_UYU230_SUY230",
+    "bus_a": "BO_UYU230",
+    "bus_b": "BO_SUY230",
+    "voltage": 230,
+    "reactance": 1.9125,
+    "resistance": 0.3128,
+    "tmax_ab": 215.7,
+    "tmax_ba": 215.7,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300034,
+    "name": "BO_L_VHE230_SAN230",
+    "bus_a": "BO_VHE230",
+    "bus_b": "BO_SAN230",
+    "voltage": 230,
+    "reactance": 9.4376,
+    "resistance": 1.5436,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300035,
+    "name": "BO_L_VTU230_SJO230",
+    "bus_a": "BO_VTU230",
+    "bus_b": "BO_SJO230",
+    "voltage": 230,
+    "reactance": 19.0416,
+    "resistance": 3.1144,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300036,
+    "name": "BO_L_WAR230_BEL230_I",
+    "bus_a": "BO_WAR230",
+    "bus_b": "BO_BEL230",
+    "voltage": 230,
+    "reactance": 6.86,
+    "resistance": 1.122,
+    "tmax_ab": 275.0,
+    "tmax_ba": 275.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300037,
+    "name": "BO_L_WAR230_BEL230_II",
+    "bus_a": "BO_WAR230",
+    "bus_b": "BO_BEL230",
+    "voltage": 230,
+    "reactance": 6.86,
+    "resistance": 1.122,
+    "tmax_ab": 275.0,
+    "tmax_ba": 275.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300038,
+    "name": "BO_L_WAR230_SJU230_I",
+    "bus_a": "BO_WAR230",
+    "bus_b": "BO_SJU230",
+    "voltage": 230,
+    "reactance": 23.0215,
+    "resistance": 4.878,
+    "tmax_ab": 163.0,
+    "tmax_ba": 163.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300039,
+    "name": "BO_L_WAR230_SJU230_II",
+    "bus_a": "BO_WAR230",
+    "bus_b": "BO_SJU230",
+    "voltage": 230,
+    "reactance": 23.0215,
+    "resistance": 4.878,
+    "tmax_ab": 163.0,
+    "tmax_ba": 163.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300040,
+    "name": "BO_L_WAR230_URU230",
+    "bus_a": "BO_WAR230",
+    "bus_b": "BO_URU230",
+    "voltage": 230,
+    "reactance": 16.3808,
+    "resistance": 2.6792,
+    "tmax_ab": 230.0,
+    "tmax_ba": 230.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300041,
+    "name": "BO_L_LCA230_TAJ230",
+    "bus_a": "BO_LCA230",
+    "bus_b": "BO_TAJ230",
+    "voltage": 230,
+    "reactance": 30.8491,
+    "resistance": 5.0456,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300042,
+    "name": "BO_L_PCA230_CUM230",
+    "bus_a": "BO_PCA230",
+    "bus_b": "BO_CUM230",
+    "voltage": 230,
+    "reactance": 12.8884,
+    "resistance": 2.108,
+    "tmax_ab": 155.9,
+    "tmax_ba": 155.9,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300043,
+    "name": "BO_L_PUN230_LCA230",
+    "bus_a": "BO_PUN230",
+    "bus_b": "BO_LCA230",
+    "voltage": 230,
+    "reactance": 75.2933,
+    "resistance": 12.3148,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300044,
+    "name": "BO_L_SAN230_PCA230_I",
+    "bus_a": "BO_SAN230",
+    "bus_b": "BO_PCA230",
+    "voltage": 230,
+    "reactance": 101.4443,
+    "resistance": 16.592,
+    "tmax_ab": 155.9,
+    "tmax_ba": 155.9,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300045,
+    "name": "BO_L_SAN230_PCA230_II",
+    "bus_a": "BO_SAN230",
+    "bus_b": "BO_PCA230",
+    "voltage": 230,
+    "reactance": 101.4443,
+    "resistance": 16.592,
+    "tmax_ab": 155.9,
+    "tmax_ba": 155.9,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300046,
+    "name": "BO_L_TAJ230_YAG230_I",
+    "bus_a": "BO_TAJ230",
+    "bus_b": "BO_YAG230",
+    "voltage": 230,
+    "reactance": 57.3742,
+    "resistance": 9.384,
+    "tmax_ab": 160.0,
+    "tmax_ba": 160.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300047,
+    "name": "BO_L_TAJ230_YAG230_II",
+    "bus_a": "BO_TAJ230",
+    "bus_b": "BO_YAG230",
+    "voltage": 230,
+    "reactance": 57.3742,
+    "resistance": 9.384,
+    "tmax_ab": 160.0,
+    "tmax_ba": 160.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300048,
+    "name": "BO_L_ARB230_URU230",
+    "bus_a": "BO_ARB230",
+    "bus_b": "BO_URU230",
+    "voltage": 230,
+    "reactance": 26.0404,
+    "resistance": 4.96,
+    "tmax_ab": 142.5,
+    "tmax_ba": 142.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300049,
+    "name": "BO_L_CAR230_ARB230",
+    "bus_a": "BO_CAR230",
+    "bus_b": "BO_ARB230",
+    "voltage": 230,
+    "reactance": 42.8407,
+    "resistance": 8.16,
+    "tmax_ab": 142.5,
+    "tmax_ba": 142.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300050,
+    "name": "BO_L_SAN230_SUC230",
+    "bus_a": "BO_SAN230",
+    "bus_b": "BO_SUC230",
+    "voltage": 230,
+    "reactance": 102.2758,
+    "resistance": 16.728,
+    "tmax_ab": 142.5,
+    "tmax_ba": 142.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300051,
+    "name": "BO_L_SUC230_PUN230",
+    "bus_a": "BO_SUC230",
+    "bus_b": "BO_PUN230",
+    "voltage": 230,
+    "reactance": 73.9732,
+    "resistance": 14.16,
+    "tmax_ab": 142.5,
+    "tmax_ba": 142.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300052,
+    "name": "BO_L_PUN230_UYU230",
+    "bus_a": "BO_PUN230",
+    "bus_b": "BO_UYU230",
+    "voltage": 230,
+    "reactance": 38.5146,
+    "resistance": 7.336,
+    "tmax_ab": 140.0,
+    "tmax_ba": 140.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300053,
+    "name": "BO_L_UYU230_LIT230",
+    "bus_a": "BO_UYU230",
+    "bus_b": "BO_LIT230",
+    "voltage": 230,
+    "reactance": 31.7105,
+    "resistance": 6.04,
+    "tmax_ab": 140.0,
+    "tmax_ba": 140.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300054,
+    "name": "BO_L_ARO115_VHE115_I",
+    "bus_a": "BO_ARO115",
+    "bus_b": "BO_VHE115",
+    "voltage": 115,
+    "reactance": 2.1147,
+    "resistance": 0.864,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300055,
+    "name": "BO_L_ARO115_VHE115_II",
+    "bus_a": "BO_ARO115",
+    "bus_b": "BO_VHE115",
+    "voltage": 115,
+    "reactance": 2.1147,
+    "resistance": 0.864,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300056,
+    "name": "BO_L_CRN115_CHS115",
+    "bus_a": "BO_CRN115",
+    "bus_b": "BO_CHS115",
+    "voltage": 115,
+    "reactance": 25.0234,
+    "resistance": 10.224,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300057,
+    "name": "BO_L_CAI115_JER115",
+    "bus_a": "BO_CAI115",
+    "bus_b": "BO_JER115",
+    "voltage": 115,
+    "reactance": 17.8571,
+    "resistance": 7.296,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300058,
+    "name": "BO_L_CAI115_VIN115",
+    "bus_a": "BO_CAI115",
+    "bus_b": "BO_VIN115",
+    "voltage": 115,
+    "reactance": 11.5914,
+    "resistance": 4.736,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300059,
+    "name": "BO_L_CAT115_OCU115",
+    "bus_a": "BO_CAT115",
+    "bus_b": "BO_OCU115",
+    "voltage": 115,
+    "reactance": 38.2987,
+    "resistance": 15.648,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300060,
+    "name": "BO_L_CAT115_SAC115",
+    "bus_a": "BO_CAT115",
+    "bus_b": "BO_SAC115",
+    "voltage": 115,
+    "reactance": 16.9955,
+    "resistance": 6.944,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300061,
+    "name": "BO_L_CTR115_CAT115",
+    "bus_a": "BO_CTR115",
+    "bus_b": "BO_CAT115",
+    "voltage": 115,
+    "reactance": 13.1187,
+    "resistance": 5.36,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300062,
+    "name": "BO_L_CHS115_CUM115",
+    "bus_a": "BO_CHS115",
+    "bus_b": "BO_CUM115",
+    "voltage": 115,
+    "reactance": 17.6221,
+    "resistance": 7.2,
+    "tmax_ab": 90.0,
+    "tmax_ba": 90.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300063,
+    "name": "BO_L_COR115_ARO115",
+    "bus_a": "BO_COR115",
+    "bus_b": "BO_ARO115",
+    "voltage": 115,
+    "reactance": 14.9201,
+    "resistance": 6.096,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300064,
+    "name": "BO_L_COR115_SIS115",
+    "bus_a": "BO_COR115",
+    "bus_b": "BO_SIS115",
+    "voltage": 115,
+    "reactance": 2.5063,
+    "resistance": 1.024,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300065,
+    "name": "BO_L_EPO115_POT115",
+    "bus_a": "BO_EPO115",
+    "bus_b": "BO_POT115",
+    "voltage": 115,
+    "reactance": 7.6754,
+    "resistance": 3.136,
+    "tmax_ab": 38.0,
+    "tmax_ba": 38.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300066,
+    "name": "BO_L_HUA115_CRN115",
+    "bus_a": "BO_HUA115",
+    "bus_b": "BO_CRN115",
+    "voltage": 115,
+    "reactance": 29.1744,
+    "resistance": 11.92,
+    "tmax_ab": 90.0,
+    "tmax_ba": 90.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300067,
+    "name": "BO_L_KEN115_SEN115_I",
+    "bus_a": "BO_KEN115",
+    "bus_b": "BO_SEN115",
+    "voltage": 115,
+    "reactance": 2.4671,
+    "resistance": 1.008,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300068,
+    "name": "BO_L_KEN115_SEN115_II",
+    "bus_a": "BO_KEN115",
+    "bus_b": "BO_SEN115",
+    "voltage": 115,
+    "reactance": 2.9889,
+    "resistance": 0.544,
+    "tmax_ab": 117.0,
+    "tmax_ba": 117.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300069,
+    "name": "BO_L_OCU115_POT115",
+    "bus_a": "BO_OCU115",
+    "bus_b": "BO_POT115",
+    "voltage": 115,
+    "reactance": 33.0512,
+    "resistance": 13.504,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300070,
+    "name": "BO_L_POT115_PUN115",
+    "bus_a": "BO_POT115",
+    "bus_b": "BO_PUN115",
+    "voltage": 115,
+    "reactance": 28.6653,
+    "resistance": 11.712,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300071,
+    "name": "BO_L_PAY115_QOL115",
+    "bus_a": "BO_PAY115",
+    "bus_b": "BO_QOL115",
+    "voltage": 115,
+    "reactance": 26.5115,
+    "resistance": 10.832,
+    "tmax_ab": 90.0,
+    "tmax_ba": 90.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300072,
+    "name": "BO_L_PAG115_ORU115_I",
+    "bus_a": "BO_PAG115",
+    "bus_b": "BO_ORU115",
+    "voltage": 115,
+    "reactance": 16.0165,
+    "resistance": 6.544,
+    "tmax_ab": 73.0,
+    "tmax_ba": 73.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300073,
+    "name": "BO_L_PAG115_ORU115_II",
+    "bus_a": "BO_PAG115",
+    "bus_b": "BO_ORU115",
+    "voltage": 115,
+    "reactance": 16.0165,
+    "resistance": 6.544,
+    "tmax_ab": 73.0,
+    "tmax_ba": 73.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300074,
+    "name": "BO_L_PRA115_TRI115_I",
+    "bus_a": "BO_PRA115",
+    "bus_b": "BO_TRI115",
+    "voltage": 115,
+    "reactance": 4.247,
+    "resistance": 0.999,
+    "tmax_ab": 69.5,
+    "tmax_ba": 69.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300075,
+    "name": "BO_L_PRA115_TRI115_II",
+    "bus_a": "BO_PRA115",
+    "bus_b": "BO_TRI115",
+    "voltage": 115,
+    "reactance": 4.247,
+    "resistance": 0.999,
+    "tmax_ab": 69.5,
+    "tmax_ba": 69.5,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300076,
+    "name": "BO_L_PLA115_EPO115",
+    "bus_a": "BO_PLA115",
+    "bus_b": "BO_EPO115",
+    "voltage": 115,
+    "reactance": 2.8195,
+    "resistance": 1.152,
+    "tmax_ab": 38.0,
+    "tmax_ba": 38.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300077,
+    "name": "BO_L_LIT115_SAL115",
+    "bus_a": "BO_LIT115",
+    "bus_b": "BO_SAL115",
+    "voltage": 115,
+    "reactance": 30.7584,
+    "resistance": 6.512,
+    "tmax_ab": 54.4,
+    "tmax_ba": 54.4,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300078,
+    "name": "BO_L_PUN115_ATO115",
+    "bus_a": "BO_PUN115",
+    "bus_b": "BO_ATO115",
+    "voltage": 115,
+    "reactance": 40.8833,
+    "resistance": 16.704,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300079,
+    "name": "BO_L_SCB115_ARO115",
+    "bus_a": "BO_SCB115",
+    "bus_b": "BO_ARO115",
+    "voltage": 115,
+    "reactance": 5.8349,
+    "resistance": 2.384,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300080,
+    "name": "BO_L_SCB115_PAY115",
+    "bus_a": "BO_SCB115",
+    "bus_b": "BO_PAY115",
+    "voltage": 115,
+    "reactance": 9.4376,
+    "resistance": 3.856,
+    "tmax_ab": 90.0,
+    "tmax_ba": 90.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300081,
+    "name": "BO_L_SIS115_SCB115",
+    "bus_a": "BO_SIS115",
+    "bus_b": "BO_SCB115",
+    "voltage": 115,
+    "reactance": 12.2963,
+    "resistance": 5.024,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300082,
+    "name": "BO_L_SIS115_SJO115",
+    "bus_a": "BO_SIS115",
+    "bus_b": "BO_SJO115",
+    "voltage": 115,
+    "reactance": 3.4853,
+    "resistance": 1.424,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300083,
+    "name": "BO_L_SEN115_MAZ115",
+    "bus_a": "BO_SEN115",
+    "bus_b": "BO_MAZ115",
+    "voltage": 115,
+    "reactance": 2.9142,
+    "resistance": 0.5304,
+    "tmax_ab": 130.0,
+    "tmax_ba": 130.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300084,
+    "name": "BO_L_SUC115_PLA115",
+    "bus_a": "BO_SUC115",
+    "bus_b": "BO_PLA115",
+    "voltage": 115,
+    "reactance": 34.5393,
+    "resistance": 14.112,
+    "tmax_ab": 38.0,
+    "tmax_ba": 38.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300085,
+    "name": "BO_L_IRP115_SAC115",
+    "bus_a": "BO_IRP115",
+    "bus_b": "BO_SAC115",
+    "voltage": 115,
+    "reactance": 16.9172,
+    "resistance": 6.912,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300086,
+    "name": "BO_L_VHE115_IRP115",
+    "bus_a": "BO_VHE115",
+    "bus_b": "BO_IRP115",
+    "voltage": 115,
+    "reactance": 18.2095,
+    "resistance": 7.44,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300087,
+    "name": "BO_L_VHE115_CAI115",
+    "bus_a": "BO_VHE115",
+    "bus_b": "BO_CAI115",
+    "voltage": 115,
+    "reactance": 47.0314,
+    "resistance": 19.216,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300088,
+    "name": "BO_L_VIN115_CTR115",
+    "bus_a": "BO_VIN115",
+    "bus_b": "BO_CTR115",
+    "voltage": 115,
+    "reactance": 16.9564,
+    "resistance": 6.928,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300089,
+    "name": "BO_L_CRN115_YUC115",
+    "bus_a": "BO_CRN115",
+    "bus_b": "BO_YUC115",
+    "voltage": 115,
+    "reactance": 40.9225,
+    "resistance": 16.72,
+    "tmax_ab": 33.0,
+    "tmax_ba": 33.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300090,
+    "name": "BO_L_CTR115_LUC115",
+    "bus_a": "BO_CTR115",
+    "bus_b": "BO_LUC115",
+    "voltage": 115,
+    "reactance": 1.9189,
+    "resistance": 0.784,
+    "tmax_ab": 74.0,
+    "tmax_ba": 74.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300091,
+    "name": "BO_L_SBO115_MOX115",
+    "bus_a": "BO_SBO115",
+    "bus_b": "BO_MOX115",
+    "voltage": 115,
+    "reactance": 54.2369,
+    "resistance": 22.16,
+    "tmax_ab": 33.3,
+    "tmax_ba": 33.3,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300092,
+    "name": "BO_L_MOX115_TRI115",
+    "bus_a": "BO_MOX115",
+    "bus_b": "BO_TRI115",
+    "voltage": 115,
+    "reactance": 33.2079,
+    "resistance": 13.568,
+    "tmax_ab": 33.3,
+    "tmax_ba": 33.3,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300093,
+    "name": "BO_L_YUC115_SBO115",
+    "bus_a": "BO_YUC115",
+    "bus_b": "BO_SBO115",
+    "voltage": 115,
+    "reactance": 15.8207,
+    "resistance": 6.464,
+    "tmax_ab": 33.3,
+    "tmax_ba": 33.3,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300094,
+    "name": "BO_L_YUC115_SBU115",
+    "bus_a": "BO_YUC115",
+    "bus_b": "BO_SBU115",
+    "voltage": 115,
+    "reactance": 46.2091,
+    "resistance": 18.88,
+    "tmax_ab": 31.2,
+    "tmax_ba": 31.2,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300095,
+    "name": "BO_L_ARJ069_MAR069",
+    "bus_a": "BO_ARJ069",
+    "bus_b": "BO_MAR069",
+    "voltage": 69,
+    "reactance": 15.999,
+    "resistance": 10.2102,
+    "tmax_ab": 22.0,
+    "tmax_ba": 22.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300096,
+    "name": "BO_L_ARJ069_SUC069",
+    "bus_a": "BO_ARJ069",
+    "bus_b": "BO_SUC069",
+    "voltage": 69,
+    "reactance": 4.256,
+    "resistance": 1.92,
+    "tmax_ab": 42.0,
+    "tmax_ba": 42.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300097,
+    "name": "BO_L_ATO069_TEL069",
+    "bus_a": "BO_ATO069",
+    "bus_b": "BO_TEL069",
+    "voltage": 69,
+    "reactance": 0.5675,
+    "resistance": 0.256,
+    "tmax_ab": 24.0,
+    "tmax_ba": 24.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300098,
+    "name": "BO_L_DDI069_KAR069",
+    "bus_a": "BO_DDI069",
+    "bus_b": "BO_KAR069",
+    "voltage": 69,
+    "reactance": 5.967,
+    "resistance": 3.808,
+    "tmax_ab": 22.0,
+    "tmax_ba": 22.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300099,
+    "name": "BO_L_DDI069_MAR069",
+    "bus_a": "BO_DDI069",
+    "bus_b": "BO_MAR069",
+    "voltage": 69,
+    "reactance": 11.6356,
+    "resistance": 7.4256,
+    "tmax_ab": 22.0,
+    "tmax_ba": 22.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300100,
+    "name": "BO_L_KAR069_POT069",
+    "bus_a": "BO_KAR069",
+    "bus_b": "BO_POT069",
+    "voltage": 69,
+    "reactance": 3.7294,
+    "resistance": 2.38,
+    "tmax_ab": 23.0,
+    "tmax_ba": 23.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300101,
+    "name": "BO_L_PLA069_KAR069",
+    "bus_a": "BO_PLA069",
+    "bus_b": "BO_KAR069",
+    "voltage": 69,
+    "reactance": 2.4827,
+    "resistance": 1.12,
+    "tmax_ab": 31.8,
+    "tmax_ba": 31.8,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300102,
+    "name": "BO_L_TEL069_POR069",
+    "bus_a": "BO_TEL069",
+    "bus_b": "BO_POR069",
+    "voltage": 69,
+    "reactance": 10.2557,
+    "resistance": 6.545,
+    "tmax_ab": 22.0,
+    "tmax_ba": 22.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300103,
+    "name": "BO_L_POR069_CHL069",
+    "bus_a": "BO_POR069",
+    "bus_b": "BO_CHL069",
+    "voltage": 69,
+    "reactance": 11.0016,
+    "resistance": 7.021,
+    "tmax_ab": 22.0,
+    "tmax_ba": 22.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300104,
+    "name": "BO_L_THU069_CHL069",
+    "bus_a": "BO_THU069",
+    "bus_b": "BO_CHL069",
+    "voltage": 69,
+    "reactance": 13.6495,
+    "resistance": 8.7108,
+    "tmax_ab": 23.8,
+    "tmax_ba": 23.8,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300105,
+    "name": "BO_T_CAR500_CAR230",
+    "bus_a": "BO_CAR500",
+    "bus_b": "BO_CAR230",
+    "voltage": 500,
+    "reactance": 33.333,
+    "tmax_ab": 900.0,
+    "tmax_ba": 900.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300106,
+    "name": "BO_T_SA2500_SA2230",
+    "bus_a": "BO_SA2500",
+    "bus_b": "BO_SAN230",
+    "voltage": 500,
+    "reactance": 33.333,
+    "tmax_ab": 900.0,
+    "tmax_ba": 900.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300107,
+    "name": "BO_T_BRE230_BRE115",
+    "bus_a": "BO_BRE230",
+    "bus_b": "BO_BRE115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300108,
+    "name": "BO_T_LIT230_LIT115",
+    "bus_a": "BO_LIT230",
+    "bus_b": "BO_LIT115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300109,
+    "name": "BO_T_MAZ230_MAZ115",
+    "bus_a": "BO_MAZ230",
+    "bus_b": "BO_MAZ115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300110,
+    "name": "BO_T_PUN230_PUN115",
+    "bus_a": "BO_PUN230",
+    "bus_b": "BO_PUN115",
+    "voltage": 230,
+    "reactance": 52.9,
+    "tmax_ab": 100.0,
+    "tmax_ba": 100.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300111,
+    "name": "BO_T_PAG230_PAG115",
+    "bus_a": "BO_PAG230",
+    "bus_b": "BO_PAG115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300112,
+    "name": "BO_T_PRA230_PRA115",
+    "bus_a": "BO_PRA230",
+    "bus_b": "BO_PRA115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300113,
+    "name": "BO_T_SJO230_SJO115",
+    "bus_a": "BO_SJO230",
+    "bus_b": "BO_SJO115",
+    "voltage": 230,
+    "reactance": 70.533,
+    "tmax_ab": 75.0,
+    "tmax_ba": 75.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300114,
+    "name": "BO_T_SJU230_SJU115",
+    "bus_a": "BO_SJU230",
+    "bus_b": "BO_SJU115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300115,
+    "name": "BO_T_SAN230_SAN115",
+    "bus_a": "BO_SAN230",
+    "bus_b": "BO_SAN115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300116,
+    "name": "BO_T_URU230_URU115",
+    "bus_a": "BO_URU230",
+    "bus_b": "BO_URU115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300117,
+    "name": "BO_T_TAJ230_TAJ115",
+    "bus_a": "BO_TAJ230",
+    "bus_b": "BO_TAJ115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300118,
+    "name": "BO_T_TRN230_TRN115",
+    "bus_a": "BO_TRN230",
+    "bus_b": "BO_TRN115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300119,
+    "name": "BO_T_VHE230_VHE115",
+    "bus_a": "BO_VHE230",
+    "bus_b": "BO_VHE115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300120,
+    "name": "BO_T_VIN230_VIN115",
+    "bus_a": "BO_VIN230",
+    "bus_b": "BO_VIN115",
+    "voltage": 230,
+    "reactance": 52.9,
+    "tmax_ab": 100.0,
+    "tmax_ba": 100.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300121,
+    "name": "BO_T_WAR230_WAR115",
+    "bus_a": "BO_WAR230",
+    "bus_b": "BO_WAR115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300122,
+    "name": "BO_T_CUM230_CUM115",
+    "bus_a": "BO_CUM230",
+    "bus_b": "BO_CUM115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300123,
+    "name": "BO_T_PCA230_PCA115",
+    "bus_a": "BO_PCA230",
+    "bus_b": "BO_PCA115",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300124,
+    "name": "BO_T_ARB230_ARB115",
+    "bus_a": "BO_ARB230",
+    "bus_b": "BO_ARB115",
+    "voltage": 230,
+    "reactance": 52.9,
+    "tmax_ab": 100.0,
+    "tmax_ba": 100.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300125,
+    "name": "BO_T_SUC230_SUC115",
+    "bus_a": "BO_SUC230",
+    "bus_b": "BO_SUC115",
+    "voltage": 230,
+    "reactance": 52.9,
+    "tmax_ab": 100.0,
+    "tmax_ba": 100.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300126,
+    "name": "BO_T_BRE230_BRE069",
+    "bus_a": "BO_BRE230",
+    "bus_b": "BO_BRE069",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300127,
+    "name": "BO_T_GCH230_GCH069",
+    "bus_a": "BO_GCH230",
+    "bus_b": "BO_GCH069",
+    "voltage": 230,
+    "reactance": 35.267,
+    "tmax_ab": 150.0,
+    "tmax_ba": 150.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300128,
+    "name": "BO_T_THU230_THU069",
+    "bus_a": "BO_THU230",
+    "bus_b": "BO_THU069",
+    "voltage": 230,
+    "reactance": 70.533,
+    "tmax_ab": 75.0,
+    "tmax_ba": 75.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300129,
+    "name": "BO_T_URU230_URU069",
+    "bus_a": "BO_URU230",
+    "bus_b": "BO_URU069",
+    "voltage": 230,
+    "reactance": 17.633,
+    "tmax_ab": 300.0,
+    "tmax_ba": 300.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300130,
+    "name": "BO_T_YAG230_YAG069",
+    "bus_a": "BO_YAG230",
+    "bus_b": "BO_YAG069",
+    "voltage": 230,
+    "reactance": 70.533,
+    "tmax_ab": 75.0,
+    "tmax_ba": 75.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300131,
+    "name": "BO_T_PUN230_PUN069",
+    "bus_a": "BO_PUN230",
+    "bus_b": "BO_PUN069",
+    "voltage": 230,
+    "reactance": 88.167,
+    "tmax_ab": 60.0,
+    "tmax_ba": 60.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300132,
+    "name": "BO_T_SUC230_SUC069",
+    "bus_a": "BO_SUC230",
+    "bus_b": "BO_SUC069",
+    "voltage": 230,
+    "reactance": 88.167,
+    "tmax_ab": 60.0,
+    "tmax_ba": 60.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300133,
+    "name": "BO_T_ATO115_ATO069",
+    "bus_a": "BO_ATO115",
+    "bus_b": "BO_ATO069",
+    "voltage": 115,
+    "reactance": 42.32,
+    "tmax_ab": 25.0,
+    "tmax_ba": 25.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300134,
+    "name": "BO_T_CAT115_CAT069",
+    "bus_a": "BO_CAT115",
+    "bus_b": "BO_CAT069",
+    "voltage": 115,
+    "reactance": 21.16,
+    "tmax_ab": 50.0,
+    "tmax_ba": 50.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300135,
+    "name": "BO_T_PLA115_PLA069",
+    "bus_a": "BO_PLA115",
+    "bus_b": "BO_PLA069",
+    "voltage": 115,
+    "reactance": 21.16,
+    "tmax_ab": 50.0,
+    "tmax_ba": 50.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300136,
+    "name": "BO_T_POT115_POT069",
+    "bus_a": "BO_POT115",
+    "bus_b": "BO_POT069",
+    "voltage": 115,
+    "reactance": 21.16,
+    "tmax_ab": 50.0,
+    "tmax_ba": 50.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300137,
+    "name": "BO_T_VIN115_VIN069",
+    "bus_a": "BO_VIN115",
+    "bus_b": "BO_VIN069",
+    "voltage": 115,
+    "reactance": 10.58,
+    "tmax_ab": 100.0,
+    "tmax_ba": 100.0,
+    "loss_allocation_mode": "split"
+   },
+   {
+    "uid": 300138,
+    "name": "BO_EQ_GCH069_URU069_CRE",
+    "bus_a": "BO_GCH069",
+    "bus_b": "BO_URU069",
+    "voltage": 69,
+    "reactance": 3.0,
+    "tmax_ab": 200.0,
+    "tmax_ba": 200.0,
+    "loss_allocation_mode": "split"
+   }
+  ],
+  "generator_array": [
+   {
+    "uid": 300001,
+    "name": "BO_T_Warnes_CC1",
+    "bus": "BO_WAR230",
+    "pmax": 122.37,
+    "capacity": 122.37,
+    "gcost": 7.442,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.9054,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300002,
+    "name": "BO_T_Warnes_CC2",
+    "bus": "BO_WAR230",
+    "pmax": 121.89,
+    "capacity": 121.89,
+    "gcost": 7.442,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.9054,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300003,
+    "name": "BO_T_Warnes_CC3",
+    "bus": "BO_WAR230",
+    "pmax": 133.22,
+    "capacity": 133.22,
+    "gcost": 7.442,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.9054,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300004,
+    "name": "BO_T_Warnes_CC4",
+    "bus": "BO_WAR230",
+    "pmax": 129.87,
+    "capacity": 129.87,
+    "gcost": 7.442,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.9054,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300005,
+    "name": "BO_T_Warnes_OC",
+    "bus": "BO_WAR230",
+    "pmax": 45.13,
+    "capacity": 45.13,
+    "gcost": 8.331,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 7.7305,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300006,
+    "name": "BO_T_EntreRios_CC3",
+    "bus": "BO_CAR230",
+    "pmax": 134.16,
+    "capacity": 134.16,
+    "gcost": 7.487,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.7411,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300007,
+    "name": "BO_T_EntreRios_CC4",
+    "bus": "BO_CAR230",
+    "pmax": 134.26,
+    "capacity": 134.26,
+    "gcost": 7.487,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.7411,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300008,
+    "name": "BO_T_EntreRios_CC5",
+    "bus": "BO_CAR230",
+    "pmax": 133.16,
+    "capacity": 133.16,
+    "gcost": 7.487,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.7411,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300009,
+    "name": "BO_T_EntreRios_GT",
+    "bus": "BO_CAR230",
+    "pmax": 51.44,
+    "capacity": 51.44,
+    "gcost": 11.633,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 10.4743,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300010,
+    "name": "BO_T_DelSur_CC1",
+    "bus": "BO_YAG230",
+    "pmax": 123.09,
+    "capacity": 123.09,
+    "gcost": 8.528,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 7.1463,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300011,
+    "name": "BO_T_DelSur_CC2",
+    "bus": "BO_YAG230",
+    "pmax": 125.28,
+    "capacity": 125.28,
+    "gcost": 7.79,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.5278,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300012,
+    "name": "BO_T_DelSur_CC4",
+    "bus": "BO_YAG230",
+    "pmax": 125.91,
+    "capacity": 125.91,
+    "gcost": 7.79,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 6.5278,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300013,
+    "name": "BO_T_Guaracachi_CC",
+    "bus": "BO_GCH069",
+    "pmax": 208.01,
+    "capacity": 208.01,
+    "gcost": 8.105,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 7.4046,
+    "type": "thermal_cc"
+   },
+   {
+    "uid": 300014,
+    "name": "BO_T_Guaracachi_GT",
+    "bus": "BO_GCH069",
+    "pmax": 124.52,
+    "capacity": 124.52,
+    "gcost": 12.723,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 11.6235,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300015,
+    "name": "BO_T_SantaCruz",
+    "bus": "BO_GCH069",
+    "pmax": 38.49,
+    "capacity": 38.49,
+    "gcost": 8.704,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 14.0,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300016,
+    "name": "BO_T_ElAlto",
+    "bus": "BO_KEN115",
+    "pmax": 24.11,
+    "capacity": 24.11,
+    "gcost": 14.656,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 9.3281,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300017,
+    "name": "BO_T_Aranjuez",
+    "bus": "BO_ARJ069",
+    "pmax": 22.5,
+    "capacity": 22.5,
+    "gcost": 12.413,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 13.2962,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300018,
+    "name": "BO_T_ValleHermoso",
+    "bus": "BO_VHE115",
+    "pmax": 77.41,
+    "capacity": 77.41,
+    "gcost": 9.197,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 11.088,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300019,
+    "name": "BO_T_Carrasco",
+    "bus": "BO_CAR230",
+    "pmax": 67.94,
+    "capacity": 67.94,
+    "gcost": 19.035,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 11.0,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300020,
+    "name": "BO_T_BuloBulo",
+    "bus": "BO_CAR230",
+    "pmax": 42.84,
+    "capacity": 42.84,
+    "gcost": 7.852,
+    "fuel": "BO_gas_SIN",
+    "heat_rate": 8.5365,
+    "type": "thermal_gt"
+   },
+   {
+    "uid": 300021,
+    "name": "BO_Moxos_diesel",
+    "bus": "BO_TRI115",
+    "pmax": 5.7,
+    "capacity": 5.7,
+    "gcost": 250.0,
+    "type": "thermal_diesel"
+   },
+   {
+    "uid": 300022,
+    "name": "BO_Qollpana",
+    "bus": "BO_QOL115",
+    "pmax": 27.0,
+    "capacity": 27.0,
+    "gcost": 0.0,
+    "type": "wind"
+   },
+   {
+    "uid": 300023,
+    "name": "BO_Eolica_Warnes",
+    "bus": "BO_WAR115",
+    "pmax": 14.4,
+    "capacity": 14.4,
+    "gcost": 0.0,
+    "type": "wind"
+   },
+   {
+    "uid": 300024,
+    "name": "BO_Eolica_SanJulian",
+    "bus": "BO_SJU115",
+    "pmax": 39.6,
+    "capacity": 39.6,
+    "gcost": 0.0,
+    "type": "wind"
+   },
+   {
+    "uid": 300025,
+    "name": "BO_Eolica_ElDorado",
+    "bus": "BO_EDO230",
+    "pmax": 54.0,
+    "capacity": 54.0,
+    "gcost": 0.0,
+    "type": "wind"
+   },
+   {
+    "uid": 300026,
+    "name": "BO_Solar_Uyuni",
+    "bus": "BO_SUY230",
+    "pmax": 62.56,
+    "capacity": 62.56,
+    "gcost": 0.0,
+    "type": "solar"
+   },
+   {
+    "uid": 300027,
+    "name": "BO_Solar_Yunchara",
+    "bus": "BO_TAJ115",
+    "pmax": 5.0,
+    "capacity": 5.0,
+    "gcost": 0.0,
+    "type": "solar"
+   },
+   {
+    "uid": 300028,
+    "name": "BO_Solar_Oruro",
+    "bus": "BO_ORU115",
+    "pmax": 100.02,
+    "capacity": 100.02,
+    "gcost": 0.0,
+    "type": "solar"
+   },
+   {
+    "uid": 300029,
+    "name": "BO_Bio_Guabira",
+    "bus": "BO_WAR115",
+    "pmax": 21.0,
+    "capacity": 21.0,
+    "gcost": 6.47,
+    "type": "biomass"
+   },
+   {
+    "uid": 300030,
+    "name": "BO_Bio_Unagro",
+    "bus": "BO_WAR115",
+    "pmax": 35.0,
+    "capacity": 35.0,
+    "gcost": 6.98,
+    "type": "biomass"
+   },
+   {
+    "uid": 300031,
+    "name": "BO_Bio_Aguai",
+    "bus": "BO_WAR115",
+    "pmax": 59.0,
+    "capacity": 59.0,
+    "gcost": 5.0,
+    "type": "biomass"
+   },
+   {
+    "uid": 300032,
+    "name": "BO_Bio_EASBA",
+    "bus": "BO_SBU115",
+    "pmax": 5.0,
+    "capacity": 5.0,
+    "gcost": 6.99,
+    "type": "biomass"
+   },
+   {
+    "uid": 300033,
+    "name": "BO_H_Quehata",
+    "bus": "BO_VIN069",
+    "pmax": 1.97,
+    "capacity": 1.97,
+    "gcost": 0.0,
+    "type": "hydro_ror"
+   },
+   {
+    "uid": 300034,
+    "name": "BO_H_Corani",
+    "bus": "BO_COR115",
+    "pmax": 54.0,
+    "capacity": 54.0,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300035,
+    "name": "BO_H_SantaIsabel",
+    "bus": "BO_SIS115",
+    "pmax": 93.0,
+    "capacity": 93.0,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300036,
+    "name": "BO_H_SanJose",
+    "bus": "BO_MGO230",
+    "pmax": 133.36,
+    "capacity": 133.36,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300037,
+    "name": "BO_H_Zongo_KEN",
+    "bus": "BO_KEN115",
+    "pmax": 148.0,
+    "capacity": 148.0,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300038,
+    "name": "BO_H_Zongo_CUM",
+    "bus": "BO_CUM115",
+    "pmax": 32.0,
+    "capacity": 32.0,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300039,
+    "name": "BO_H_Zongo_HUA",
+    "bus": "BO_HUA115",
+    "pmax": 8.04,
+    "capacity": 8.04,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300040,
+    "name": "BO_H_Taquesi",
+    "bus": "BO_CHS115",
+    "pmax": 89.19,
+    "capacity": 89.19,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300041,
+    "name": "BO_H_Miguillas",
+    "bus": "BO_VIN069",
+    "pmax": 21.11,
+    "capacity": 21.11,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300042,
+    "name": "BO_H_Kanata",
+    "bus": "BO_VHE115",
+    "pmax": 7.54,
+    "capacity": 7.54,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300043,
+    "name": "BO_H_SanJacinto",
+    "bus": "BO_TAJ115",
+    "pmax": 7.6,
+    "capacity": 7.6,
+    "gcost": 0.0,
+    "type": "hydro"
+   },
+   {
+    "uid": 300044,
+    "name": "BO_H_Misicuni",
+    "bus": "BO_VHE115",
+    "pmax": 120.0,
+    "capacity": 120.0,
+    "gcost": 0.0,
+    "type": "hydro"
+   }
+  ],
+  "demand_array": [
+   {
+    "uid": 300001,
+    "name": "BO_D_ARB115",
+    "bus": "BO_ARB115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300002,
+    "name": "BO_D_ARB230",
+    "bus": "BO_ARB230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300003,
+    "name": "BO_D_ARJ069",
+    "bus": "BO_ARJ069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300004,
+    "name": "BO_D_ARO115",
+    "bus": "BO_ARO115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300005,
+    "name": "BO_D_BEL230",
+    "bus": "BO_BEL230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300006,
+    "name": "BO_D_BRE069",
+    "bus": "BO_BRE069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300007,
+    "name": "BO_D_BRE115",
+    "bus": "BO_BRE115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300008,
+    "name": "BO_D_CAR230",
+    "bus": "BO_CAR230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300009,
+    "name": "BO_D_CAT069",
+    "bus": "BO_CAT069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300010,
+    "name": "BO_D_CAT115",
+    "bus": "BO_CAT115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300011,
+    "name": "BO_D_CHI230",
+    "bus": "BO_CHI230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300012,
+    "name": "BO_D_CHL069",
+    "bus": "BO_CHL069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300013,
+    "name": "BO_D_CHS115",
+    "bus": "BO_CHS115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300014,
+    "name": "BO_D_CRN115",
+    "bus": "BO_CRN115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300015,
+    "name": "BO_D_CUM115",
+    "bus": "BO_CUM115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300016,
+    "name": "BO_D_DDI069",
+    "bus": "BO_DDI069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300017,
+    "name": "BO_D_EPO115",
+    "bus": "BO_EPO115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300018,
+    "name": "BO_D_GCH069",
+    "bus": "BO_GCH069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300019,
+    "name": "BO_D_GUA230",
+    "bus": "BO_GUA230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300020,
+    "name": "BO_D_IRP115",
+    "bus": "BO_IRP115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300021,
+    "name": "BO_D_JER115",
+    "bus": "BO_JER115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300022,
+    "name": "BO_D_KAR069",
+    "bus": "BO_KAR069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300023,
+    "name": "BO_D_KEN115",
+    "bus": "BO_KEN115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300024,
+    "name": "BO_D_LCA230",
+    "bus": "BO_LCA230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300025,
+    "name": "BO_D_LIT115",
+    "bus": "BO_LIT115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300026,
+    "name": "BO_D_LIT230",
+    "bus": "BO_LIT230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300027,
+    "name": "BO_D_LUC115",
+    "bus": "BO_LUC115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300028,
+    "name": "BO_D_MAZ230",
+    "bus": "BO_MAZ230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300029,
+    "name": "BO_D_MOX115",
+    "bus": "BO_MOX115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300030,
+    "name": "BO_D_OCU115",
+    "bus": "BO_OCU115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300031,
+    "name": "BO_D_PAG115",
+    "bus": "BO_PAG115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300032,
+    "name": "BO_D_PAY115",
+    "bus": "BO_PAY115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300033,
+    "name": "BO_D_PCA115",
+    "bus": "BO_PCA115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300034,
+    "name": "BO_D_PLA115",
+    "bus": "BO_PLA115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300035,
+    "name": "BO_D_POR069",
+    "bus": "BO_POR069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300036,
+    "name": "BO_D_POT069",
+    "bus": "BO_POT069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300037,
+    "name": "BO_D_POT115",
+    "bus": "BO_POT115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300038,
+    "name": "BO_D_PRA115",
+    "bus": "BO_PRA115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300039,
+    "name": "BO_D_PUN069",
+    "bus": "BO_PUN069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300040,
+    "name": "BO_D_QOL115",
+    "bus": "BO_QOL115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300041,
+    "name": "BO_D_SAC115",
+    "bus": "BO_SAC115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300042,
+    "name": "BO_D_SAL115",
+    "bus": "BO_SAL115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300043,
+    "name": "BO_D_SAN115",
+    "bus": "BO_SAN115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300044,
+    "name": "BO_D_SBO115",
+    "bus": "BO_SBO115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300045,
+    "name": "BO_D_SBU115",
+    "bus": "BO_SBU115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300046,
+    "name": "BO_D_SJO115",
+    "bus": "BO_SJO115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300047,
+    "name": "BO_D_SJU115",
+    "bus": "BO_SJU115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300048,
+    "name": "BO_D_SUC069",
+    "bus": "BO_SUC069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300049,
+    "name": "BO_D_SUC115",
+    "bus": "BO_SUC115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300050,
+    "name": "BO_D_TAJ115",
+    "bus": "BO_TAJ115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300051,
+    "name": "BO_D_TEL069",
+    "bus": "BO_TEL069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300052,
+    "name": "BO_D_THU069",
+    "bus": "BO_THU069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300053,
+    "name": "BO_D_TRI115",
+    "bus": "BO_TRI115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300054,
+    "name": "BO_D_TRN115",
+    "bus": "BO_TRN115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300055,
+    "name": "BO_D_URU069",
+    "bus": "BO_URU069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300056,
+    "name": "BO_D_URU115",
+    "bus": "BO_URU115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300057,
+    "name": "BO_D_UYU230",
+    "bus": "BO_UYU230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300058,
+    "name": "BO_D_VHE115",
+    "bus": "BO_VHE115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300059,
+    "name": "BO_D_VIN069",
+    "bus": "BO_VIN069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300060,
+    "name": "BO_D_VIN115",
+    "bus": "BO_VIN115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300061,
+    "name": "BO_D_VTU230",
+    "bus": "BO_VTU230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300062,
+    "name": "BO_D_WAR115",
+    "bus": "BO_WAR115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300063,
+    "name": "BO_D_YAG069",
+    "bus": "BO_YAG069",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300064,
+    "name": "BO_D_YAP230",
+    "bus": "BO_YAP230",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   },
+   {
+    "uid": 300065,
+    "name": "BO_D_YUC115",
+    "bus": "BO_YUC115",
+    "lmax": "bo_lmax",
+    "fcost": 1000.0
+   }
+  ],
+  "capacity_profile_array": [],
+  "junction_array": [
+   {
+    "uid": 300001,
+    "name": "BO_J_Corani"
+   },
+   {
+    "uid": 300002,
+    "name": "BO_J_Corani_out",
+    "drain": true
+   },
+   {
+    "uid": 300003,
+    "name": "BO_J_Zongo"
+   },
+   {
+    "uid": 300004,
+    "name": "BO_J_Zongo_out",
+    "drain": true
+   },
+   {
+    "uid": 300005,
+    "name": "BO_J_Taquesi"
+   },
+   {
+    "uid": 300006,
+    "name": "BO_J_Taquesi_out",
+    "drain": true
+   },
+   {
+    "uid": 300007,
+    "name": "BO_J_Miguillas"
+   },
+   {
+    "uid": 300008,
+    "name": "BO_J_Miguillas_out",
+    "drain": true
+   },
+   {
+    "uid": 300009,
+    "name": "BO_J_Kanata"
+   },
+   {
+    "uid": 300010,
+    "name": "BO_J_Kanata_out",
+    "drain": true
+   },
+   {
+    "uid": 300011,
+    "name": "BO_J_SanJacinto"
+   },
+   {
+    "uid": 300012,
+    "name": "BO_J_SanJacinto_out",
+    "drain": true
+   },
+   {
+    "uid": 300013,
+    "name": "BO_J_Misicuni"
+   },
+   {
+    "uid": 300014,
+    "name": "BO_J_Misicuni_out",
+    "drain": true
+   },
+   {
+    "uid": 300015,
+    "name": "BO_J_Corani_sink",
+    "drain": true
+   },
+   {
+    "uid": 300016,
+    "name": "BO_J_Zongo_sink",
+    "drain": true
+   },
+   {
+    "uid": 300017,
+    "name": "BO_J_Taquesi_sink",
+    "drain": true
+   },
+   {
+    "uid": 300018,
+    "name": "BO_J_Miguillas_sink",
+    "drain": true
+   },
+   {
+    "uid": 300019,
+    "name": "BO_J_Kanata_sink",
+    "drain": true
+   },
+   {
+    "uid": 300020,
+    "name": "BO_J_SanJacinto_sink",
+    "drain": true
+   },
+   {
+    "uid": 300021,
+    "name": "BO_J_Misicuni_sink",
+    "drain": true
+   }
+  ],
+  "waterway_array": [
+   {
+    "uid": 300001,
+    "name": "BO_W_Corani",
+    "junction_a": "BO_J_Corani",
+    "junction_b": "BO_J_Corani_out",
+    "fmin": 0.0,
+    "fmax": 54.0
+   },
+   {
+    "uid": 300002,
+    "name": "BO_W_SantaIsabel",
+    "junction_a": "BO_J_Corani",
+    "junction_b": "BO_J_Corani_out",
+    "fmin": 0.0,
+    "fmax": 93.0
+   },
+   {
+    "uid": 300003,
+    "name": "BO_W_SanJose",
+    "junction_a": "BO_J_Corani",
+    "junction_b": "BO_J_Corani_out",
+    "fmin": 0.0,
+    "fmax": 133.36
+   },
+   {
+    "uid": 300004,
+    "name": "BO_W_Corani_spill",
+    "junction_a": "BO_J_Corani",
+    "junction_b": "BO_J_Corani_sink",
+    "fmin": 0.0,
+    "fmax": 60289.92
+   },
+   {
+    "uid": 300005,
+    "name": "BO_W_Zongo_KEN",
+    "junction_a": "BO_J_Zongo",
+    "junction_b": "BO_J_Zongo_out",
+    "fmin": 0.0,
+    "fmax": 148.0
+   },
+   {
+    "uid": 300006,
+    "name": "BO_W_Zongo_CUM",
+    "junction_a": "BO_J_Zongo",
+    "junction_b": "BO_J_Zongo_out",
+    "fmin": 0.0,
+    "fmax": 32.0
+   },
+   {
+    "uid": 300007,
+    "name": "BO_W_Zongo_HUA",
+    "junction_a": "BO_J_Zongo",
+    "junction_b": "BO_J_Zongo_out",
+    "fmin": 0.0,
+    "fmax": 8.04
+   },
+   {
+    "uid": 300008,
+    "name": "BO_W_Zongo_spill",
+    "junction_a": "BO_J_Zongo",
+    "junction_b": "BO_J_Zongo_sink",
+    "fmin": 0.0,
+    "fmax": 37564.56
+   },
+   {
+    "uid": 300009,
+    "name": "BO_W_Taquesi",
+    "junction_a": "BO_J_Taquesi",
+    "junction_b": "BO_J_Taquesi_out",
+    "fmin": 0.0,
+    "fmax": 89.19
+   },
+   {
+    "uid": 300010,
+    "name": "BO_W_Taquesi_spill",
+    "junction_a": "BO_J_Taquesi",
+    "junction_b": "BO_J_Taquesi_sink",
+    "fmin": 0.0,
+    "fmax": 24256.8
+   },
+   {
+    "uid": 300011,
+    "name": "BO_W_Miguillas",
+    "junction_a": "BO_J_Miguillas",
+    "junction_b": "BO_J_Miguillas_out",
+    "fmin": 0.0,
+    "fmax": 21.11
+   },
+   {
+    "uid": 300012,
+    "name": "BO_W_Miguillas_spill",
+    "junction_a": "BO_J_Miguillas",
+    "junction_b": "BO_J_Miguillas_sink",
+    "fmin": 0.0,
+    "fmax": 37136.88
+   },
+   {
+    "uid": 300013,
+    "name": "BO_W_Kanata",
+    "junction_a": "BO_J_Kanata",
+    "junction_b": "BO_J_Kanata_out",
+    "fmin": 0.0,
+    "fmax": 7.54
+   },
+   {
+    "uid": 300014,
+    "name": "BO_W_Kanata_spill",
+    "junction_a": "BO_J_Kanata",
+    "junction_b": "BO_J_Kanata_sink",
+    "fmin": 0.0,
+    "fmax": 53066.88
+   },
+   {
+    "uid": 300015,
+    "name": "BO_W_SanJacinto",
+    "junction_a": "BO_J_SanJacinto",
+    "junction_b": "BO_J_SanJacinto_out",
+    "fmin": 0.0,
+    "fmax": 7.6
+   },
+   {
+    "uid": 300016,
+    "name": "BO_W_SanJacinto_spill",
+    "junction_a": "BO_J_SanJacinto",
+    "junction_b": "BO_J_SanJacinto_sink",
+    "fmin": 0.0,
+    "fmax": 2106.0
+   },
+   {
+    "uid": 300017,
+    "name": "BO_W_Misicuni",
+    "junction_a": "BO_J_Misicuni",
+    "junction_b": "BO_J_Misicuni_out",
+    "fmin": 0.0,
+    "fmax": 120.0
+   },
+   {
+    "uid": 300018,
+    "name": "BO_W_Misicuni_spill",
+    "junction_a": "BO_J_Misicuni",
+    "junction_b": "BO_J_Misicuni_sink",
+    "fmin": 0.0,
+    "fmax": 585.014
+   }
+  ],
+  "flow_array": [
+   {
+    "uid": 300001,
+    "name": "BO_Q_Corani",
+    "direction": 1,
+    "junction": "BO_J_Corani",
+    "discharge": "bo_discharge"
+   },
+   {
+    "uid": 300002,
+    "name": "BO_Q_Zongo",
+    "direction": 1,
+    "junction": "BO_J_Zongo",
+    "discharge": "bo_discharge"
+   },
+   {
+    "uid": 300003,
+    "name": "BO_Q_Taquesi",
+    "direction": 1,
+    "junction": "BO_J_Taquesi",
+    "discharge": "bo_discharge"
+   },
+   {
+    "uid": 300004,
+    "name": "BO_Q_Miguillas",
+    "direction": 1,
+    "junction": "BO_J_Miguillas",
+    "discharge": "bo_discharge"
+   },
+   {
+    "uid": 300005,
+    "name": "BO_Q_Kanata",
+    "direction": 1,
+    "junction": "BO_J_Kanata",
+    "discharge": "bo_discharge"
+   },
+   {
+    "uid": 300006,
+    "name": "BO_Q_SanJacinto",
+    "direction": 1,
+    "junction": "BO_J_SanJacinto",
+    "discharge": "bo_discharge"
+   },
+   {
+    "uid": 300007,
+    "name": "BO_Q_Misicuni",
+    "direction": 1,
+    "junction": "BO_J_Misicuni",
+    "discharge": "bo_discharge"
+   }
+  ],
+  "reservoir_array": [
+   {
+    "uid": 300001,
+    "name": "BO_R_Corani",
+    "junction": "BO_J_Corani",
+    "capacity": 395.5467,
+    "emin": 0.0,
+    "emax": 395.5467,
+    "eini": 146.4715,
+    "efin": 146.4715,
+    "efin_cost": 120000.0,
+    "flow_conversion_rate": 0.001,
+    "description": "energy units (1 = 1 GWh); k=2.7912 GWh/hm3 (M)",
+    "mean_production_factor": 1000.0,
+    "fmax": 61177,
+    "fmin": -483
+   },
+   {
+    "uid": 300002,
+    "name": "BO_R_Zongo",
+    "junction": "BO_J_Zongo",
+    "capacity": 18.2019,
+    "emin": 0.0,
+    "emax": 18.2019,
+    "eini": 4.3979,
+    "efin": 4.3979,
+    "efin_cost": 120000.0,
+    "flow_conversion_rate": 0.001,
+    "description": "energy units (1 = 1 GWh); k=1.7391 GWh/hm3 (M)",
+    "mean_production_factor": 1000.0,
+    "fmax": 38132,
+    "fmin": -212
+   },
+   {
+    "uid": 300003,
+    "name": "BO_R_Taquesi",
+    "junction": "BO_J_Taquesi",
+    "capacity": 6.2821,
+    "emin": 0.0,
+    "emax": 6.2821,
+    "eini": 3.1536,
+    "efin": 3.1536,
+    "efin_cost": 120000.0,
+    "flow_conversion_rate": 0.001,
+    "description": "energy units (1 = 1 GWh); k=1.1230 GWh/hm3 (M)",
+    "mean_production_factor": 1000.0,
+    "fmax": 24591,
+    "fmin": -372
+   },
+   {
+    "uid": 300004,
+    "name": "BO_R_Miguillas",
+    "junction": "BO_J_Miguillas",
+    "capacity": 26.889,
+    "emin": 0.0,
+    "emax": 26.889,
+    "eini": 5.1982,
+    "efin": 5.1982,
+    "efin_cost": 120000.0,
+    "flow_conversion_rate": 0.001,
+    "description": "energy units (1 = 1 GWh); k=1.7193 GWh/hm3 (M)",
+    "mean_production_factor": 1000.0,
+    "fmax": 37531,
+    "fmin": -33
+   },
+   {
+    "uid": 300005,
+    "name": "BO_R_SanJacinto",
+    "junction": "BO_J_SanJacinto",
+    "capacity": 4.6743,
+    "emin": 0.0,
+    "emax": 4.6743,
+    "eini": 3.3086,
+    "efin": 3.3086,
+    "efin_cost": 120000.0,
+    "flow_conversion_rate": 0.001,
+    "description": "energy units (1 = 1 GWh); k=0.0975 GWh/hm3 (M)",
+    "mean_production_factor": 1000.0,
+    "fmax": 2137,
+    "fmin": -11
+   },
+   {
+    "uid": 300006,
+    "name": "BO_R_Misicuni",
+    "junction": "BO_J_Misicuni",
+    "capacity": 164.8484,
+    "emin": 17.1529,
+    "emax": 164.8484,
+    "eini": 97.5024,
+    "efin": 97.5024,
+    "efin_cost": 120000.0,
+    "flow_conversion_rate": 0.001,
+    "description": "energy units (1 = 1 GWh); k=0.9028 GWh/hm3 (M)",
+    "mean_production_factor": 1000.0,
+    "fmax": 715,
+    "fmin": -58
+   }
+  ],
+  "turbine_array": [
+   {
+    "uid": 300001,
+    "name": "BO_TB_Corani",
+    "waterway": "BO_W_Corani",
+    "generator": "BO_H_Corani",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300002,
+    "name": "BO_TB_SantaIsabel",
+    "waterway": "BO_W_SantaIsabel",
+    "generator": "BO_H_SantaIsabel",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300003,
+    "name": "BO_TB_SanJose",
+    "waterway": "BO_W_SanJose",
+    "generator": "BO_H_SanJose",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300004,
+    "name": "BO_TB_Zongo_KEN",
+    "waterway": "BO_W_Zongo_KEN",
+    "generator": "BO_H_Zongo_KEN",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300005,
+    "name": "BO_TB_Zongo_CUM",
+    "waterway": "BO_W_Zongo_CUM",
+    "generator": "BO_H_Zongo_CUM",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300006,
+    "name": "BO_TB_Zongo_HUA",
+    "waterway": "BO_W_Zongo_HUA",
+    "generator": "BO_H_Zongo_HUA",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300007,
+    "name": "BO_TB_Taquesi",
+    "waterway": "BO_W_Taquesi",
+    "generator": "BO_H_Taquesi",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300008,
+    "name": "BO_TB_Miguillas",
+    "waterway": "BO_W_Miguillas",
+    "generator": "BO_H_Miguillas",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300009,
+    "name": "BO_TB_Kanata",
+    "waterway": "BO_W_Kanata",
+    "generator": "BO_H_Kanata",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300010,
+    "name": "BO_TB_SanJacinto",
+    "waterway": "BO_W_SanJacinto",
+    "generator": "BO_H_SanJacinto",
+    "production_factor": 1.0
+   },
+   {
+    "uid": 300011,
+    "name": "BO_TB_Misicuni",
+    "waterway": "BO_W_Misicuni",
+    "generator": "BO_H_Misicuni",
+    "production_factor": 1.0
+   }
+  ],
+  "reservoir_seepage_array": [],
+  "reservoir_discharge_limit_array": [],
+  "reservoir_production_factor_array": [],
+  "flow_right_array": [
+   {
+    "uid": 300001,
+    "name": "BO_FR_Misicuni_drinking",
+    "purpose": "drinking_water",
+    "junction_a": "BO_J_Misicuni_out",
+    "consumptive": true,
+    "direction": -1,
+    "fmin": 0.0,
+    "fmax": "bo_fmax"
+   },
+   {
+    "uid": 300002,
+    "name": "BO_FR_Misicuni_ecological",
+    "purpose": "environmental",
+    "junction_a": "BO_J_Misicuni",
+    "consumptive": true,
+    "direction": -1,
+    "fmin": 0.0,
+    "fmax": "bo_fmax"
+   },
+   {
+    "uid": 300003,
+    "name": "BO_FR_Misicuni_community",
+    "purpose": "community_compensation",
+    "junction_a": "BO_J_Misicuni_out",
+    "consumptive": true,
+    "direction": -1,
+    "fmin": 0.0,
+    "fmax": "bo_fmax"
+   },
+   {
+    "uid": 300004,
+    "name": "BO_FR_Misicuni_irrigation",
+    "purpose": "irrigation",
+    "junction_a": "BO_J_Misicuni_out",
+    "consumptive": true,
+    "direction": -1,
+    "fmin": 0.0,
+    "fmax": "bo_fmax"
+   },
+   {
+    "uid": 300005,
+    "name": "BO_FR_SanJacinto_irrigation",
+    "purpose": "irrigation",
+    "junction_a": "BO_J_SanJacinto",
+    "consumptive": true,
+    "direction": -1,
+    "fmin": 0.0,
+    "fmax": "bo_fmax"
+   }
+  ],
+  "battery_array": [],
+  "user_constraint_array": [],
+  "fuel_array": [
+   {
+    "uid": 300001,
+    "name": "BO_gas_SIN",
+    "price": 1.23,
+    "max_offtake": "bo_max_offtake"
+   }
+  ],
+  "commitment_array": [
+   {
+    "uid": 300001,
+    "name": "BO_uc_Warnes_CC1",
+    "generator": "BO_T_Warnes_CC1",
+    "pmin": 32.84,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300002,
+    "name": "BO_uc_Warnes_CC2",
+    "generator": "BO_T_Warnes_CC2",
+    "pmin": 33.68,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300003,
+    "name": "BO_uc_Warnes_CC3",
+    "generator": "BO_T_Warnes_CC3",
+    "pmin": 71.36,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300004,
+    "name": "BO_uc_Warnes_CC4",
+    "generator": "BO_T_Warnes_CC4",
+    "pmin": 45.1,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300005,
+    "name": "BO_uc_Warnes_OC",
+    "generator": "BO_T_Warnes_OC",
+    "pmin": 10.4,
+    "startup_cost": 500.0,
+    "relax": true
+   },
+   {
+    "uid": 300006,
+    "name": "BO_uc_EntreRios_CC3",
+    "generator": "BO_T_EntreRios_CC3",
+    "pmin": 60.13,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300007,
+    "name": "BO_uc_EntreRios_CC4",
+    "generator": "BO_T_EntreRios_CC4",
+    "pmin": 44.54,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300008,
+    "name": "BO_uc_EntreRios_CC5",
+    "generator": "BO_T_EntreRios_CC5",
+    "pmin": 43.76,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300009,
+    "name": "BO_uc_EntreRios_GT",
+    "generator": "BO_T_EntreRios_GT",
+    "pmin": 13.25,
+    "startup_cost": 500.0,
+    "relax": true
+   },
+   {
+    "uid": 300010,
+    "name": "BO_uc_DelSur_CC1",
+    "generator": "BO_T_DelSur_CC1",
+    "pmin": 65.96,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300011,
+    "name": "BO_uc_DelSur_CC2",
+    "generator": "BO_T_DelSur_CC2",
+    "pmin": 70.32,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300012,
+    "name": "BO_uc_DelSur_CC4",
+    "generator": "BO_T_DelSur_CC4",
+    "pmin": 75.55,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300013,
+    "name": "BO_uc_Guaracachi_CC",
+    "generator": "BO_T_Guaracachi_CC",
+    "pmin": 84.89,
+    "startup_cost": 3000.0,
+    "relax": true
+   },
+   {
+    "uid": 300014,
+    "name": "BO_uc_Guaracachi_GT",
+    "generator": "BO_T_Guaracachi_GT",
+    "pmin": 12.2,
+    "startup_cost": 500.0,
+    "relax": true
+   },
+   {
+    "uid": 300015,
+    "name": "BO_uc_SantaCruz",
+    "generator": "BO_T_SantaCruz",
+    "pmin": 11.27,
+    "startup_cost": 500.0,
+    "relax": true
+   },
+   {
+    "uid": 300016,
+    "name": "BO_uc_ElAlto",
+    "generator": "BO_T_ElAlto",
+    "pmin": 10.61,
+    "startup_cost": 500.0,
+    "relax": true
+   },
+   {
+    "uid": 300017,
+    "name": "BO_uc_Aranjuez",
+    "generator": "BO_T_Aranjuez",
+    "pmin": 10.57,
+    "startup_cost": 200.0,
+    "relax": true
+   },
+   {
+    "uid": 300018,
+    "name": "BO_uc_ValleHermoso",
+    "generator": "BO_T_ValleHermoso",
+    "pmin": 23.17,
+    "startup_cost": 500.0,
+    "relax": true
+   },
+   {
+    "uid": 300019,
+    "name": "BO_uc_Carrasco",
+    "generator": "BO_T_Carrasco",
+    "pmin": 0.0,
+    "startup_cost": 500.0,
+    "relax": true
+   },
+   {
+    "uid": 300020,
+    "name": "BO_uc_BuloBulo",
+    "generator": "BO_T_BuloBulo",
+    "pmin": 25.7,
+    "startup_cost": 1000.0,
+    "relax": true
+   }
+  ],
+  "generator_profile_array": [
+   {
+    "uid": 300001,
+    "name": "BO_gp_Qollpana",
+    "generator": "BO_Qollpana",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300002,
+    "name": "BO_gp_Eolica_Warnes",
+    "generator": "BO_Eolica_Warnes",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300003,
+    "name": "BO_gp_Eolica_SanJulian",
+    "generator": "BO_Eolica_SanJulian",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300004,
+    "name": "BO_gp_Eolica_ElDorado",
+    "generator": "BO_Eolica_ElDorado",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300005,
+    "name": "BO_gp_Solar_Uyuni",
+    "generator": "BO_Solar_Uyuni",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300006,
+    "name": "BO_gp_Solar_Yunchara",
+    "generator": "BO_Solar_Yunchara",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300007,
+    "name": "BO_gp_Solar_Oruro",
+    "generator": "BO_Solar_Oruro",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300008,
+    "name": "BO_gp_Bio_Guabira",
+    "generator": "BO_Bio_Guabira",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300009,
+    "name": "BO_gp_Bio_Unagro",
+    "generator": "BO_Bio_Unagro",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300010,
+    "name": "BO_gp_Bio_Aguai",
+    "generator": "BO_Bio_Aguai",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300011,
+    "name": "BO_gp_Bio_EASBA",
+    "generator": "BO_Bio_EASBA",
+    "profile": "bo_profile"
+   },
+   {
+    "uid": 300012,
+    "name": "BO_gp_H_Quehata",
+    "generator": "BO_H_Quehata",
+    "profile": "bo_profile"
+   }
+  ],
+  "user_constraint_files": [
+   "misicuni.pampl",
+   "san_jacinto.pampl",
+   "misicuni_linear_rule.pampl"
+  ]
+ }
+}
