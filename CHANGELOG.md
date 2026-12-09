@@ -31,9 +31,9 @@ Each release states the minimum gtopt version its cases need.
   `case118_initcond`, the two Guatemala NCP cases and the two Aysén
   distribution cases (132.6 MB -> 5.4 MB).  gtopt reads `.json.zst`
   directly (and falls back from `x.json` to `x.json.zst`); run commands,
-  `catalog.json` and the READMEs name the new files.  The git history was
-  rewritten so the uncompressed copies are gone from every commit
-  (2026-12-09; re-clone, or `git fetch && git reset --hard origin/main`).
+  `catalog.json` and the READMEs name the new files.  The history is
+  not rewritten: git already packs the old plain JSONs to about 7.5 MB,
+  so the change shrinks checkouts, not clones.
 
 ### Added
 
@@ -159,6 +159,10 @@ Each release states the minimum gtopt version its cases need.
 
 ### Fixed
 
+- `aysen_sea`: the run commands (catalog, READMEs) set `input_directory`
+  to the folders holding the parquet data (`case/aysen_sea/`,
+  `case/ldf/aysen_sea_ldf/`, `case/dc_equiv/aysen_sea_dc/`); they stopped
+  with "no input file" before.
 - **Chile PCP cases** (the 14 `pcp_*` weeks): rebuilt with
   `plexos2gtopt` from gtopt master `1d112feb1` (public `3dfa808d8`),
   flags unchanged.  The rebuild picks up the converter changes since the
