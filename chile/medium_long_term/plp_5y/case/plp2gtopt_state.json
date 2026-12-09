@@ -86,7 +86,6 @@
     "cascade_disable_l1": false,
     "cascade_disable_l2": false,
     "demand_fail_cost": null,
-    "state_fail_cost": 1000.0,
     "soft_storage_bounds": false,
     "vert_cost_cap": 500.0,
     "drop_spillway_waterway": false,
@@ -208,7 +207,6 @@
     "emissions_horizon_years": null,
     "model_options": {
       "demand_fail_cost": null,
-      "state_violation_cost": 1000.0,
       "scale_objective": 1.0,
       "use_single_bus": null,
       "use_kirchhoff": true,

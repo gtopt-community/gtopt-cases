@@ -17,6 +17,19 @@ Each release states the minimum gtopt version its cases need.
 
 ### Changed
 
+- **No violated-constraint cost in the cases**: the cases no longer use
+  the removed inputs `model_options.state_violation_cost`, the
+  per-element `scost` of storages or `model_options.elastic_energy_value`.
+  Only `state_violation_cost: 1000` was present: it is dropped from 36
+  case JSONs of the Chile, Peru, Bolivia and interconnection SDDP /
+  cascade cases.  It is also dropped, with the plp2gtopt argument
+  `state_fail_cost`, from 3 `plp2gtopt_state.json` snapshots.  gtopt no longer has a state-violation
+  cost: the SDDP elastic slacks are priced only at `demand_fail_cost`
+  times the element's energy-equivalent factor.  The released gtopt
+  resolves these cases (`demand_fail_cost: 0`) to the built-in 1000
+  USD/MWh, the value they set, so released gtopt gives the same results.
+  Results of SDDP runs with elastic activity may change once a gtopt
+  without the old keys is used.
 - **Committed CSV files of 4 KiB or more are `.csv.zst`** (zstd -19),
   smaller ones plain; `.csv.xz` / `.gz` / `.bz2` / `.lz4` are no longer
   committed.  The 18 `.csv.xz` sources of the Chilean PLP cases and the
