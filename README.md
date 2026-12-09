@@ -120,13 +120,13 @@ Where the source has an open licence its files are kept with the case;
 otherwise the folder holds a recipe that `tools/get_case.py fetch`
 downloads (pinned commit, sha256-checked) and converts on your machine.
 
-| Family | Cases | Source · licence | In this repository |
-|---|---|---|---|
-| [**IEEE**](benchmarks/ieee/README.md) | 3 single-hour DC OPF: RTS-79, RTS-96, IEEE 300 (PJM 5, IEEE 14/30/57/118 and New England 39 moved to [usa/](usa/README.md)) | PGLib-OPF v23.07 · CC BY 4.0 | source + case |
-| [**UnitCommitment.jl**](benchmarks/unitcommitment_jl/README.md) | 3 unit-commitment MIPs (IEEE 14 and 118 buses) | UnitCommitment.jl fixtures · BSD-3-Clause | source + case |
-| [**Sienna**](benchmarks/sienna/README.md) | 7 small PowerSimulations.jl test systems (PJM 5-bus) | Sienna PowerSystemsTestData · no licence | recipe only |
-| [**Distribution**](benchmarks/distribution/README.md) | 2 distribution feeders, loss-minimum reconfiguration (Baran–Wu 33-bus, Mantovani 136-bus) | MATPOWER 8.0 case files · no licence | recipe only |
-| [**Papers**](benchmarks/papers/README.md) | Morales-España and Tejada-Arango (2019), clustered UC: IEEE 39 and 118 buses; Muñoz-Delgado et al. (2021), integrated T&D expansion: 36-node system | CUC-data · no licence; Zenodo companion · CC BY 4.0 | recipe only; source + case |
+| Family | Cases | Source · licence |
+|---|---|---|
+| [**IEEE**](benchmarks/ieee/README.md) | 3 single-hour DC OPF: RTS-79, RTS-96, IEEE 300 | PGLib-OPF v23.07 · CC BY 4.0 |
+| [**UnitCommitment.jl**](benchmarks/unitcommitment_jl/README.md) | 3 unit-commitment MIPs (IEEE 14 and 118 buses) | UnitCommitment.jl fixtures · BSD-3-Clause |
+| [**Sienna**](benchmarks/sienna/README.md) | 7 small PowerSimulations.jl test systems (PJM 5-bus) | Sienna PowerSystemsTestData · no licence |
+| [**Distribution**](benchmarks/distribution/README.md) | 2 distribution feeders, loss-minimum reconfiguration (Baran–Wu 33-bus, Mantovani 136-bus) | MATPOWER 8.0 case files · no licence |
+| [**Papers**](benchmarks/papers/README.md) | Morales-España and Tejada-Arango (2019), clustered UC: IEEE 39 and 118 buses; Muñoz-Delgado et al. (2021), integrated T&D expansion: 36-node system | CUC-data · no licence; Zenodo companion · CC BY 4.0 |
 
 ## What each case contains
 
