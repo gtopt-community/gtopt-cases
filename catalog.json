@@ -13507,11 +13507,11 @@
       ],
       "size": {
         "lp": {
-          "lps": 1,
+          "lps": 7,
           "rows": 16560,
           "cols": 23208,
           "gtopt_revision": "73694b9ab1b6",
-          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+          "note": "per-LP average (one LP per daily stage), from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
         },
         "buses": 243,
         "generators": 140,
