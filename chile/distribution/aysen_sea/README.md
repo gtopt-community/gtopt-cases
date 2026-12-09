@@ -95,11 +95,11 @@ C=$REPO/chile/distribution/aysen_sea/case
 OUT=~/gtopt-cases-out/chile/distribution/aysen_sea
 mkdir -p "$OUT"/{mixed,ldf,dc} && cd "$OUT"
 # DC equivalent, 23 buses (under a second)
-(cd dc && gtopt "$C/dc_equiv/aysen_sea_dc.json" --set input_directory="$C/dc_equiv" -d . --write-out all)
+(cd dc && gtopt "$C/dc_equiv/aysen_sea_dc.json" --set input_directory="$C/dc_equiv/aysen_sea_dc" -d . --write-out all)
 # mixed DC + LinDistFlow, 2,891 buses (minutes)
-(cd mixed && gtopt "$C/aysen_sea.json.zst" --set input_directory="$C" -d . --write-out all)
+(cd mixed && gtopt "$C/aysen_sea.json.zst" --set input_directory="$C/aysen_sea" -d . --write-out all)
 # all LinDistFlow (minutes)
-(cd ldf && gtopt "$C/ldf/aysen_sea_ldf.json.zst" --set input_directory="$C/ldf" -d . --write-out all)
+(cd ldf && gtopt "$C/ldf/aysen_sea_ldf.json.zst" --set input_directory="$C/ldf/aysen_sea_ldf" -d . --write-out all)
 gridrecon2gtopt validate --case-dir "$C" --results mixed --energy \
     --substations Tehuelche Divisadero Baguales Aysen Chacabuco
 ```

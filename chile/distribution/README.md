@@ -33,9 +33,9 @@ ulimit -c unlimited
 REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/chile/distribution/aysen_sea/case
 mkdir -p ~/gtopt-cases-out/aysen_sea && cd ~/gtopt-cases-out/aysen_sea
-gtopt "$C/dc_equiv/aysen_sea_dc.json" --set input_directory="$C/dc_equiv" -d dc   # 23 buses, < 1 s
-gtopt "$C/aysen_sea.json.zst" --set input_directory="$C" -d mixed                     # DC + LinDistFlow, 2,891 buses
-gtopt "$C/ldf/aysen_sea_ldf.json.zst" --set input_directory="$C/ldf" -d ldf            # all LinDistFlow
+gtopt "$C/dc_equiv/aysen_sea_dc.json" --set input_directory="$C/dc_equiv/aysen_sea_dc" -d dc  # 23 buses, < 1 s
+gtopt "$C/aysen_sea.json.zst" --set input_directory="$C/aysen_sea" -d mixed                   # DC + LinDistFlow, 2,891 buses
+gtopt "$C/ldf/aysen_sea_ldf.json.zst" --set input_directory="$C/ldf/aysen_sea_ldf" -d ldf     # all LinDistFlow
 ```
 
 The three files are the same system under three network models:

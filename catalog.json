@@ -13966,7 +13966,7 @@
         "note": "Copied from gtopt cases/aysen_sea (inputs only; the solver outputs of that folder are not copied). Rebuilding needs the public layers listed in the README under <data>. derived/segments.csv and transformers.csv are zstd-compressed here."
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/distribution/aysen_sea/output && cd ~/gtopt-cases-out/chile/distribution/aysen_sea/output && gtopt \"$REPO/chile/distribution/aysen_sea/case/aysen_sea.json.zst\" --set input_directory=\"$REPO/chile/distribution/aysen_sea/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/distribution/aysen_sea/output && cd ~/gtopt-cases-out/chile/distribution/aysen_sea/output && gtopt \"$REPO/chile/distribution/aysen_sea/case/aysen_sea.json.zst\" --set input_directory=\"$REPO/chile/distribution/aysen_sea/case/aysen_sea\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only aysen_sea",
         "output": "~/gtopt-cases-out/chile/distribution/aysen_sea",
         "resources": {
