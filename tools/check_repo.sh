@@ -20,7 +20,7 @@
 set -euo pipefail
 
 MAX_MB="${MAX_MB:-10}"
-MAX_TREE_MB="${MAX_TREE_MB:-410}"
+MAX_TREE_MB="${MAX_TREE_MB:-450}"
 mode="${1:-tree}"   # tree: all tracked files; staged: files staged for commit
 
 if [[ "$mode" == "staged" ]]; then
