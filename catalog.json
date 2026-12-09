@@ -4,7 +4,7 @@
   "disclaimer_summary": "Cases built with gtopt's own conversion tools, verified only as far as the authors can, NOT validated by the publishing institutions; provided AS IS without warranty; never to be used as a reference for analysing official operation scheduling or for financial analysis.",
   "description": "Machine-readable index of the gtopt case collection (INPUTS ONLY: source data, gtopt case inputs and how to run them; no results). One entry per case. Paths are relative to the repo root (case_json relative to the case path); run commands assume REPO=<this checkout>.",
   "collections": {
-    "countries": "Cases of real power systems, by country: <country>/<application>/<case>; data published by system operators, regulators and research groups.",
+    "countries": "Cases of real power systems, by country: <country>/<application>/<case>; data published by system operators, regulators and research groups. The usa/ section (usa/README.md) indexes every US-origin system, including the generic ones kept in benchmarks/.",
     "benchmarks": "Standard test systems, example systems of other tools and published case studies: benchmarks/<family>/<case> (papers: benchmarks/papers/<author_year_topic>/<case>); 'family' names the group; 'country' is null. Open-licence sources are kept in source/; sources without a licence are recipes (source.redistributed false) built by tools/get_case.py fetch."
   },
   "revisions_note": "converter.gtopt_revision, converter.converter_last_change and size.lp.gtopt_revision record the gtopt development revision used for the conversion or the LP-size check (pre-publication history; may not exist in the public repository https://github.com/gtopt-community/gtopt). To rebuild a case, use the named converter from gtopt master of November 2026 or later.",
@@ -9791,13 +9791,12 @@
       "collection": "countries"
     },
     {
-      "id": "benchmarks/ieee/pglib_opf_case118_ieee",
-      "path": "benchmarks/ieee/pglib_opf_case118_ieee",
-      "collection": "benchmarks",
-      "family": "ieee",
+      "id": "usa/dc_opf/pglib_opf_case118_ieee",
+      "path": "usa/dc_opf/pglib_opf_case118_ieee",
+      "collection": "countries",
       "title": "IEEE 118-bus test case (PGLib-OPF v23.07)",
       "date": "snapshot (one hour)",
-      "country": null,
+      "country": "usa",
       "application": "dc_opf",
       "method": "monolithic",
       "case_json": "case/pglib_opf_case118_ieee.json",
@@ -9837,9 +9836,9 @@
         "note": "pp2gtopt (pandapower 3.5.6, matpowercaseframes 2.1.1); needs the matpower extra (pip install -e \"scripts[matpower]\"); quadratic cost terms are dropped (linear coefficient kept)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case118_ieee/output && cd ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case118_ieee/output && gtopt \"$REPO/benchmarks/ieee/pglib_opf_case118_ieee/case/pglib_opf_case118_ieee.json\" --set input_directory=\"$REPO/benchmarks/ieee/pglib_opf_case118_ieee/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case118_ieee/output && cd ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case118_ieee/output && gtopt \"$REPO/usa/dc_opf/pglib_opf_case118_ieee/case/pglib_opf_case118_ieee.json\" --set input_directory=\"$REPO/usa/dc_opf/pglib_opf_case118_ieee/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pglib_opf_case118_ieee",
-        "output": "~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case118_ieee",
+        "output": "~/gtopt-cases-out/usa/dc_opf/pglib_opf_case118_ieee",
         "resources": {
           "class": "small",
           "guide": "single-hour DC OPF; well under a second, < 1 GB RAM"
@@ -9892,16 +9891,16 @@
         "phases": 1,
         "scenarios": 1,
         "horizon_hours": 1.0
-      }
+      },
+      "moved_from": "benchmarks/ieee/pglib_opf_case118_ieee"
     },
     {
-      "id": "benchmarks/ieee/pglib_opf_case14_ieee",
-      "path": "benchmarks/ieee/pglib_opf_case14_ieee",
-      "collection": "benchmarks",
-      "family": "ieee",
+      "id": "usa/dc_opf/pglib_opf_case14_ieee",
+      "path": "usa/dc_opf/pglib_opf_case14_ieee",
+      "collection": "countries",
       "title": "IEEE 14-bus test case (PGLib-OPF v23.07)",
       "date": "snapshot (one hour)",
-      "country": null,
+      "country": "usa",
       "application": "dc_opf",
       "method": "monolithic",
       "case_json": "case/pglib_opf_case14_ieee.json",
@@ -9941,9 +9940,9 @@
         "note": "pp2gtopt (pandapower 3.5.6, matpowercaseframes 2.1.1); needs the matpower extra (pip install -e \"scripts[matpower]\"); quadratic cost terms are dropped (linear coefficient kept)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case14_ieee/output && cd ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case14_ieee/output && gtopt \"$REPO/benchmarks/ieee/pglib_opf_case14_ieee/case/pglib_opf_case14_ieee.json\" --set input_directory=\"$REPO/benchmarks/ieee/pglib_opf_case14_ieee/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case14_ieee/output && cd ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case14_ieee/output && gtopt \"$REPO/usa/dc_opf/pglib_opf_case14_ieee/case/pglib_opf_case14_ieee.json\" --set input_directory=\"$REPO/usa/dc_opf/pglib_opf_case14_ieee/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pglib_opf_case14_ieee",
-        "output": "~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case14_ieee",
+        "output": "~/gtopt-cases-out/usa/dc_opf/pglib_opf_case14_ieee",
         "resources": {
           "class": "small",
           "guide": "single-hour DC OPF; well under a second, < 1 GB RAM"
@@ -9996,7 +9995,8 @@
         "phases": 1,
         "scenarios": 1,
         "horizon_hours": 1.0
-      }
+      },
+      "moved_from": "benchmarks/ieee/pglib_opf_case14_ieee"
     },
     {
       "id": "benchmarks/ieee/pglib_opf_case24_ieee_rts",
@@ -10207,13 +10207,12 @@
       }
     },
     {
-      "id": "benchmarks/ieee/pglib_opf_case30_ieee",
-      "path": "benchmarks/ieee/pglib_opf_case30_ieee",
-      "collection": "benchmarks",
-      "family": "ieee",
+      "id": "usa/dc_opf/pglib_opf_case30_ieee",
+      "path": "usa/dc_opf/pglib_opf_case30_ieee",
+      "collection": "countries",
       "title": "IEEE 30-bus test case (PGLib-OPF v23.07)",
       "date": "snapshot (one hour)",
-      "country": null,
+      "country": "usa",
       "application": "dc_opf",
       "method": "monolithic",
       "case_json": "case/pglib_opf_case30_ieee.json",
@@ -10253,9 +10252,9 @@
         "note": "pp2gtopt (pandapower 3.5.6, matpowercaseframes 2.1.1); needs the matpower extra (pip install -e \"scripts[matpower]\"); quadratic cost terms are dropped (linear coefficient kept)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case30_ieee/output && cd ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case30_ieee/output && gtopt \"$REPO/benchmarks/ieee/pglib_opf_case30_ieee/case/pglib_opf_case30_ieee.json\" --set input_directory=\"$REPO/benchmarks/ieee/pglib_opf_case30_ieee/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case30_ieee/output && cd ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case30_ieee/output && gtopt \"$REPO/usa/dc_opf/pglib_opf_case30_ieee/case/pglib_opf_case30_ieee.json\" --set input_directory=\"$REPO/usa/dc_opf/pglib_opf_case30_ieee/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pglib_opf_case30_ieee",
-        "output": "~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case30_ieee",
+        "output": "~/gtopt-cases-out/usa/dc_opf/pglib_opf_case30_ieee",
         "resources": {
           "class": "small",
           "guide": "single-hour DC OPF; well under a second, < 1 GB RAM"
@@ -10308,16 +10307,16 @@
         "phases": 1,
         "scenarios": 1,
         "horizon_hours": 1.0
-      }
+      },
+      "moved_from": "benchmarks/ieee/pglib_opf_case30_ieee"
     },
     {
-      "id": "benchmarks/ieee/pglib_opf_case39_epri",
-      "path": "benchmarks/ieee/pglib_opf_case39_epri",
-      "collection": "benchmarks",
-      "family": "ieee",
+      "id": "usa/dc_opf/pglib_opf_case39_epri",
+      "path": "usa/dc_opf/pglib_opf_case39_epri",
+      "collection": "countries",
       "title": "New England 39-bus system (PGLib-OPF v23.07)",
       "date": "snapshot (one hour)",
-      "country": null,
+      "country": "usa",
       "application": "dc_opf",
       "method": "monolithic",
       "case_json": "case/pglib_opf_case39_epri.json",
@@ -10357,9 +10356,9 @@
         "note": "pp2gtopt (pandapower 3.5.6, matpowercaseframes 2.1.1); needs the matpower extra (pip install -e \"scripts[matpower]\"); quadratic cost terms are dropped (linear coefficient kept)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case39_epri/output && cd ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case39_epri/output && gtopt \"$REPO/benchmarks/ieee/pglib_opf_case39_epri/case/pglib_opf_case39_epri.json\" --set input_directory=\"$REPO/benchmarks/ieee/pglib_opf_case39_epri/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case39_epri/output && cd ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case39_epri/output && gtopt \"$REPO/usa/dc_opf/pglib_opf_case39_epri/case/pglib_opf_case39_epri.json\" --set input_directory=\"$REPO/usa/dc_opf/pglib_opf_case39_epri/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pglib_opf_case39_epri",
-        "output": "~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case39_epri",
+        "output": "~/gtopt-cases-out/usa/dc_opf/pglib_opf_case39_epri",
         "resources": {
           "class": "small",
           "guide": "single-hour DC OPF; well under a second, < 1 GB RAM"
@@ -10412,16 +10411,16 @@
         "phases": 1,
         "scenarios": 1,
         "horizon_hours": 1.0
-      }
+      },
+      "moved_from": "benchmarks/ieee/pglib_opf_case39_epri"
     },
     {
-      "id": "benchmarks/ieee/pglib_opf_case57_ieee",
-      "path": "benchmarks/ieee/pglib_opf_case57_ieee",
-      "collection": "benchmarks",
-      "family": "ieee",
+      "id": "usa/dc_opf/pglib_opf_case57_ieee",
+      "path": "usa/dc_opf/pglib_opf_case57_ieee",
+      "collection": "countries",
       "title": "IEEE 57-bus test case (PGLib-OPF v23.07)",
       "date": "snapshot (one hour)",
-      "country": null,
+      "country": "usa",
       "application": "dc_opf",
       "method": "monolithic",
       "case_json": "case/pglib_opf_case57_ieee.json",
@@ -10461,9 +10460,9 @@
         "note": "pp2gtopt (pandapower 3.5.6, matpowercaseframes 2.1.1); needs the matpower extra (pip install -e \"scripts[matpower]\"); quadratic cost terms are dropped (linear coefficient kept)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case57_ieee/output && cd ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case57_ieee/output && gtopt \"$REPO/benchmarks/ieee/pglib_opf_case57_ieee/case/pglib_opf_case57_ieee.json\" --set input_directory=\"$REPO/benchmarks/ieee/pglib_opf_case57_ieee/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case57_ieee/output && cd ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case57_ieee/output && gtopt \"$REPO/usa/dc_opf/pglib_opf_case57_ieee/case/pglib_opf_case57_ieee.json\" --set input_directory=\"$REPO/usa/dc_opf/pglib_opf_case57_ieee/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pglib_opf_case57_ieee",
-        "output": "~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case57_ieee",
+        "output": "~/gtopt-cases-out/usa/dc_opf/pglib_opf_case57_ieee",
         "resources": {
           "class": "small",
           "guide": "single-hour DC OPF; well under a second, < 1 GB RAM"
@@ -10516,16 +10515,16 @@
         "phases": 1,
         "scenarios": 1,
         "horizon_hours": 1.0
-      }
+      },
+      "moved_from": "benchmarks/ieee/pglib_opf_case57_ieee"
     },
     {
-      "id": "benchmarks/ieee/pglib_opf_case5_pjm",
-      "path": "benchmarks/ieee/pglib_opf_case5_pjm",
-      "collection": "benchmarks",
-      "family": "ieee",
+      "id": "usa/dc_opf/pglib_opf_case5_pjm",
+      "path": "usa/dc_opf/pglib_opf_case5_pjm",
+      "collection": "countries",
       "title": "PJM 5-bus system (PGLib-OPF v23.07)",
       "date": "snapshot (one hour)",
-      "country": null,
+      "country": "usa",
       "application": "dc_opf",
       "method": "monolithic",
       "case_json": "case/pglib_opf_case5_pjm.json",
@@ -10565,9 +10564,9 @@
         "note": "pp2gtopt (pandapower 3.5.6, matpowercaseframes 2.1.1); needs the matpower extra (pip install -e \"scripts[matpower]\"); quadratic cost terms are dropped (linear coefficient kept)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case5_pjm/output && cd ~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case5_pjm/output && gtopt \"$REPO/benchmarks/ieee/pglib_opf_case5_pjm/case/pglib_opf_case5_pjm.json\" --set input_directory=\"$REPO/benchmarks/ieee/pglib_opf_case5_pjm/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case5_pjm/output && cd ~/gtopt-cases-out/usa/dc_opf/pglib_opf_case5_pjm/output && gtopt \"$REPO/usa/dc_opf/pglib_opf_case5_pjm/case/pglib_opf_case5_pjm.json\" --set input_directory=\"$REPO/usa/dc_opf/pglib_opf_case5_pjm/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pglib_opf_case5_pjm",
-        "output": "~/gtopt-cases-out/benchmarks/ieee/pglib_opf_case5_pjm",
+        "output": "~/gtopt-cases-out/usa/dc_opf/pglib_opf_case5_pjm",
         "resources": {
           "class": "small",
           "guide": "single-hour DC OPF; well under a second, < 1 GB RAM"
@@ -10620,7 +10619,8 @@
         "phases": 1,
         "scenarios": 1,
         "horizon_hours": 1.0
-      }
+      },
+      "moved_from": "benchmarks/ieee/pglib_opf_case5_pjm"
     },
     {
       "id": "benchmarks/ieee/pglib_opf_case73_ieee_rts",
@@ -11012,13 +11012,12 @@
       }
     },
     {
-      "id": "benchmarks/nrel/nrel118_2024w01",
-      "path": "benchmarks/nrel/nrel118_2024w01",
-      "collection": "benchmarks",
-      "family": "nrel",
+      "id": "usa/production_cost/nrel118_2024w01",
+      "path": "usa/production_cost/nrel118_2024w01",
+      "collection": "countries",
       "title": "NREL-118 extended IEEE 118-bus system, first week (hourly)",
       "date": "week 1 of the NREL-118 year (168 h, daily stages)",
-      "country": null,
+      "country": "usa",
       "application": "production_cost",
       "method": "monolithic",
       "case_json": "case/nrel118_2024w01.json",
@@ -11064,9 +11063,9 @@
         "note": "nrel118_to_gtopt defaults: LP economic dispatch (no commitment), Sienna fuel prices, monolithic, 168 hourly blocks in 7 daily stages"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/nrel/nrel118_2024w01/output && cd ~/gtopt-cases-out/benchmarks/nrel/nrel118_2024w01/output && gtopt \"$REPO/benchmarks/nrel/nrel118_2024w01/case/nrel118_2024w01.json\" --set input_directory=\"$REPO/benchmarks/nrel/nrel118_2024w01/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/usa/production_cost/nrel118_2024w01/output && cd ~/gtopt-cases-out/usa/production_cost/nrel118_2024w01/output && gtopt \"$REPO/usa/production_cost/nrel118_2024w01/case/nrel118_2024w01.json\" --set input_directory=\"$REPO/usa/production_cost/nrel118_2024w01/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only nrel118_2024w01",
-        "output": "~/gtopt-cases-out/benchmarks/nrel/nrel118_2024w01",
+        "output": "~/gtopt-cases-out/usa/production_cost/nrel118_2024w01",
         "resources": {
           "class": "small",
           "guide": "LP of one week, 118 buses, 327 units; seconds, < 2 GB RAM"
@@ -11119,7 +11118,8 @@
         "phases": 7,
         "scenarios": 1,
         "horizon_hours": 168.0
-      }
+      },
+      "moved_from": "benchmarks/nrel/nrel118_2024w01"
     },
     {
       "id": "benchmarks/sienna/batt_test_case_b",

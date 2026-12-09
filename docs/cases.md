@@ -316,16 +316,16 @@ sources are kept with their case, the others are recipes that
 |---|---|---:|---:|---:|---|
 | [distribution/case136ma](../benchmarks/distribution/case136ma) | distribution | 136 | 1 | 3,216 | recipe only |
 | [distribution/case33bw](../benchmarks/distribution/case33bw) | distribution | 33 | 1 | 765 | recipe only |
-| [ieee/pglib_opf_case118_ieee](../benchmarks/ieee/pglib_opf_case118_ieee) | dc_opf | 118 | 1 | 187 | source + case |
-| [ieee/pglib_opf_case14_ieee](../benchmarks/ieee/pglib_opf_case14_ieee) | dc_opf | 14 | 1 | 21 | source + case |
+| [usa/pglib_opf_case118_ieee](../usa/dc_opf/pglib_opf_case118_ieee) | dc_opf | 118 | 1 | 187 | source + case |
+| [usa/pglib_opf_case14_ieee](../usa/dc_opf/pglib_opf_case14_ieee) | dc_opf | 14 | 1 | 21 | source + case |
 | [ieee/pglib_opf_case24_ieee_rts](../benchmarks/ieee/pglib_opf_case24_ieee_rts) | dc_opf | 24 | 1 | 39 | source + case |
 | [ieee/pglib_opf_case300_ieee](../benchmarks/ieee/pglib_opf_case300_ieee) | dc_opf | 300 | 1 | 412 | source + case |
-| [ieee/pglib_opf_case30_ieee](../benchmarks/ieee/pglib_opf_case30_ieee) | dc_opf | 30 | 1 | 42 | source + case |
-| [ieee/pglib_opf_case39_epri](../benchmarks/ieee/pglib_opf_case39_epri) | dc_opf | 39 | 1 | 47 | source + case |
-| [ieee/pglib_opf_case57_ieee](../benchmarks/ieee/pglib_opf_case57_ieee) | dc_opf | 57 | 1 | 81 | source + case |
-| [ieee/pglib_opf_case5_pjm](../benchmarks/ieee/pglib_opf_case5_pjm) | dc_opf | 5 | 1 | 7 | source + case |
+| [usa/pglib_opf_case30_ieee](../usa/dc_opf/pglib_opf_case30_ieee) | dc_opf | 30 | 1 | 42 | source + case |
+| [usa/pglib_opf_case39_epri](../usa/dc_opf/pglib_opf_case39_epri) | dc_opf | 39 | 1 | 47 | source + case |
+| [usa/pglib_opf_case57_ieee](../usa/dc_opf/pglib_opf_case57_ieee) | dc_opf | 57 | 1 | 81 | source + case |
+| [usa/pglib_opf_case5_pjm](../usa/dc_opf/pglib_opf_case5_pjm) | dc_opf | 5 | 1 | 7 | source + case |
 | [ieee/pglib_opf_case73_ieee_rts](../benchmarks/ieee/pglib_opf_case73_ieee_rts) | dc_opf | 73 | 1 | 121 | source + case |
-| [nrel/nrel118_2024w01](../benchmarks/nrel/nrel118_2024w01) | production_cost | 118 | 168 | 54,096 | recipe only |
+| [usa/nrel118_2024w01](../usa/production_cost/nrel118_2024w01) | production_cost | 118 | 168 | 54,096 | recipe only |
 | [papers/morales_espana_2019_cuc/ieee118](../benchmarks/papers/morales_espana_2019_cuc/ieee118) | unit_commitment | 118 | 24 | — | recipe only |
 | [papers/morales_espana_2019_cuc/ieee39](../benchmarks/papers/morales_espana_2019_cuc/ieee39) | unit_commitment | 30 | 24 | — | recipe only |
 | [papers/munoz_delgado_2021_itdep/itdep36](../benchmarks/papers/munoz_delgado_2021_itdep/itdep36) | expansion | 36 | 420 | 187,530 | source + case |

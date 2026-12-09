@@ -15,15 +15,18 @@ for each file.  The Polish system `case3375wp` is in
 
 | Case | What | Network | Application | In this repository |
 |---|---|---|---|---|
-| [pglib_opf_case118_ieee](pglib_opf_case118_ieee/README.md) | IEEE 118-bus test case (PGLib-OPF v23.07) | 118 buses | dc_opf | source + case |
-| [pglib_opf_case14_ieee](pglib_opf_case14_ieee/README.md) | IEEE 14-bus test case (PGLib-OPF v23.07) | 14 buses | dc_opf | source + case |
+| [pglib_opf_case118_ieee](../../usa/dc_opf/pglib_opf_case118_ieee/README.md) (**moved to** `usa/dc_opf/pglib_opf_case118_ieee`) | IEEE 118-bus test case (PGLib-OPF v23.07) | 118 buses | dc_opf | source + case |
+| [pglib_opf_case14_ieee](../../usa/dc_opf/pglib_opf_case14_ieee/README.md) (**moved to** `usa/dc_opf/pglib_opf_case14_ieee`) | IEEE 14-bus test case (PGLib-OPF v23.07) | 14 buses | dc_opf | source + case |
 | [pglib_opf_case24_ieee_rts](pglib_opf_case24_ieee_rts/README.md) | IEEE Reliability Test System 1979 (24 buses) (PGLib-OPF v23.07) | 24 buses | dc_opf | source + case |
 | [pglib_opf_case300_ieee](pglib_opf_case300_ieee/README.md) | IEEE 300-bus test case (PGLib-OPF v23.07) | 300 buses | dc_opf | source + case |
-| [pglib_opf_case30_ieee](pglib_opf_case30_ieee/README.md) | IEEE 30-bus test case (PGLib-OPF v23.07) | 30 buses | dc_opf | source + case |
-| [pglib_opf_case39_epri](pglib_opf_case39_epri/README.md) | New England 39-bus system (PGLib-OPF v23.07) | 39 buses | dc_opf | source + case |
-| [pglib_opf_case57_ieee](pglib_opf_case57_ieee/README.md) | IEEE 57-bus test case (PGLib-OPF v23.07) | 57 buses | dc_opf | source + case |
-| [pglib_opf_case5_pjm](pglib_opf_case5_pjm/README.md) | PJM 5-bus system (PGLib-OPF v23.07) | 5 buses | dc_opf | source + case |
+| [pglib_opf_case30_ieee](../../usa/dc_opf/pglib_opf_case30_ieee/README.md) (**moved to** `usa/dc_opf/pglib_opf_case30_ieee`) | IEEE 30-bus test case (PGLib-OPF v23.07) | 30 buses | dc_opf | source + case |
+| [pglib_opf_case39_epri](../../usa/dc_opf/pglib_opf_case39_epri/README.md) (**moved to** `usa/dc_opf/pglib_opf_case39_epri`) | New England 39-bus system (PGLib-OPF v23.07) | 39 buses | dc_opf | source + case |
+| [pglib_opf_case57_ieee](../../usa/dc_opf/pglib_opf_case57_ieee/README.md) (**moved to** `usa/dc_opf/pglib_opf_case57_ieee`) | IEEE 57-bus test case (PGLib-OPF v23.07) | 57 buses | dc_opf | source + case |
+| [pglib_opf_case5_pjm](../../usa/dc_opf/pglib_opf_case5_pjm/README.md) (**moved to** `usa/dc_opf/pglib_opf_case5_pjm`) | PJM 5-bus system (PGLib-OPF v23.07) | 5 buses | dc_opf | source + case |
 | [pglib_opf_case73_ieee_rts](pglib_opf_case73_ieee_rts/README.md) | IEEE Reliability Test System 1996 (73 buses, three areas) (PGLib-OPF v23.07) | 73 buses | dc_opf | source + case |
+
+Cases that represent a US region or real (historical) system moved to the
+[USA section](../../usa/README.md) (December 2026); their rows point there.
 
 Licence, citation and the exact converter command of each case are in its
 README; machine-readable provenance is in [`catalog.json`](../../catalog.json).

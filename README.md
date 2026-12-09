@@ -23,8 +23,8 @@ and research groups, plus standard benchmark systems.  Needs gtopt
 
 ## Contents
 
-- **[Real systems](#countries)** from six countries (Australia, Chile,
-  Guatemala, Ireland, Peru, Poland): unit commitment and dispatch,
+- **[Real systems](#countries)** from the countries below (Australia, Bolivia,
+  Chile, Colombia, Guatemala, Ireland, Peru, Poland, United States): unit commitment and dispatch,
   hydrothermal SDDP, transmission planning bases, DC OPF and a hybrid
   transmission + distribution system (Aysén, Chile), built from data
   published by system operators and regulators.
@@ -55,6 +55,7 @@ flow.
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [**Ireland**](ireland/README.md) | SEM · SEM Committee (CRU, UR) | 4 weekly unit commitments, one per season of 2025 (PLEXOS), 116 units, 58–69 with commitment; recipe only, fetched and converted on demand |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [**Peru**](peru/README.md) | SEIN · COES | 4 annual SDDP cases (2026-2029 reserve-margin study)<br>1 SDDP of 2026: national base of the cross-border cases |
 | <img src="https://flagcdn.com/w40/pl.png" width="28" align="absmiddle" alt="🇵🇱"> [**Poland**](poland/README.md) | Polish grid · R. Korab / MATPOWER | 1 DC OPF of 3,374 buses |
+| <img src="https://flagcdn.com/w40/us.png" width="28" align="absmiddle" alt="🇺🇸"> [**United States**](usa/README.md) | Historical AEP (IEEE 14/30/57/118), New England 39, PJM example, NREL-118 · IEEE, PGLib-OPF, NREL | 6 single-hour DC OPF (PGLib-OPF) · 1 weekly production cost (NREL-118, recipe only); the [USA section](usa/README.md) indexes every US-origin system, says which region each represents, and lists the generic ones kept in benchmarks/ |
 | [**Interconnections**](interconnections/README.md) | Two or more systems joined by international links · data of the countries above | Chile – Bolivia (SEN + SIN · CEN, CNDC): 1 SDDP cascade of 2026, monthly; inputs published, variants S0 (no link) and A2 150 MW (Litio – Conchi AC line)<br>Chile – Peru (SEN + SEIN · CEN, COES): 1 SDDP cascade of 2026, monthly; inputs published, variants S0 (no link) and HVDC 1500 MW (Kimal – Montalvo); 200 MW back-to-back (Parinacota – Los Héroes) and HVDC 1000 MW planned, not yet built |
 
 ### Model size
@@ -108,9 +109,9 @@ downloads (pinned commit, sha256-checked) and converts on your machine.
 
 | Family | Cases | Source · licence | In this repository |
 |---|---|---|---|
-| [**IEEE**](benchmarks/ieee/README.md) | 9 single-hour DC OPF, 5 to 300 buses (PJM 5, IEEE 14, 30, 57, 118, 300, RTS-79, RTS-96, New England 39) | PGLib-OPF v23.07 · CC BY 4.0 | source + case |
+| [**IEEE**](benchmarks/ieee/README.md) | 3 single-hour DC OPF: RTS-79, RTS-96, IEEE 300 (PJM 5, IEEE 14/30/57/118 and New England 39 moved to [usa/](usa/README.md)) | PGLib-OPF v23.07 · CC BY 4.0 | source + case |
 | [**UnitCommitment.jl**](benchmarks/unitcommitment_jl/README.md) | 3 unit-commitment MIPs (IEEE 14 and 118 buses) | UnitCommitment.jl fixtures · BSD-3-Clause | source + case |
-| [**NREL**](benchmarks/nrel/README.md) | NREL-118, one week hourly | Sienna PowerSystemsTestData · no licence | recipe only |
+| [**NREL**](benchmarks/nrel/README.md) | NREL-118 moved to [usa/](usa/README.md) | Sienna PowerSystemsTestData · no licence | recipe only |
 | [**Sienna**](benchmarks/sienna/README.md) | 7 small PowerSimulations.jl test systems (PJM 5-bus) | Sienna PowerSystemsTestData · no licence | recipe only |
 | [**Distribution**](benchmarks/distribution/README.md) | 2 distribution feeders, loss-minimum reconfiguration (Baran–Wu 33-bus, Mantovani 136-bus) | MATPOWER 8.0 case files · no licence | recipe only |
 | [**Papers**](benchmarks/papers/README.md) | Morales-España and Tejada-Arango (2019), clustered UC: IEEE 39 and 118 buses; Muñoz-Delgado et al. (2021), integrated T&D expansion: 36-node system | CUC-data · no licence; Zenodo companion · CC BY 4.0 | recipe only; source + case |
