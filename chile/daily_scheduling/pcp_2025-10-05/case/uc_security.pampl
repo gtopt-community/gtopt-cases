@@ -13,7 +13,7 @@
 # ========================================================================
 
 # Penalty tiers — per-unit slack cost [$/unit]:
-param soft_floor_penalty = 10;
+param security_soft_floor_penalty = 10;
 
 # Visible slack columns — one per soft constraint.
 var slack_SD_2025029589_Gx_Complejo_Tocopilla;
@@ -757,7 +757,7 @@ inactive constraint SD_2025028622_PAzucar_PSierra:
 
 # PLEXOS Constraint 'SD_2025029589_Gx_Complejo_Tocopilla': Σ generator dispatch [MW] + commitment status [0/1] ≤ 10000 — consolidated from 11 PLEXOS member(s); 4 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025029589_Gx_Complejo_Tocopilla' (per-block; see UserConstraint/slack_sol.parquet["SD_2025029589_Gx_Complejo_Tocopilla"])
-constraint SD_2025029589_Gx_Complejo_Tocopilla penalty soft_floor_penalty:
+constraint SD_2025029589_Gx_Complejo_Tocopilla penalty security_soft_floor_penalty:
   1 * generator("TOCOPILLA_U16-TG_GNL_A").generation + 1 * generator("TOCOPILLA_U16-TG_GNL_B").generation + 1 * generator("TOCOPILLA_U16-TG+TV_GNL_A").generation + 1 * generator("TOCOPILLA_U16-TG+TV_GNL_B").generation + 0.3 * commitment("uc_TOCOPILLA_TG3_CA_GNL").status + 5.486 * commitment("uc_TOCOPILLA_U16_CA_GNL").status + 7.065 * commitment("uc_TOCOPILLA_U16_CC_GNL").status <= 10000;
 
 # PLEXOS Constraint 'SD_2025030630_Gx_SE_Andes': pure-line-flow constraint with RHS=10000 ≥ 10000 sentinel (contingency inactive at this run date).  Inactive stub keeps the LP well-conditioned while preserving the constraint name for audit / follow-up activation.  (File: DBSEN_PRGDIARIO.xml)
@@ -1066,7 +1066,7 @@ inactive constraint SD_2025080929_Polpaico_ESalto_NLampa_CNavia:
 
 # PLEXOS Constraint 'SD_2025079839_Gx_Vinales_Celco': Σ generator dispatch [MW] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025079839_Gx_Vinales_Celco' (per-block; see UserConstraint/slack_sol.parquet["SD_2025079839_Gx_Vinales_Celco"])
-constraint SD_2025079839_Gx_Vinales_Celco penalty soft_floor_penalty:
+constraint SD_2025079839_Gx_Vinales_Celco penalty security_soft_floor_penalty:
   1 * generator("VINALES_BL2").generation + 1 * generator("VINALES_BL1").generation + 1 * generator("CELCO_BL1").generation + 1 * generator("CELCO_BL2").generation >= 0;
 
 # PLEXOS Constraint 'SD_2025079667_Gx_Pullinque_Lautaro': Σ generator dispatch [MW] ≥ 0 (File: DBSEN_PRGDIARIO.xml)

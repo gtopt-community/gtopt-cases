@@ -13,7 +13,7 @@
 # ========================================================================
 
 # Penalty tiers — per-unit slack cost [$/unit]:
-param soft_floor_penalty = 10;
+param comparison_soft_floor_penalty = 10;
 
 # Visible slack columns — one per soft constraint.
 var slack_TxJadresic_Comparison;
@@ -112,5 +112,5 @@ constraint TOCOPILLA_U16_GNL_Comparison:
 
 # PLEXOS Constraint 'TxJadresic_Comparison': Σ line flow [MW] + decision variable ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_TxJadresic_Comparison' (per-block; see UserConstraint/slack_sol.parquet["TxJadresic_Comparison"])
-constraint TxJadresic_Comparison penalty soft_floor_penalty:
+constraint TxJadresic_Comparison penalty comparison_soft_floor_penalty:
   1 * line("Jadresic500->Jadresic220").flow - 1 * decision_variable("limited_generation_group").value + 1 * decision_variable("MaxInjection_SEN").value >= 0;

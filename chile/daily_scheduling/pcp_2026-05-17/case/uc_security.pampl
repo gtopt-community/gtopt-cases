@@ -13,7 +13,7 @@
 # ========================================================================
 
 # Penalty tiers — per-unit slack cost [$/unit]:
-param soft_floor_penalty = 10;
+param security_soft_floor_penalty = 10;
 
 # Visible slack columns — one per soft constraint.
 var slack_SD_2026047000_Gx_Vinales_Celco;
@@ -1053,7 +1053,7 @@ inactive constraint SD_2025080929_Polpaico_ESalto_NLampa_CNavia:
 
 # PLEXOS Constraint 'SD_2026047000_Gx_Vinales_Celco': Σ generator dispatch [MW] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2026047000_Gx_Vinales_Celco' (per-block; see UserConstraint/slack_sol.parquet["SD_2026047000_Gx_Vinales_Celco"])
-constraint SD_2026047000_Gx_Vinales_Celco penalty soft_floor_penalty rhs [0, 0, 0, 0, 0, 0, 0, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:
+constraint SD_2026047000_Gx_Vinales_Celco penalty security_soft_floor_penalty rhs [0, 0, 0, 0, 0, 0, 0, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:
   1 * generator("VINALES_BL2").generation + 1 * generator("VINALES_BL1").generation + 1 * generator("CELCO_BL1").generation + 1 * generator("CELCO_BL2").generation >= 0;
 
 # PLEXOS Constraint 'SD_2025079667_Gx_Pullinque_Lautaro': Σ generator dispatch [MW] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
@@ -1518,7 +1518,7 @@ inactive constraint SD_2026029024_Changos_IEM_CTM3:
 
 # PLEXOS Constraint 'SD_2026040847_GxTamaya_BESSTamaya': Σ generator dispatch [MW] + battery charge/discharge [MW] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2026040847_GxTamaya_BESSTamaya' (per-block; see UserConstraint/slack_sol.parquet["SD_2026040847_GxTamaya_BESSTamaya"])
-constraint SD_2026040847_GxTamaya_BESSTamaya penalty soft_floor_penalty:
+constraint SD_2026040847_GxTamaya_BESSTamaya penalty security_soft_floor_penalty:
   1 * generator("TAMAYA_FV").generation - 1 * battery("BAT_TAMAYA_FV").charge >= 0;
 
 # PLEXOS Constraint 'SD_2026037383_NvaCardones_NvaMaitenc_Algarrobal_II': pure-line-flow constraint with RHS=10000 ≥ 10000 sentinel (contingency inactive at this run date).  Inactive stub keeps the LP well-conditioned while preserving the constraint name for audit / follow-up activation.  (File: DBSEN_PRGDIARIO.xml)

@@ -13,8 +13,8 @@
 # ========================================================================
 
 # Penalty tiers — per-unit slack cost [$/unit]:
-param soft_floor_penalty = 10;
-param penalty_1000 = 1000;
+param operational_soft_floor_penalty = 10;
+param operational_penalty_1000 = 1000;
 
 # Visible slack columns — one per soft constraint.
 var slack_ANGOSTURAeco;
@@ -51,12 +51,12 @@ inactive constraint ANGmax:
 
 # PLEXOS Constraint 'ANGOSTURAeco': Σ generator dispatch [MW] ≥ 38.5 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_ANGOSTURAeco' (per-block; see UserConstraint/slack_sol.parquet["ANGOSTURAeco"])
-constraint ANGOSTURAeco penalty soft_floor_penalty:
+constraint ANGOSTURAeco penalty operational_soft_floor_penalty:
   1 * generator("ANGOSTURA_U1").generation + 1 * generator("ANGOSTURA_U2").generation + 1 * generator("ANGOSTURA_U3").generation + 0.43 * waterway("Vert_ANGOSTURA").flow >= 38.5;
 
 # PLEXOS Constraint 'ANGOSTURAmaxramp': Σ generator dispatch [MW] ≤ 330 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_ANGOSTURAmaxramp' (per-block; see UserConstraint/slack_sol.parquet["ANGOSTURAmaxramp"])
-constraint ANGOSTURAmaxramp penalty soft_floor_penalty:
+constraint ANGOSTURAmaxramp penalty operational_soft_floor_penalty:
   1 * generator("ANGOSTURA_U1").generation - 1 * generator("ANGOSTURA_U1").generation_prev + 1 * generator("ANGOSTURA_U2").generation - 1 * generator("ANGOSTURA_U2").generation_prev + 1 * generator("ANGOSTURA_U3").generation - 1 * generator("ANGOSTURA_U3").generation_prev <= 330;
 
 # PLEXOS Constraint 'ANGOSTURAmin': Σ generator dispatch [MW] + commitment status [0/1] ≥ -1 — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -65,7 +65,7 @@ inactive constraint ANGOSTURAmin:
 
 # PLEXOS Constraint 'ANTUCO_PMax': generator dispatch [MW] ≤ 292.074 — consolidated from 2 PLEXOS member(s); 1 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_ANTUCO_PMax' (per-block; see UserConstraint/slack_sol.parquet["ANTUCO_PMax"])
-constraint ANTUCO_PMax penalty soft_floor_penalty:
+constraint ANTUCO_PMax penalty operational_soft_floor_penalty:
   1 * generator("ANTUCO_U1").generation <= 292.074;
 
 # PLEXOS Constraint 'ANTUCOmax': generator dispatch [MW] ≤ 137 — consolidated from 2 PLEXOS member(s); 1 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -123,7 +123,7 @@ constraint CFRS_COLBUN:
 # PLEXOS Constraint 'CFRS_PEHUENCHE': Σ reserve provision [MW] ≥ 51515.1 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_CFRS_PEHUENCHE' (per-block; see UserConstraint/slack_sol.parquet["CFRS_PEHUENCHE"])
 #   directive: kind=reserve_prov_sum
-constraint CFRS_PEHUENCHE penalty penalty_1000:
+constraint CFRS_PEHUENCHE penalty operational_penalty_1000:
   -1 * reserve_provision("provision_PEHUENCHE_U1").up - 1 * reserve_provision("provision_PEHUENCHE_U2").up - 1 * reserve_provision("provision_PEHUENCHE_U1").up - 1 * reserve_provision("provision_PEHUENCHE_U2").up - 1 * reserve_provision("provision_PEHUENCHE_U1").up - 1 * reserve_provision("provision_PEHUENCHE_U2").up + 41.76 * reservoir("PEHUENCHE").efin >= 51515.1;
 
 # PLEXOS Constraint 'Charrua_EntreRios': line flow [MW] ≤ 3000 — consolidated from 2 PLEXOS member(s); 1 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
@@ -140,7 +140,7 @@ inactive constraint Coast_Region:
 
 # PLEXOS Constraint 'COLBUNmax': Σ generator dispatch [MW] ≤ 457 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_COLBUNmax' (per-block; see UserConstraint/slack_sol.parquet["COLBUNmax"])
-constraint COLBUNmax penalty soft_floor_penalty:
+constraint COLBUNmax penalty operational_soft_floor_penalty:
   1 * generator("COLBUN_U1").generation + 1 * generator("COLBUN_U2").generation <= 457;
 
 # PLEXOS Constraint 'Commit_Atacama_1_CC': Σ commitment status [0/1] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
@@ -309,17 +309,17 @@ constraint Inertia_Calculation_e1:
 
 # PLEXOS Constraint 'Inertia_Calculation_e2': Σ commitment status [0/1] + decision variable ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_Inertia_Calculation_e2' (per-block; see UserConstraint/slack_sol.parquet["Inertia_Calculation_e2"])
-constraint Inertia_Calculation_e2 penalty soft_floor_penalty:
+constraint Inertia_Calculation_e2 penalty operational_soft_floor_penalty:
   -1000 * decision_variable("Inertia_NR").value + 1134.65 * commitment("uc_ANDINA").status + 1584 * commitment("uc_ANGAMOS_1").status + 1584 * commitment("uc_ANGAMOS_2").status + 998.25 * commitment("uc_ATA-TG1A_GN_A").status + 998.25 * commitment("uc_ATA-TG1A_GN_B").status + 1988.25 * commitment("uc_ATA-TG1A+0.5TV1C_GN_A").status + 1988.25 * commitment("uc_ATA-TG1A+0.5TV1C_GN_B").status + 998.25 * commitment("uc_ATA-TG2A_GN_A").status + 998.25 * commitment("uc_ATA-TG2A_GN_B").status + 1988.25 * commitment("uc_ATA-TG2A+0.5TV2C_DIE").status + 1988.25 * commitment("uc_ATA-TG2A+0.5TV2C_GN_A").status + 1988.25 * commitment("uc_ATA-TG2A+0.5TV2C_GN_B").status + 2986.5 * commitment("uc_ATA-TG2A+TG2B+TV2C_GN_A").status + 2986.5 * commitment("uc_ATA-TG2A+TG2B+TV2C_GN_B").status + 998.25 * commitment("uc_ATA-TG2B_GN_A").status + 998.25 * commitment("uc_ATA-TG2B_GN_B").status + 1988.25 * commitment("uc_ATA-TG2B+0.5TV2C_GN_A").status + 1988.25 * commitment("uc_ATA-TG2B+0.5TV2C_GN_B").status + 9.3075 * commitment("uc_CAVANCHA").status + 46.624 * commitment("uc_CHAPIQUINA").status + 1273.8 * commitment("uc_COCHRANE_2").status + 1134.65 * commitment("uc_HORNITOS").status + 2413.32 * commitment("uc_IE_MEJILLONES").status + 1482.75 * commitment("uc_KELAR-TG1_DIE").status + 2867.29 * commitment("uc_KELAR-TG1+0.5TV_DIE").status + 4350.04 * commitment("uc_KELAR-TG1+TG2+TV_DIE").status + 1482.75 * commitment("uc_KELAR-TG2_DIE").status + 2867.29 * commitment("uc_KELAR-TG2+0.5TV_DIE").status + 723.65 * commitment("uc_MEJILLONES_1").status + 789.2 * commitment("uc_MEJILLONES_2").status + 86.736 * commitment("uc_PAS_MEJILLONES").status + 3065 * commitment("uc_TOCOPILLA_U16-TG_GN_A").status + 3065 * commitment("uc_TOCOPILLA_U16-TG_GNL_A").status + 3065 * commitment("uc_TOCOPILLA_U16-TG+TV_GN_A").status + 3065 * commitment("uc_TOCOPILLA_U16-TG+TV_GNL_A").status >= 0;
 
 # PLEXOS Constraint 'InertiaCommitGuacolda': Σ commitment status [0/1] + decision variable ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_InertiaCommitGuacolda' (per-block; see UserConstraint/slack_sol.parquet["InertiaCommitGuacolda"])
-constraint InertiaCommitGuacolda penalty soft_floor_penalty:
+constraint InertiaCommitGuacolda penalty operational_soft_floor_penalty:
   -2 * decision_variable("InertiaGuacolda").value + 1 * commitment("uc_GUACOLDA_1").status + 1 * commitment("uc_GUACOLDA_2").status + 1 * commitment("uc_GUACOLDA_3").status + 1 * commitment("uc_GUACOLDA_4").status + 1 * commitment("uc_GUACOLDA_5").status >= 0;
 
 # PLEXOS Constraint 'InertiaCommitGuacolda2': Σ commitment status [0/1] + decision variable ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_InertiaCommitGuacolda2' (per-block; see UserConstraint/slack_sol.parquet["InertiaCommitGuacolda2"])
-constraint InertiaCommitGuacolda2 penalty soft_floor_penalty:
+constraint InertiaCommitGuacolda2 penalty operational_soft_floor_penalty:
   -4 * decision_variable("InertiaGuacolda2").value + 1 * commitment("uc_GUACOLDA_1").status + 1 * commitment("uc_GUACOLDA_2").status + 1 * commitment("uc_GUACOLDA_3").status + 1 * commitment("uc_GUACOLDA_4").status + 1 * commitment("uc_GUACOLDA_5").status >= 0;
 
 # PLEXOS Constraint 'InertiaGlobalMin': decision variable ≥ 30 — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -328,7 +328,7 @@ inactive constraint InertiaGlobalMin:
 
 # PLEXOS Constraint 'InertiaNRMin_D': Σ commitment status [0/1] + decision variable ≥ 13400 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_InertiaNRMin_D' (per-block; see UserConstraint/slack_sol.parquet["InertiaNRMin_D"])
-constraint InertiaNRMin_D penalty soft_floor_penalty:
+constraint InertiaNRMin_D penalty operational_soft_floor_penalty:
   3900 * decision_variable("InertiaGuacolda").value + 2000 * decision_variable("InertiaGuacolda2").value + 1134.65 * commitment("uc_ANDINA").status + 1584 * commitment("uc_ANGAMOS_1").status + 1584 * commitment("uc_ANGAMOS_2").status + 998.25 * commitment("uc_ATA-TG1A_GN_A").status + 998.25 * commitment("uc_ATA-TG1A_GN_B").status + 1988.25 * commitment("uc_ATA-TG1A+0.5TV1C_GN_A").status + 1988.25 * commitment("uc_ATA-TG1A+0.5TV1C_GN_B").status + 998.25 * commitment("uc_ATA-TG2A_GN_A").status + 998.25 * commitment("uc_ATA-TG2A_GN_B").status + 1988.25 * commitment("uc_ATA-TG2A+0.5TV2C_DIE").status + 1988.25 * commitment("uc_ATA-TG2A+0.5TV2C_GN_A").status + 1988.25 * commitment("uc_ATA-TG2A+0.5TV2C_GN_B").status + 2986.5 * commitment("uc_ATA-TG2A+TG2B+TV2C_GN_A").status + 2986.5 * commitment("uc_ATA-TG2A+TG2B+TV2C_GN_B").status + 998.25 * commitment("uc_ATA-TG2B_GN_A").status + 998.25 * commitment("uc_ATA-TG2B_GN_B").status + 1988.25 * commitment("uc_ATA-TG2B+0.5TV2C_GN_A").status + 1988.25 * commitment("uc_ATA-TG2B+0.5TV2C_GN_B").status + 46.624 * commitment("uc_CHAPIQUINA").status + 1273.8 * commitment("uc_COCHRANE_2").status + 1134.65 * commitment("uc_HORNITOS").status + 2413.32 * commitment("uc_IE_MEJILLONES").status + 1482.75 * commitment("uc_KELAR-TG1_DIE").status + 2867.29 * commitment("uc_KELAR-TG1+0.5TV_DIE").status + 4350.04 * commitment("uc_KELAR-TG1+TG2+TV_DIE").status + 1482.75 * commitment("uc_KELAR-TG2_DIE").status + 2867.29 * commitment("uc_KELAR-TG2+0.5TV_DIE").status + 723.65 * commitment("uc_MEJILLONES_1").status + 789.2 * commitment("uc_MEJILLONES_2").status + 86.736 * commitment("uc_PAS_MEJILLONES").status + 3065 * commitment("uc_TOCOPILLA_U16-TG_GN_A").status + 3065 * commitment("uc_TOCOPILLA_U16-TG_GNL_A").status + 3065 * commitment("uc_TOCOPILLA_U16-TG+TV_GN_A").status + 3065 * commitment("uc_TOCOPILLA_U16-TG+TV_GNL_A").status >= 13400;
 
 # PLEXOS Constraint 'InertiaNRMin_N': Σ decision variable ≥ 13.4 — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -385,27 +385,27 @@ constraint MACHICURA_GENT4def:
 
 # PLEXOS Constraint 'MACHICURAlagrampdown': Σ generator dispatch [MW] + decision variable ≥ -95 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_MACHICURAlagrampdown' (per-block; see UserConstraint/slack_sol.parquet["MACHICURAlagrampdown"])
-constraint MACHICURAlagrampdown penalty soft_floor_penalty:
+constraint MACHICURAlagrampdown penalty operational_soft_floor_penalty:
   1 * generator("MACHICURA_U1").generation + 1 * generator("MACHICURA_U2").generation - 1 * decision_variable("GEN_T4_MACHICURA").value - 95 * decision_variable("RampDownCommit_MACHICURA").value >= -95;
 
 # PLEXOS Constraint 'MACHICURAlagrampup': Σ generator dispatch [MW] + decision variable ≥ -95 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_MACHICURAlagrampup' (per-block; see UserConstraint/slack_sol.parquet["MACHICURAlagrampup"])
-constraint MACHICURAlagrampup penalty soft_floor_penalty:
+constraint MACHICURAlagrampup penalty operational_soft_floor_penalty:
   -1 * generator("MACHICURA_U1").generation - 1 * generator("MACHICURA_U2").generation - 95 * decision_variable("RampUpCommit_MACHICURA").value >= -95;
 
 # PLEXOS Constraint 'MACHICURAmax': Σ generator dispatch [MW] ≤ 1000 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_MACHICURAmax' (per-block; see UserConstraint/slack_sol.parquet["MACHICURAmax"])
-constraint MACHICURAmax penalty soft_floor_penalty:
+constraint MACHICURAmax penalty operational_soft_floor_penalty:
   1 * generator("MACHICURA_U1").generation + 1 * generator("MACHICURA_U2").generation <= 1000;
 
 # PLEXOS Constraint 'MACHICURAmin': Σ generator dispatch [MW] ≥ 12 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_MACHICURAmin' (per-block; see UserConstraint/slack_sol.parquet["MACHICURAmin"])
-constraint MACHICURAmin penalty soft_floor_penalty:
+constraint MACHICURAmin penalty operational_soft_floor_penalty:
   1 * generator("MACHICURA_U1").generation + 1 * generator("MACHICURA_U2").generation >= 12;
 
 # PLEXOS Constraint 'MACHICURArampdownact': Σ generator dispatch [MW] + decision variable ≤ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_MACHICURArampdownact' (per-block; see UserConstraint/slack_sol.parquet["MACHICURArampdownact"])
-constraint MACHICURArampdownact penalty soft_floor_penalty:
+constraint MACHICURArampdownact penalty operational_soft_floor_penalty:
   -95 * decision_variable("RampDownCommit_MACHICURA").value + 1 * generator("MACHICURA_U1").generation - 1 * generator("MACHICURA_U1").generation_prev + 1 * generator("MACHICURA_U2").generation - 1 * generator("MACHICURA_U2").generation_prev <= 0;
 
 # PLEXOS Constraint 'MACHICURAramplogic': Σ decision variable ≤ 1 — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -422,7 +422,7 @@ inactive constraint MAULENORTEBAJOirrigation:
 
 # PLEXOS Constraint 'Max_Tx_Jadresic220': Σ line flow [MW] + reserve provision [MW] ≤ 400 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_Max_Tx_Jadresic220' (per-block; see UserConstraint/slack_sol.parquet["Max_Tx_Jadresic220"])
-constraint Max_Tx_Jadresic220 penalty soft_floor_penalty:
+constraint Max_Tx_Jadresic220 penalty operational_soft_floor_penalty:
   -1 * line("Jadresic500->Jadresic220").flow + 1 * reserve_provision("provision_HORIZONTE_NORTE_EO").up + 1 * reserve_provision("provision_HORIZONTE_SUR_EO").up + 1 * reserve_provision("provision_KALLPA_EO").up + 1 * reserve_provision("provision_LALACKAMA_2_FV").up + 1 * reserve_provision("provision_LALACKAMA_FV").up + 1 * reserve_provision("provision_TALTAL_EO").up + 1 * reserve_provision("provision_HORIZONTE_NORTE_EO").up + 1 * reserve_provision("provision_HORIZONTE_SUR_EO").up + 1 * reserve_provision("provision_KALLPA_EO").up + 1 * reserve_provision("provision_LALACKAMA_2_FV").up + 1 * reserve_provision("provision_LALACKAMA_FV").up + 1 * reserve_provision("provision_TALTAL_EO").up <= 400;
 
 # PLEXOS Constraint 'MEJILLONES_3_ConfCA_GNL': commitment status [0/1] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
@@ -499,12 +499,12 @@ constraint NRENCA_ConfFA:
 
 # PLEXOS Constraint 'Operacion_NUEVA_RENCA_FA_GN_A': Σ generator dispatch [MW] + commitment status [0/1] ≤ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_Operacion_NUEVA_RENCA_FA_GN_A' (per-block; see UserConstraint/slack_sol.parquet["Operacion_NUEVA_RENCA_FA_GN_A"])
-constraint Operacion_NUEVA_RENCA_FA_GN_A penalty soft_floor_penalty:
+constraint Operacion_NUEVA_RENCA_FA_GN_A penalty operational_soft_floor_penalty:
   -1 * generator("NUEVA_RENCA-TG+TV_GN_A").generation + 320 * commitment("uc_NUEVA_RENCA-FA_GN_A").status <= 0;
 
 # PLEXOS Constraint 'Operacion_NUEVA_RENCA_FA_GN_B': Σ generator dispatch [MW] + commitment status [0/1] ≤ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_Operacion_NUEVA_RENCA_FA_GN_B' (per-block; see UserConstraint/slack_sol.parquet["Operacion_NUEVA_RENCA_FA_GN_B"])
-constraint Operacion_NUEVA_RENCA_FA_GN_B penalty soft_floor_penalty:
+constraint Operacion_NUEVA_RENCA_FA_GN_B penalty operational_soft_floor_penalty:
   -1 * generator("NUEVA_RENCA-TG+TV_GN_B").generation + 320 * commitment("uc_NUEVA_RENCA-FA_GN_B").status <= 0;
 
 # PLEXOS Constraint 'Operacion_NUEVA_RENCA_FA_GN_C': all 1 LHS term(s) provably contribute 0 at this run date (shadow Lines with Lin_Units=0, fully-offline Generators, or Fuel.offtake terms with no consuming generators).  Emitted as an inactive stub to preserve provenance; a follow-up run where the zeroed elements come online can flip active=True and restore the real LHS.  (File: DBSEN_PRGDIARIO.xml)
@@ -517,12 +517,12 @@ inactive constraint Operacion_NUEVA_RENCA_FA_GN_D:
 
 # PLEXOS Constraint 'Operacion_NUEVA_RENCA_FA_GNL_A': Σ generator dispatch [MW] + commitment status [0/1] ≤ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_Operacion_NUEVA_RENCA_FA_GNL_A' (per-block; see UserConstraint/slack_sol.parquet["Operacion_NUEVA_RENCA_FA_GNL_A"])
-constraint Operacion_NUEVA_RENCA_FA_GNL_A penalty soft_floor_penalty:
+constraint Operacion_NUEVA_RENCA_FA_GNL_A penalty operational_soft_floor_penalty:
   -1 * generator("NUEVA_RENCA-TG+TV_GNL_A").generation + 320 * commitment("uc_NUEVA_RENCA-FA_GNL_A").status <= 0;
 
 # PLEXOS Constraint 'Operacion_NUEVA_RENCA_FA_GNL_B': Σ generator dispatch [MW] + commitment status [0/1] ≤ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_Operacion_NUEVA_RENCA_FA_GNL_B' (per-block; see UserConstraint/slack_sol.parquet["Operacion_NUEVA_RENCA_FA_GNL_B"])
-constraint Operacion_NUEVA_RENCA_FA_GNL_B penalty soft_floor_penalty:
+constraint Operacion_NUEVA_RENCA_FA_GNL_B penalty operational_soft_floor_penalty:
   -1 * generator("NUEVA_RENCA-TG+TV_GNL_B").generation + 320 * commitment("uc_NUEVA_RENCA-FA_GNL_B").status <= 0;
 
 # PLEXOS Constraint 'Operacion_NUEVA_RENCA_FA_GNL_C': all 1 LHS term(s) provably contribute 0 at this run date (shadow Lines with Lin_Units=0, fully-offline Generators, or Fuel.offtake terms with no consuming generators).  Emitted as an inactive stub to preserve provenance; a follow-up run where the zeroed elements come online can flip active=True and restore the real LHS.  (File: DBSEN_PRGDIARIO.xml)
@@ -539,12 +539,12 @@ inactive constraint Operacion_NUEVA_RENCA_FA_GNL_E:
 
 # PLEXOS Constraint 'PandeAzucar_Polpaico_CC': Σ line flow [MW] + commitment status [0/1] ≤ 1870 — consolidated from 13 PLEXOS member(s); 2 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_PandeAzucar_Polpaico_CC' (per-block; see UserConstraint/slack_sol.parquet["PandeAzucar_Polpaico_CC"])
-constraint PandeAzucar_Polpaico_CC penalty soft_floor_penalty:
+constraint PandeAzucar_Polpaico_CC penalty operational_soft_floor_penalty:
   1 * line("NvaPAzucar500->Polpaico500_I").flow + 1 * line("NvaPAzucar500->Polpaico500_II").flow - 57.5 * commitment("uc_NEHUENCO_2-TG+TV_GN_A").status - 57.5 * commitment("uc_NEHUENCO_2-TG+TV_GN_B").status - 57.5 * commitment("uc_NEHUENCO_2-TG+TV_GN_C").status - 57.5 * commitment("uc_NUEVA_RENCA-TG+TV_GN_A").status - 57.5 * commitment("uc_NUEVA_RENCA-TG+TV_GN_B").status - 57.5 * commitment("uc_NUEVA_RENCA-TG+TV_GNL_A").status - 57.5 * commitment("uc_NUEVA_RENCA-TG+TV_GNL_B").status - 57.5 * commitment("uc_SAN_ISIDRO_2-TG+TV-FSTVU_DIE").status - 57.5 * commitment("uc_SAN_ISIDRO_2-TG+TV-FSTVU_GN_B").status <= 1870;
 
 # PLEXOS Constraint 'PANGUEcaudal_min_diario': generator dispatch [MW] ≥ 0.48 — consolidated from 2 PLEXOS member(s); 1 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_PANGUEcaudal_min_diario' (per-block; see UserConstraint/slack_sol.parquet["PANGUEcaudal_min_diario"])
-constraint PANGUEcaudal_min_diario penalty soft_floor_penalty rhs [0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48]:
+constraint PANGUEcaudal_min_diario penalty operational_soft_floor_penalty rhs [0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48]:
   1 * generator("PANGUE_U1").generation >= 0.48;
 
 # PLEXOS Constraint 'PANGUEmax': Σ generator dispatch [MW] + commitment status [0/1] ≤ 450 — consolidated from 4 PLEXOS member(s); 1 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -557,12 +557,12 @@ inactive constraint PANGUEmin:
 
 # PLEXOS Constraint 'PANGUEpriority': generator dispatch [MW] ≥ 20 — consolidated from 2 PLEXOS member(s); 1 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_PANGUEpriority' (per-block; see UserConstraint/slack_sol.parquet["PANGUEpriority"])
-constraint PANGUEpriority penalty soft_floor_penalty:
+constraint PANGUEpriority penalty operational_soft_floor_penalty:
   1 * generator("PANGUE_U1").generation >= 20;
 
 # PLEXOS Constraint 'PANGUEramp': Σ generator dispatch [MW] ≤ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_PANGUEramp' (per-block; see UserConstraint/slack_sol.parquet["PANGUEramp"])
-constraint PANGUEramp penalty soft_floor_penalty rhs [60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 30, 60, 60, 60]:
+constraint PANGUEramp penalty operational_soft_floor_penalty rhs [60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 0, 60, 60, 60, 60, 60, 60, 60, 60, 60, 0, 0, 0, 30, 60, 60, 60]:
   1 * generator("PANGUE_U1").generation - 1 * generator("PANGUE_U1").generation_prev <= 0;
 
 # PLEXOS Constraint 'PEHUENCHE_GENT7def': Σ generator dispatch [MW] + decision variable ≥ 0 — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -1027,7 +1027,7 @@ inactive constraint LOAD_BAT_DESIERTO_DE_ATACAMA_FV:
 
 # PLEXOS Constraint 'CRCA_BAT_TAMAYA_FV': Σ generator dispatch [MW] + battery charge/discharge [MW] ≤ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_CRCA_BAT_TAMAYA_FV' (per-block; see UserConstraint/slack_sol.parquet["CRCA_BAT_TAMAYA_FV"])
-constraint CRCA_BAT_TAMAYA_FV penalty soft_floor_penalty:
+constraint CRCA_BAT_TAMAYA_FV penalty operational_soft_floor_penalty:
   -1 * generator("TAMAYA_FV").generation + 1 * battery("BAT_TAMAYA_FV").charge <= 0;
 
 # PLEXOS Constraint 'GEN_BAT_TAMAYA_FV': battery charge/discharge [MW] ≥ 0 — active=False (excluded from PLEXOS ST schedule / contingency row) (File: DBSEN_PRGDIARIO.xml)
@@ -1148,12 +1148,12 @@ constraint GenerationBESSAndes4:
 
 # PLEXOS Constraint 'MutuallyExclusive_Andes2B-2A': Σ decision variable ≤ 1 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_MutuallyExclusive_Andes2B_2A' (per-block; see UserConstraint/slack_sol.parquet["MutuallyExclusive_Andes2B-2A"])
-constraint MutuallyExclusive_Andes2B_2A penalty soft_floor_penalty:
+constraint MutuallyExclusive_Andes2B_2A penalty operational_soft_floor_penalty:
   1 * decision_variable("BESS_Gx_Andes2b").value + 1 * decision_variable("BESS_Gx_Andes2a").value <= 1;
 
 # PLEXOS Constraint 'MutuallyExclusive_Andes2B-4': Σ decision variable ≤ 1 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_MutuallyExclusive_Andes2B_4' (per-block; see UserConstraint/slack_sol.parquet["MutuallyExclusive_Andes2B-4"])
-constraint MutuallyExclusive_Andes2B_4 penalty soft_floor_penalty:
+constraint MutuallyExclusive_Andes2B_4 penalty operational_soft_floor_penalty:
   1 * decision_variable("BESS_Gx_Andes2b").value + 1 * decision_variable("BESS_Gx_Andes4").value <= 1;
 
 # PLEXOS Constraint 'MINUTA_1_DAOP_Charrua_Ancoa_EntreRios_pos': Σ line flow [MW] ≤ 1800 (File: DBSEN_PRGDIARIO.xml)
@@ -1234,7 +1234,7 @@ constraint GxManzano:
 
 # PLEXOS hydro discharge bound 'ANTUCOmin': Σ generation/production_factor = turbine discharge [m³/s] >= 50 — multi-unit plant penstock/flow limit (gen [MW] ÷ pf [MW/(m³/s)]) (File: Hydro_AntucoBounds.csv)
 #   soft: slack column 'slack_discharge_ANTUCOmin' (per-block; see UserConstraint/slack_sol.parquet["discharge_ANTUCOmin"])
-constraint discharge_ANTUCOmin penalty soft_floor_penalty:
+constraint discharge_ANTUCOmin penalty operational_soft_floor_penalty:
   0.625 * generator("ANTUCO_U1").generation + 0.625 * generator("ANTUCO_U2").generation >= 50;
 
 # PLEXOS hydro discharge bound 'ANTUCOmax': Σ generation/production_factor = turbine discharge [m³/s] <= 160 — multi-unit plant penstock/flow limit (gen [MW] ÷ pf [MW/(m³/s)]) (File: Hydro_AntucoBounds.csv)

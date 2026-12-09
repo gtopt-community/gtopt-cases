@@ -159,6 +159,17 @@ Each release states the minimum gtopt version its cases need.
 
 ### Fixed
 
+- **Chile PCP cases** (the 14 `pcp_*` weeks) load in gtopt 1.4: a
+  penalty param declared in several `uc_*.pampl` files is now one
+  family-prefixed param per file (`operational_soft_floor_penalty`,
+  `reserve_penalty_1000`, ...; gtopt rejects a param defined twice), and
+  the 12 weeks whose reserve constraints reference a battery's
+  `uc_<bat>_gen` set `model_options.battery_commitment_synthetic = true`
+  (battery unit commitment is opt-in since gtopt 1.4).  Both match what
+  `plexos2gtopt` writes today; the LP is unchanged (LP-only build, same
+  LP file).  Until gtopt accepts the inactive `0 <= 0` stubs of
+  `uc_gas_offtake.pampl` again, run with
+  `--set sanity_options.pampl_limits.reject_trivial_constraints=false`.
 - `aysen_sea`: the run commands (catalog, READMEs) set `input_directory`
   to the folders holding the parquet data (`case/aysen_sea/`,
   `case/ldf/aysen_sea_ldf/`, `case/dc_equiv/aysen_sea_dc/`); they stopped

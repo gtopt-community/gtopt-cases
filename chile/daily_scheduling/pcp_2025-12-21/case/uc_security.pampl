@@ -13,7 +13,7 @@
 # ========================================================================
 
 # Penalty tiers — per-unit slack cost [$/unit]:
-param soft_floor_penalty = 10;
+param security_soft_floor_penalty = 10;
 
 # Visible slack columns — one per soft constraint.
 var slack_SD_2025099626_Gx_SanLuis220;
@@ -377,7 +377,7 @@ inactive constraint SD_2025113293_ATRNvaPAzucar_Polpaico_LCebada_PSierra_I_pos:
 
 # PLEXOS Constraint 'SD_2025099626_Gx_SanLuis220': Σ generator dispatch [MW] ≤ 900 — consolidated from 98 PLEXOS member(s); 57 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025099626_Gx_SanLuis220' (per-block; see UserConstraint/slack_sol.parquet["SD_2025099626_Gx_SanLuis220"])
-constraint SD_2025099626_Gx_SanLuis220 penalty soft_floor_penalty rhs [10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 900, 900, 900, 900, 900, 900, 900, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000]:
+constraint SD_2025099626_Gx_SanLuis220 penalty security_soft_floor_penalty rhs [10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 900, 900, 900, 900, 900, 900, 900, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000]:
   1 * generator("NEHUENCO_1-TG_GN_A").generation + 1 * generator("NEHUENCO_1-TG_GN_B").generation + 1 * generator("NEHUENCO_1-TG_GN_C").generation + 1 * generator("NEHUENCO_1-TG_GN_D").generation + 1 * generator("NEHUENCO_1-TG+TV_GN_A").generation + 1 * generator("NEHUENCO_1-TG+TV_GN_B").generation + 1 * generator("NEHUENCO_1-TG+TV_GN_C").generation + 1 * generator("NEHUENCO_1-TG+TV_GN_D").generation + 1 * generator("NEHUENCO_1-TG+TV_GNL_G").generation + 1 * generator("NEHUENCO_2-TG+TV_GN_A").generation + 1 * generator("NEHUENCO_2-TG+TV_GN_B").generation + 1 * generator("NEHUENCO_2-TG+TV_GN_C").generation + 1 * generator("NEHUENCO_2-TG+TV_GN_D").generation + 1 * generator("NEHUENCO_2-TG+TV_GNL_G").generation + 1 * generator("NEHUENCO_9B_GN_A").generation + 1 * generator("NEHUENCO_9B_GN_B").generation + 1 * generator("NEHUENCO_9B_GN_C").generation + 1 * generator("NEHUENCO_9B_GN_D").generation + 1 * generator("QUINTERO_1A_GN_A").generation + 1 * generator("QUINTERO_1A_GN_B").generation + 1 * generator("QUINTERO_1A_GN_C").generation + 1 * generator("QUINTERO_1B_GN_A").generation + 1 * generator("QUINTERO_1B_GN_B").generation + 1 * generator("QUINTERO_1B_GN_C").generation + 1 * generator("SAN_ISIDRO_2-TG_GN_A").generation + 1 * generator("SAN_ISIDRO_2-TG_GN_B").generation + 1 * generator("SAN_ISIDRO_2-TG_GN_C").generation + 1 * generator("SAN_ISIDRO_2-TG_GN_D").generation + 1 * generator("SAN_ISIDRO_2-TG+TV_GN_A").generation + 1 * generator("SAN_ISIDRO_2-TG+TV_GN_B").generation + 1 * generator("SAN_ISIDRO_2-TG+TV_GN_C").generation + 1 * generator("SAN_ISIDRO_2-TG+TV_GN_D").generation + 1 * generator("SAN_ISIDRO_2-TG+TV-FSTVU_GN_A").generation + 1 * generator("SAN_ISIDRO_2-TG+TV-FSTVU_GN_B").generation + 1 * generator("SAN_ISIDRO_2-TG+TV-FSTVU_GN_C").generation + 1 * generator("SAN_ISIDRO_2-TG+TV-FSTVU_GN_D").generation + 1 * generator("SAN_ISIDRO-TG+TV_GN_B").generation + 1 * generator("SAN_ISIDRO-TG+TV-FSTVD_GN_B").generation + 1 * generator("NEHUENCO_1-TG_GNL_G").generation + 1 * generator("QUINTERO_1B_GN_D").generation + 1 * generator("QUINTERO_1A_GN_D").generation <= 900;
 
 # PLEXOS Constraint 'SD_2024076041_Kimal_Laberinto(neg)': pure-line-flow constraint with RHS=10000 ≥ 10000 sentinel (contingency inactive at this run date).  Inactive stub keeps the LP well-conditioned while preserving the constraint name for audit / follow-up activation.  (File: DBSEN_PRGDIARIO.xml)
@@ -762,7 +762,7 @@ inactive constraint SD_2025028622_PAzucar_PSierra:
 
 # PLEXOS Constraint 'SD_2025112399_Gx_Complejo_Tocopilla': Σ generator dispatch [MW] + commitment status [0/1] ≤ 356 — consolidated from 11 PLEXOS member(s); 6 subsumed by gtopt's element model (offline gens, shadow lines, always-on renewables, or fuel without consuming gens) (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025112399_Gx_Complejo_Tocopilla' (per-block; see UserConstraint/slack_sol.parquet["SD_2025112399_Gx_Complejo_Tocopilla"])
-constraint SD_2025112399_Gx_Complejo_Tocopilla penalty soft_floor_penalty:
+constraint SD_2025112399_Gx_Complejo_Tocopilla penalty security_soft_floor_penalty:
   1 * generator("TOCOPILLA_U16-TG_GNL_A").generation + 1 * generator("TOCOPILLA_U16-TG+TV_GNL_A").generation + 0.3 * commitment("uc_TOCOPILLA_TG3_CA_GNL").status + 5.486 * commitment("uc_TOCOPILLA_U16_CA_GNL").status + 7.065 * commitment("uc_TOCOPILLA_U16_CC_GNL").status <= 356;
 
 # PLEXOS Constraint 'SD_2025030630_Gx_SE_Andes': pure-line-flow constraint with RHS=10000 ≥ 10000 sentinel (contingency inactive at this run date).  Inactive stub keeps the LP well-conditioned while preserving the constraint name for audit / follow-up activation.  (File: DBSEN_PRGDIARIO.xml)
@@ -1071,7 +1071,7 @@ inactive constraint SD_2025080929_Polpaico_ESalto_NLampa_CNavia:
 
 # PLEXOS Constraint 'SD_2025079839_Gx_Vinales_Celco': Σ generator dispatch [MW] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025079839_Gx_Vinales_Celco' (per-block; see UserConstraint/slack_sol.parquet["SD_2025079839_Gx_Vinales_Celco"])
-constraint SD_2025079839_Gx_Vinales_Celco penalty soft_floor_penalty:
+constraint SD_2025079839_Gx_Vinales_Celco penalty security_soft_floor_penalty:
   1 * generator("VINALES_BL2").generation + 1 * generator("VINALES_BL1").generation + 1 * generator("CELCO_BL1").generation + 1 * generator("CELCO_BL2").generation >= 0;
 
 # PLEXOS Constraint 'SD_2025079667_Gx_Pullinque_Lautaro': Σ generator dispatch [MW] ≥ 0 (File: DBSEN_PRGDIARIO.xml)
@@ -1372,15 +1372,15 @@ inactive constraint SD_2025138777_Gx_EO_Mulchen:
 
 # PLEXOS Constraint 'SD_2025128684_Guacolda-Maitencillo': Σ generator dispatch [MW] + line flow [MW] ≤ 400 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025128684_Guacolda_Maitencillo' (per-block; see UserConstraint/slack_sol.parquet["SD_2025128684_Guacolda-Maitencillo"])
-constraint SD_2025128684_Guacolda_Maitencillo penalty soft_floor_penalty:
+constraint SD_2025128684_Guacolda_Maitencillo penalty security_soft_floor_penalty:
   1 * generator("CABO_LEONES_2_EO").generation + 1 * generator("ATACAMA_EO").generation + 0.27 * line("Guacolda220->Maitenc220").flow <= 400;
 
 # PLEXOS Constraint 'SD_2025128684_Guacolda-Maitencillo_2': Σ generator dispatch [MW] + line flow [MW] ≤ 400 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025128684_Guacolda_Maitencillo_2' (per-block; see UserConstraint/slack_sol.parquet["SD_2025128684_Guacolda-Maitencillo_2"])
-constraint SD_2025128684_Guacolda_Maitencillo_2 penalty soft_floor_penalty:
+constraint SD_2025128684_Guacolda_Maitencillo_2 penalty security_soft_floor_penalty:
   1 * generator("CABO_LEONES_3_EO").generation + 1 * generator("CABO_LEONES_1_EO").generation + 0.71 * line("Guacolda220->Maitenc220").flow <= 400;
 
 # PLEXOS Constraint 'SD_2025133339_CENTRAL_CARENA': Σ generator dispatch [MW] + battery charge/discharge [MW] ≤ 9 (File: DBSEN_PRGDIARIO.xml)
 #   soft: slack column 'slack_SD_2025133339_CENTRAL_CARENA' (per-block; see UserConstraint/slack_sol.parquet["SD_2025133339_CENTRAL_CARENA"])
-constraint SD_2025133339_CENTRAL_CARENA penalty soft_floor_penalty rhs [10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000]:
+constraint SD_2025133339_CENTRAL_CARENA penalty security_soft_floor_penalty rhs [10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000]:
   1 * generator("TAMAYA_FV").generation + 1 * battery("BAT_TAMAYA_FV").discharge <= 9;
