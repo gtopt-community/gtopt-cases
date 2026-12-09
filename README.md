@@ -55,7 +55,7 @@ flow.
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [**Ireland**](ireland/README.md) | SEM · SEM Committee (CRU, UR) | 4 weekly unit commitments, one per season of 2025 (PLEXOS), 116 units, 58–69 with commitment; recipe only, fetched and converted on demand |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [**Peru**](peru/README.md) | SEIN · COES | 4 annual SDDP cases (2026-2029 reserve-margin study)<br>1 SDDP of 2026: national base of the cross-border cases |
 | <img src="https://flagcdn.com/w40/pl.png" width="28" align="absmiddle" alt="🇵🇱"> [**Poland**](poland/README.md) | Polish grid · R. Korab / MATPOWER | 1 DC OPF of 3,374 buses |
-| [**Interconnections**](interconnections/README.md) | Two or more systems joined by international links · data of the countries above | Chile – Bolivia (SEN + SIN · CEN, CNDC): 1 SDDP cascade of 2026, monthly; inputs published, variants S0 (no link) and A2 150 MW (Litio – Conchi AC line)<br>Chile – Peru (SEN + SEIN · CEN, COES): in preparation (S0, Parinacota – Los Héroes 200 MW back-to-back, Kimal – Montalvo 1000 MW HVDC) |
+| [**Interconnections**](interconnections/README.md) | Two or more systems joined by international links · data of the countries above | Chile – Bolivia (SEN + SIN · CEN, CNDC): 1 SDDP cascade of 2026, monthly; inputs published, variants S0 (no link) and A2 150 MW (Litio – Conchi AC line)<br>Chile – Peru (SEN + SEIN · CEN, COES): 1 SDDP cascade of 2026, monthly; inputs published, variants S0 (no link) and HVDC 1500 MW (Kimal – Montalvo); 200 MW back-to-back (Parinacota – Los Héroes) and HVDC 1000 MW planned, not yet built |
 
 ### Model size
 
@@ -88,10 +88,11 @@ redistributed here.
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [Peru](peru/README.md) | 1 year | 270 | 312–394 | 157–163 | 133–135 | 60 | — |
 | <img src="https://flagcdn.com/w40/pl.png" width="28" align="absmiddle" alt="🇵🇱"> [Poland](poland/README.md) | 1 hour | 3,374 | 4,161 | 489 | 2,414 | — | — |
 | [Interconnections](interconnections/README.md): Chile – Bolivia | 1 year (monthly SDDP) | 344 | 478–479 | 1,924 | 204 | 16 | 68 |
+| [Interconnections](interconnections/README.md): Chile – Peru | 1 year (monthly SDDP) | 511 | 657–658 | 2,037 | 272 | 70 | 68 |
 
 Interconnection cases (several systems joined by international links)
 are in [`interconnections/`](interconnections/README.md): Chile – Bolivia
-(inputs published) and Chile – Peru (in preparation).
+and Chile – Peru (inputs published).
 
 Per-case detail (demands, turbines,
 water rights, unit commitments, blocks, scenarios, LP size) is in the

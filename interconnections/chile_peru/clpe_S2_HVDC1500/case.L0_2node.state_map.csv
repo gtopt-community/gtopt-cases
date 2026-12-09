@@ -1,0 +1,2 @@
+from_class,from_var,from_uid,to_class,to_var,to_uid,coeff
+Line,*,1000002,Line,*,900001,1.0

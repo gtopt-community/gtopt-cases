@@ -17,7 +17,10 @@
    "losses": "not stated here; use 1-2 % of flow for an LCC back-to-back (assumption)",
    "basis": "AF-Mercados EMI for the Ministerio de Energía de Chile / IDB (2019), 'Interconexión Chile-Perú, 2da etapa', Vol. 1",
    "url": "https://www.energia.gob.cl/sites/default/files/documentos/af_mercados-2019_conexion_chile-peru_2da_etapa.pdf",
-   "confidence": "H for ends, MW and technology (published study); L for the Chilean proxy bus"
+   "confidence": "H for ends, MW and technology (published study); L for the Chilean proxy bus",
+   "variants": {
+    "B2B200": "200 MW: planned, not yet built"
+   }
   },
   {
    "pair": "chile_peru",
@@ -39,7 +42,11 @@
     "https://repositorio.uchile.cl/handle/2250/150333",
     "https://www.cne.cl/wp-content/uploads/2015/07/ANEXO1-Proyectos-de-interconexion.pdf"
    ],
-   "confidence": "M (study corridor and size); capacity is a scenario parameter"
+   "confidence": "M (study corridor and size); capacity is a scenario parameter",
+   "variants": {
+    "HVDC1000": "1000 MW: planned, not yet built",
+    "S2_HVDC1500": "1500 MW (upper end of mw_range): interconnections/chile_peru/clpe_S2_HVDC1500, inputs published"
+   }
   },
   {
    "pair": "chile_bolivia",

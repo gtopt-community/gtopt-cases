@@ -38,7 +38,7 @@ gtopt-cases/
 │   └── medium_long_term/    COES SDDP base cases 2026-2029 (sddp2gtopt)
 ├── poland/              Polish transmission system, MATPOWER case3375wp (R. Korab)
 │   └── dc_opf/              single-hour DC OPF snapshot (pp2gtopt)
-├── interconnections/    several systems joined by international links: Chile-Peru, Chile-Bolivia in preparation
+├── interconnections/    several systems joined by international links: Chile-Bolivia, Chile-Peru (inputs)
 └── benchmarks/          standard test systems, tool examples, published case studies
     ├── ieee/                PGLib-OPF IEEE systems, single-hour DC OPF (pp2gtopt)
     ├── unitcommitment_jl/   UnitCommitment.jl fixtures, unit-commitment MIP (ucjl2gtopt)

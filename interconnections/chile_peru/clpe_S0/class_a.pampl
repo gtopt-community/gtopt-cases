@@ -1,0 +1,32 @@
+# -*- mode: ampl; -*-
+# class_a.pampl: operating rules of the Peruvian reservoirs, written for the
+# gtopt case (see the case README, section 'Operating rules').
+# Comments of the authoring tool removed; constraint labels kept.
+param native_mode = 1;
+param pen_atarjea = (1 - native_mode) * 62407;
+param pen_huampani = (1 - native_mode) * 62407;
+param pen_charcani123 = (1 - native_mode) * 18268;
+param pen_quitaracsa = (1 - native_mode) * 7731;
+param pen_tablachaca = (1 - native_mode) * 32842;
+param pen_upamayo = (1 - native_mode) * 34651;
+param pen_junin_floor = (1 - native_mode) * 9625167;
+param pen_outlet = (1 - native_mode) * 34651;
+param atarjea_min[month] = [20, 20, 20, 20, 20, 20, 20, 18, 18, 18, 20, 20];
+constraint pe_a_huampani "Rimac at Huampani >= 18 m3/s (SEDAPAL supply chain)" penalty pen_huampani:
+  waterway('PE_out_Huampani').flow >= 18;
+constraint pe_a_charcani123 "Chili at Charcani I-III >= 2.6 m3/s (SEDAPAR)" penalty pen_charcani123:
+  waterway('PE_out_Charcani123').flow >= 2.6;
+constraint pe_a_quitaracsa "Quitaracsa >= 2.12 m3/s (ecological)" penalty pen_quitaracsa:
+  waterway('PE_out_Quitaracsa').flow >= 2.12;
+param tablachaca_eco[month] = [29.17, 44.25, 47.71, 26.89, 12.54, 8.26, 6.74, 6.44, 7.23, 8.95, 11.99, 17.74];
+constraint pe_a_tablachaca_eco "Mantaro ecological flow at Tablachaca (ANA PGRH)" penalty pen_tablachaca:
+  waterway('PE_out_Mantaro').flow >= tablachaca_eco;
+param upamayo_eco[month] = [5.30, 6.96, 7.36, 4.51, 2.28, 1.47, 1.16, 1.08, 1.35, 2.01, 2.44, 3.82];
+constraint pe_a_upamayo_eco "Ecological flow below Upamayo (ANA PGRH Mantaro)" penalty pen_upamayo:
+  waterway('PE_q_Junin_Lago').flow >= upamayo_eco;
+param junin_floor[month] = [0, 144.3, 144.3, 144.3, 144.3, 144.3, 144.3, 144.3, 144.3, 144.3, 144.3, 144.3];
+constraint pe_a_junin_min_level "Lago Junin minimum level 144.3 hm3 Feb-Dec (ANA, Reserva Nacional)" scope stage penalty pen_junin_floor:
+  reservoir('PE_r_Junin_Lago').efin >= junin_floor;
+param junin_outlet[month] = [1000, 1000, 1000, 1000, 78, 78, 78, 78, 78, 78, 78, 78];
+constraint pe_a_junin_outlet "Junin (Upamayo) release <= 78 m3/s May-Dec (outlet limit)" penalty pen_outlet:
+  waterway('PE_q_Junin_Lago').flow <= junin_outlet;
