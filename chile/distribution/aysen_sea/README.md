@@ -109,99 +109,19 @@ LP sizes: the mixed and all-LinDistFlow variants are one LP of about
 equivalent about 11 k columns and 3 k rows.  Any LP solver plugin works
 (`gtopt --solvers`); HiGHS is the open-source reference.
 
-## Validation
+## Known limitations
 
-Published 2024 figures (CNE): gross generation 181.26 GWh, regulated
-sales 161.41 GWh (so losses + plant auxiliaries 19.85 GWh, 10.95 % of
-gross; Edelaysén reports distribution losses of 9.8 %), the gross peak
-derived from the daily generation 33.3 MW.  The model serves exactly
-the sales (the calibration), so losses and auxiliaries are what the
-generation adds to it.
-
-| Item | Published 2024 | mixed | all LinDistFlow | DC equivalent |
-|------|---------------:|------:|----------------:|--------------:|
-| Energy served [GWh] (= regulated sales) | 161.41 | 161.41 | 161.41 | 161.41 |
-| Gross generation [GWh] | 181.26 | 170.38 (−6.0 %) | 170.38 (−6.0 %) | 167.27 (−7.7 %) |
-| Peak generation [MW] (peak block) | 33.3 | 31.5 (−5.4 %) | 31.5 (−5.4 %) | 31.0 (−7.0 %) |
-| Hydro [GWh] | 94.31 | 94.30 | 94.30 | 94.30 |
-| Diesel [GWh] | 75.80 (gross) / 67.94 (fuel) | 65.06 | 65.06 | 61.96 |
-| Wind [GWh] | 6.54 | 6.41 (−2.0 %) | 6.41 | 6.41 |
-| Solar [GWh] | 4.61 | 4.61 | 4.61 | 4.61 |
-| Losses in the LP [GWh] | — | 8.97 (5.3 %) | 8.97 (5.3 %) | 5.86 (3.5 %) |
-| Losses, AC check [GWh] | 19.85 losses + auxiliaries (10.95 %); losses 9.8 % | 3.36 feeders only + 12.16 backbone (DC check) = 15.5 (9.1 %) | 17.16 (10.1 %) | 12.16 backbone only |
-| AC voltage band [p.u.] | — | 0.915 – 1.076 (feeders) | 0.791 – 1.077 | 0.718 – 1.068 (backbone) |
-| Tehuelche diesel [GWh] | 41.85 (fuel) | 36.94 (−12 %) | 36.94 | 36.74 |
-| Chacabuco diesel [GWh] | 25.29 (fuel) | 19.76 (−22 %) | 19.76 | 19.39 |
-| Aysén Térmico diesel [GWh] | 0.65 (fuel) | 5.19 | 5.19 | 4.99 |
-| Mañihuales diesel [GWh] | 0.10 (fuel) | 0.90 | 0.90 | 0.84 |
-| Puerto Ibáñez diesel [GWh] | 0.04 (fuel) | 2.27 | 2.27 | 0.00 |
-| Curtailed load [GWh] | 0 | 0 | 0 | 0 |
-
-Error notes:
-
-**Main known limitations.**  The per-plant diesel error comes from the
-2017 published line impedances, which imply 15 – 27 % marginal losses
-on the Chacabuco – Aysén and Villa Ortega – Mañihuales lines, and the
-assumed conductors of feeder 804 are probably too weak (Puerto Ibáñez
-runs to hold its far-end voltage).  Details below.
-
-- **Energy and mix.**  Hydro is calibrated (its daily energy is the
-  availability), wind and solar follow the published daily energy
-  (wind −2 %: on some days the published energy is more than the
-  hourly shape can carry within 1.8 MW).  Diesel is the residual, so its error is the error
-  of demand + losses.  The two CNE workbooks disagree on diesel
-  (75.80 GWh gross generation, 67.94 GWh in the fuel workbook): the
-  model's 65.1 GWh is −4 % from the fuel workbook, −14 % from the gross
-  figure.
-- **Losses.**  The gross figure also holds plant auxiliaries, which the
-  model does not have.  The LP's own losses (5.3 %) are about half the
-  AC losses: the piecewise loss model of the long 33 kV lines at 0.8 –
-  0.9 p.u. underestimates them.  The AC checks give 9.1 – 10.1 %,
-  consistent with the 9.8 % distribution losses Edelaysén reports.
-- **Peak.**  The peak block is one hour of the AMEBA 2020 hourly
-  shape scaled to the 2024 daily energy, and the published 33.3 MW is
-  itself derived from daily energy: a −5 % gap is within the
-  uncertainty of both.
-- **Per-plant diesel.**  The model runs Aysén Térmico, Mañihuales and
-  (in the LinDistFlow variants) Puerto Ibáñez far more than reality,
-  and Chacabuco and Tehuelche less.  The published impedances of the
-  Chacabuco – Aysén (15 Ω at 33 kV) and Villa Ortega – Mañihuales lines
-  give marginal losses of 15 – 27 % at full load, which make the local
-  units cheaper than the remote ones; the real system either has lower
-  impedances (newer conductors than the 2017 table) or dispatches on
-  other criteria (unit commitment, reserves, voltage support).  Puerto
-  Ibáñez runs in the LinDistFlow variants to hold the voltage at the
-  end of feeder 804 (130 km): the assumed conductors and regulator of
-  804 are weaker than the real ones.
-- **Prices.**  The duration-weighted mean bus price is 248 – 317
-  USD/MWh: Lago Atravesado (hydro) 248, Tehuelche 264, Coyhaique
-  (Divisadero) 285, Mañihuales / Villa Ortega 317 — the loss factors of
-  the radial 33 kV lines on top of the Tehuelche diesel cost.
-
-## Comparison of the variants
-
-The backbone is radial (the Lago Atravesado double circuit is a pair of
-equal parallel lines), so its flows follow from the injections and the
-three variants differ only in losses and voltages:
-
-| | mixed | all LinDistFlow | DC equivalent |
-|-|-------|-----------------|---------------|
-| Dispatch | — | same as mixed (objective +0.0 %) | −3.1 GWh diesel: no feeder losses |
-| LP losses | 8.97 GWh (feeders 3.05 + backbone 5.92) | 8.97 GWh | 5.86 GWh (backbone only) |
-| Substation prices | Tehuelche 263.8, Divisadero 284.9, Aysén 263.4 USD/MWh | identical | within 0.4 USD/MWh |
-| Voltages in the LP | feeders only (`w`); backbone has none | every bus | none |
-| AC check | each feeder area, from its substation at 1 p.u.: 22/22 blocks, 0.915 – 1.076 | whole system: 21/22 blocks, 0.79 – 1.08, slack Q beyond its range in 11 blocks | backbone: 21/22 blocks, 0.72 – 1.07, band violated in 20 blocks |
-| LP size | 1.42 M columns, 0.95 M rows | 1.42 M columns, 0.95 M rows | 11 k columns, 3 k rows |
-
-In the all-LinDistFlow variant the backbone voltage band (0.90 – 1.10)
-is an LP constraint, yet it never binds, so the dispatch equals the
-mixed one; its AC check shows why the band is not enough: LinDistFlow
-neglects the series-loss term, which at the far ends of the 33 kV lines
-(Chacabuco, El Gato) is worth 0.1 – 0.2 p.u.  The DC-equivalent AC
-check, without the feeders' reactive support and without unit voltage
-set points, shows the El Gato end of the 133 km radial line falling to
-0.72 p.u.: the real system holds it with voltage control that is not
-published.
+- The model serves exactly the published regulated sales (the
+  calibration); plant auxiliaries are not modelled.
+- The 2017 published line impedances of the Chacabuco – Aysén and
+  Villa Ortega – Mañihuales 33 kV lines imply high marginal losses, which
+  shift diesel dispatch towards the local units; the real system has
+  newer conductors or other dispatch criteria (unit commitment,
+  reserves, voltage support).
+- The assumed conductors and regulator of feeder 804 (Puerto Ibáñez,
+  130 km) are weaker than the real ones.
+- Voltage control along the long radial 33 kV lines is not published,
+  so voltages at their far ends are not representative.
 
 ## AC validation: what is and is not checked
 
