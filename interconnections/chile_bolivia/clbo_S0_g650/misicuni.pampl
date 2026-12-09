@@ -166,13 +166,13 @@ param h_drought = 1;  # @build  drought guard 50.54 hm3
 
 param c_flow = 3.6 * k_misicuni;     # MW-eq per m3/s
 
-# ---- penalties, in the order of the REPORT (L): drinking > ecological ~
+# ---- penalties, in order of priority (L): drinking > ecological ~
 #      compensation > irrigation > drought guard; US$/(m3/s.h) and US$/hm3
 param pen_drink_floor_usd = 60000;   # below the SEMAPA minimum (soft variant only)
 param pen_drink_usd = 30000;         # between minimum and target
 param pen_eco_usd = 20000;           # ecological flow (soft variant only)
 param pen_comm_usd = 20000;          # Chijllawiri compensation
-# pen_irr_usd (irrigation, 10000-15000 in the REPORT) is set at build
+# pen_irr_usd (irrigation) is set at build
 param pen_namino_usd = 9.0e6;        # below NAMINO (soft variant only), US$/hm3
 param pen_drought_usd = 1.0e6;       # below the drought guard, US$/hm3
 param pen_flood_usd = 0.5e6;         # above the flood guard, US$/hm3
