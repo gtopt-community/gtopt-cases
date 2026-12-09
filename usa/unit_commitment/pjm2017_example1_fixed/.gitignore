@@ -1,0 +1,4 @@
+# Not redistributed: tools/get_case.py fetch pjm2017_example1_fixed
+# downloads the source into source/ and builds case/.
+source/
+case/

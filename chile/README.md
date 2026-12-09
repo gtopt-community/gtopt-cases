@@ -10,8 +10,10 @@ Two Chilean power systems:
   **[Coordinador Eléctrico Nacional (CEN)](https://www.coordinador.cl)**,
   the independent system operator;
 - the **Sistema Mediano de Aysén (SEA)**, a hybrid transmission +
-  distribution case rebuilt from public SEC, CNE and Ministerio de
-  Energía data, with the backbone in DC, every feeder in LinDistFlow
+  distribution case rebuilt from public data of the [SEC](https://www.sec.cl)
+  (Superintendencia de Electricidad y Combustibles), the
+  [CNE](https://www.cne.cl) (Comisión Nacional de Energía) and the
+  Ministerio de Energía, with the backbone in DC, every feeder in LinDistFlow
   and an AC check of the dispatch ([distribution/](distribution/README.md)).
 
 | Application | Folder | Source | Converter |
@@ -20,7 +22,7 @@ Two Chilean power systems:
 | Medium / long term | [medium_long_term/](medium_long_term/README.md) (`plp_2y`, `plp_5y`, `plp_23y`, `sen_2026`) | PLP — *Programa de Largo Plazo*, hydrothermal SDDP | `plp2gtopt` |
 | Transmission planning | [transmission_planning/](transmission_planning/README.md) (`plp_pet27`: `e01`–`e03`, `e0N_sens`) | PLP-PET27 — Proceso de Planificación de la Transmisión 2027 (PLP bases of the PET 2027 Diagnóstico) | `plp2gtopt` |
 | Expansion | [expansion/](expansion/README.md) | — | — |
-| Transmission + distribution (SEA, Aysén) | [distribution/](distribution/README.md) (`aysen_sea`, ships with gtopt ≥ 1.3.0) | SEC transformer layer, CNE Sistemas Medianos, Energía Abierta | `gridrecon2gtopt` |
+| Transmission + distribution (SEA, Aysén) | [distribution/](distribution/README.md) ([`aysen_sea`](distribution/aysen_sea/README.md), needs gtopt ≥ 1.3.0) | SEC transformer layer, CNE Sistemas Medianos, Energía Abierta | `gridrecon2gtopt` |
 
 ## Getting the data
 
@@ -61,3 +63,11 @@ the rights on the original data; check its terms of use before
 redistributing them.  Only inputs are published here: PLEXOS solution
 databases (`RES*.zip`) and any other result are not redistributed (they
 remain available from the CEN portal).
+
+<sub>**Terms.**
+**SDDP**: Stochastic Dual Dynamic Programming, the method that plans the use of reservoirs over months or years under uncertain inflows and computes the value of water.
+**AC check**: an AC power-flow run on the dispatch to verify voltages, reactive power and losses.
+**LinDistFlow**: a linear power-flow model for radial distribution feeders.
+**PLEXOS**, **PSR SDDP / NCP**, **PSS®E**, **MATPOWER**: the commercial or open tools whose models the cases were converted from.
+**PLP**: the CEN's long-term hydrothermal programme.
+**PET**: Chile's transmission expansion planning process.</sub>

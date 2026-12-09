@@ -1,0 +1,4 @@
+# Not redistributed: tools/get_case.py fetch ieee24_tep_corridors
+# downloads the source into source/ and builds case/.
+source/
+case/

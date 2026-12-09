@@ -11119,7 +11119,8 @@
         "scenarios": 1,
         "horizon_hours": 168.0
       },
-      "moved_from": "benchmarks/nrel/nrel118_2024w01"
+      "moved_from": "benchmarks/nrel/nrel118_2024w01",
+      "represents": "Hybrid, not a real system: IEEE 118-bus network (historical AEP portion, US Midwest, December 1962; UW Power Systems Test Case Archive) with the generation fleet reconfigured into three regions of the US Western Interconnection from the WECC 2024 Common Case, and hourly load, wind and solar series for 8,784 hours (Pena, Martinez-Anido and Hodge, IEEE TPWRS 33(1), 2018, doi:10.1109/TPWRS.2017.2695963)"
     },
     {
       "id": "benchmarks/sienna/batt_test_case_b",
@@ -12789,6 +12790,1221 @@
       "notes": [
         "192 monthly stages 2015-2030, 5 load blocks, 40 historical hydrologies (1975-2014), one bus; wind and solar are hydro-file plants with resource series, as in the UPME model.",
         "The UPME SDDP database is not public; only the derived gtopt case is published."
+      ],
+      "collection": "countries"
+    },
+    {
+      "id": "usa/dc_opf/activsg2000",
+      "path": "usa/dc_opf/activsg2000",
+      "collection": "countries",
+      "title": "Texas A&M synthetic Texas 2000-bus grid ACTIVSg2000 (MATPOWER 8.1)",
+      "date": "snapshot (one hour)",
+      "country": "usa",
+      "application": "dc_opf",
+      "method": "monolithic",
+      "represents": "Synthetic grid, representative of the US state of Texas (the ERCOT footprint, https://www.ercot.com), not the real network: 'entirely synthetic 2000 bus case, geographically situated in the US state of Texas ... statistically similar to actual transmission system models but without modeling any actual lines' (file header)",
+      "case_json": "case/activsg2000.json.zst",
+      "profile": null,
+      "source": {
+        "files": [
+          {
+            "path": "source/case_ACTIVSg2000.m.xz",
+            "sha256": "415a4efe3934fc9dfcd729c59ee94c95f91b36ce92912b6cef5174bbf6a73900",
+            "bytes": 116172
+          }
+        ],
+        "origin": "MATPOWER 8.1 data/case_ACTIVSg2000.m (https://github.com/MATPOWER/matpower, commit 1a828c7af590714499284e36ee9c81273388c594); A. B. Birchfield et al., 'Grid Structural Characteristics as Validation Criteria for Synthetic Networks', IEEE TPWRS 32(4), 2017, doi:10.1109/TPWRS.2016.2616385",
+        "publisher": "Texas A&M University (ARPA-E GRID DATA), distributed with MATPOWER",
+        "licence": "CC-BY-4.0 (stated in the file header: Copyright (c) 2017-2018 by A.B. Birchfield, T. Xu, K.M. Gegner, K.S. Shetye, and T.J. Overbye)"
+      },
+      "converter": {
+        "tool": "pp2gtopt",
+        "flags": [
+          "--solver",
+          "monolithic",
+          "--no-check"
+        ],
+        "input": "source/case_ACTIVSg2000.m.xz",
+        "decompress": true,
+        "argv": [
+          "pp2gtopt",
+          "-f",
+          "{input}",
+          "-o",
+          "{out_json}",
+          "--solver",
+          "monolithic",
+          "--no-check"
+        ],
+        "gtopt_revision": "70769bdf49",
+        "note": "pp2gtopt (pandapower 3.5.6); needs the matpower extra; quadratic cost terms are dropped (linear coefficient kept)"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/activsg2000/output && cd ~/gtopt-cases-out/usa/dc_opf/activsg2000/output && gtopt \"$REPO/usa/dc_opf/activsg2000/case/activsg2000.json.zst\" --set input_directory=\"$REPO/usa/dc_opf/activsg2000/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only activsg2000",
+        "output": "~/gtopt-cases-out/usa/dc_opf/activsg2000",
+        "resources": {
+          "class": "small",
+          "guide": "single-hour DC OPF, 2,000 buses; seconds, < 1 GB RAM"
+        },
+        "rebuild": "tools/get_case.py rebuild activsg2000"
+      },
+      "rights_holders": [
+        {
+          "name": "A. B. Birchfield, T. Xu, K. M. Gegner, K. S. Shetye, T. J. Overbye (Texas A&M University)",
+          "url": "https://electricgrids.engr.tamu.edu"
+        },
+        {
+          "name": "MATPOWER (distributor)",
+          "url": "https://matpower.org"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "A. B. Birchfield, T. Xu, K. M. Gegner, K. S. Shetye, T. J. Overbye (Texas A&M University)",
+          "MATPOWER (distributor)"
+        ],
+        "licence": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+        "attribution": "case_ACTIVSg2000.m, A.B. Birchfield, T. Xu, K.M. Gegner, K.S. Shetye and T.J. Overbye (Texas A&M University), CC BY 4.0, distributed with MATPOWER 8.1; converted to gtopt by the gtopt authors (DC OPF, linear costs).",
+        "modified": "source: unmodified except xz compression; case: converted by gtopt pp2gtopt (DC approximation, quadratic cost terms dropped)",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Single-hour DC OPF snapshot of the synthetic grid with its MATPOWER generator costs (linear term).",
+        "The AC-check variant (cases/ac_check_matpower of gtopt) is held back until a gtopt builder fix (slack unit and static generators) lands."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 5206,
+          "cols": 6763,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 2000,
+        "generators": 432,
+        "lines": 3206,
+        "demands": 1125,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "usa/dc_opf/activsg10k",
+      "path": "usa/dc_opf/activsg10k",
+      "collection": "countries",
+      "title": "Texas A&M synthetic US WECC 10,000-bus grid ACTIVSg10k (MATPOWER 8.1)",
+      "date": "snapshot (one hour)",
+      "country": "usa",
+      "application": "dc_opf",
+      "method": "monolithic",
+      "represents": "Synthetic grid, representative of the US part of the Western Interconnection (WECC, https://www.wecc.org), not the real network: 'entirely synthetic 10,000 bus case, geographically situated in US portion of the WECC system' (file header)",
+      "case_json": "case/activsg10k.json.zst",
+      "profile": null,
+      "source": {
+        "files": [
+          {
+            "path": "source/case_ACTIVSg10k.m.xz",
+            "sha256": "886189185cfe4799b390db059c8cd007951e84f2252e57aa46df69bce6204eca",
+            "bytes": 488088
+          }
+        ],
+        "origin": "MATPOWER 8.1 data/case_ACTIVSg10k.m (https://github.com/MATPOWER/matpower, commit 1a828c7af590714499284e36ee9c81273388c594); A. B. Birchfield et al., 'Grid Structural Characteristics as Validation Criteria for Synthetic Networks', IEEE TPWRS 32(4), 2017, doi:10.1109/TPWRS.2016.2616385",
+        "publisher": "Texas A&M University (ARPA-E GRID DATA), distributed with MATPOWER",
+        "licence": "CC-BY-4.0 (stated in the file header: Copyright (c) 2017-2018 by A.B. Birchfield, T. Xu, K.M. Gegner, K.S. Shetye, and T.J. Overbye)"
+      },
+      "converter": {
+        "tool": "pp2gtopt",
+        "flags": [
+          "--solver",
+          "monolithic",
+          "--no-check"
+        ],
+        "input": "source/case_ACTIVSg10k.m.xz",
+        "decompress": true,
+        "argv": [
+          "pp2gtopt",
+          "-f",
+          "{input}",
+          "-o",
+          "{out_json}",
+          "--solver",
+          "monolithic",
+          "--no-check"
+        ],
+        "gtopt_revision": "70769bdf49",
+        "note": "pp2gtopt (pandapower 3.5.6); needs the matpower extra; quadratic cost terms are dropped (linear coefficient kept)"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/activsg10k/output && cd ~/gtopt-cases-out/usa/dc_opf/activsg10k/output && gtopt \"$REPO/usa/dc_opf/activsg10k/case/activsg10k.json.zst\" --set input_directory=\"$REPO/usa/dc_opf/activsg10k/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only activsg10k",
+        "output": "~/gtopt-cases-out/usa/dc_opf/activsg10k",
+        "resources": {
+          "class": "medium",
+          "guide": "single-hour DC OPF, 10,000 buses; under a minute, < 2 GB RAM"
+        },
+        "rebuild": "tools/get_case.py rebuild activsg10k"
+      },
+      "rights_holders": [
+        {
+          "name": "A. B. Birchfield, T. Xu, K. M. Gegner, K. S. Shetye, T. J. Overbye (Texas A&M University)",
+          "url": "https://electricgrids.engr.tamu.edu"
+        },
+        {
+          "name": "MATPOWER (distributor)",
+          "url": "https://matpower.org"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "A. B. Birchfield, T. Xu, K. M. Gegner, K. S. Shetye, T. J. Overbye (Texas A&M University)",
+          "MATPOWER (distributor)"
+        ],
+        "licence": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+        "attribution": "case_ACTIVSg10k.m, A.B. Birchfield, T. Xu, K.M. Gegner, K.S. Shetye and T.J. Overbye (Texas A&M University), CC BY 4.0, distributed with MATPOWER 8.1; converted to gtopt by the gtopt authors (DC OPF, linear costs).",
+        "modified": "source: unmodified except xz compression; case: converted by gtopt pp2gtopt (DC approximation, quadratic cost terms dropped)",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Single-hour DC OPF snapshot of the synthetic grid with its MATPOWER generator costs (linear term).",
+        "The AC-check variant (cases/ac_check_matpower of gtopt) is held back until a gtopt builder fix (slack unit and static generators) lands."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 22706,
+          "cols": 28813,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 10000,
+        "generators": 1937,
+        "lines": 12706,
+        "demands": 4170,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "usa/production_cost/rts_gmlc_w01",
+      "path": "usa/production_cost/rts_gmlc_w01",
+      "collection": "countries",
+      "title": "RTS-GMLC 73-bus system, first week of 2020 (hourly, day-ahead profiles)",
+      "date": "2020-01-01 to 2020-01-07 (168 h, daily stages)",
+      "country": "usa",
+      "application": "production_cost",
+      "method": "monolithic",
+      "represents": "Synthetic system, representative of the US Southwest, not the real network: the RTS-96 topology placed 'in SW United States that roughly covers L.A. to L.V.', with regional load profiles of LADWP (region 3), NV Energy (region 2) and Arizona Public Service (region 1); 'not intended to represent existing infrastructure' (RTS-GMLC.pdf, GridMod/RTS-GMLC v0.2.3)",
+      "case_json": "case/rts_gmlc_w01.json",
+      "profile": null,
+      "source": {
+        "files": [
+          {
+            "path": "source/RTS_Data/SourceData/branch.csv.zst",
+            "sha256": "cb1cebcf67f119527049cf4a94e1956bb2673e402650b8905e8b16632a74eeb0",
+            "bytes": 986
+          },
+          {
+            "path": "source/RTS_Data/SourceData/bus.csv.zst",
+            "sha256": "e120aca81b5035a2de8ca99158bf306f96896187d1922bfa9a3e2f08ad25d373",
+            "bytes": 2173
+          },
+          {
+            "path": "source/RTS_Data/SourceData/gen.csv.zst",
+            "sha256": "cc76f0b0b32f0cf80c8493c550495f02072754d7b4696390f9116db8cf97e392",
+            "bytes": 3251
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/Hydro/DAY_AHEAD_hydro.csv.zst",
+            "sha256": "5156910714832ff230d45b9bb4fc6cee64105fadf3634d26c32550e1e60da7bc",
+            "bytes": 1383
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/Load/DAY_AHEAD_regional_Load.csv.zst",
+            "sha256": "16d0b23238160813b36a35882b343e1d3a942ef0aacdf8e1387324125c603e8d",
+            "bytes": 2902
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/PV/DAY_AHEAD_pv.csv.zst",
+            "sha256": "23e2992c26749819cd8f833c05117e5277d1ddfc481314680a488e9d2d0727e1",
+            "bytes": 2932
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/RTPV/DAY_AHEAD_rtpv.csv.zst",
+            "sha256": "669caecb7fbe2cdf0c520785ccb966768ee88eba985352f904e41bb52dccedf7",
+            "bytes": 2826
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/WIND/DAY_AHEAD_wind.csv.zst",
+            "sha256": "cf369df0273bc2c311de9440a5b6b7fe928e2db024535eb36b80e7b8b8c9b52a",
+            "bytes": 2006
+          }
+        ],
+        "origin": "GridMod/RTS-GMLC v0.2.3 (commit 3ece0d3725c844056132393ee252b3083dd4eab4), RTS_Data/SourceData and DAY_AHEAD time series",
+        "publisher": "NREL / GridMod consortium",
+        "licence": "NREL Data Use Disclaimer Agreement of RTS-GMLC (use, copy and distribute for any purpose, provided the entire notice appears in all copies; credit DOE/NREL/ALLIANCE in publications); full notice in source/NOTICE.md and case/NOTICE.md",
+        "redistribution_note": " Time-series files cut to the rows of 1-7 January 2020."
+      },
+      "converter": {
+        "tool": "gtopt cases/ac_check_rts_gmlc/make_case.py via tools/stage_make_case.py",
+        "flags": [
+          "rts_dispatch",
+          "--days",
+          "7",
+          "--start-day",
+          "1"
+        ],
+        "input": "source",
+        "argv": [
+          "{python}",
+          "{repo}/tools/stage_make_case.py",
+          "rts_dispatch",
+          "--source",
+          "{input}",
+          "--gtopt-src",
+          "{gtopt_src}",
+          "--out-json",
+          "{out_json}",
+          "--days",
+          "7",
+          "--start-day",
+          "1"
+        ],
+        "gtopt_revision": "70769bdf49",
+        "note": "needs GTOPT_SRC=<gtopt checkout> (the builder lives in the gtopt repository) and the zstd command"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/production_cost/rts_gmlc_w01/output && cd ~/gtopt-cases-out/usa/production_cost/rts_gmlc_w01/output && gtopt \"$REPO/usa/production_cost/rts_gmlc_w01/case/rts_gmlc_w01.json\" --set input_directory=\"$REPO/usa/production_cost/rts_gmlc_w01/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only rts_gmlc_w01",
+        "output": "~/gtopt-cases-out/usa/production_cost/rts_gmlc_w01",
+        "resources": {
+          "class": "small",
+          "guide": "LP of one week, 73 buses, 156 units; under a minute, < 1 GB RAM"
+        },
+        "rebuild": "GTOPT_SRC=<gtopt> tools/get_case.py rebuild rts_gmlc_w01"
+      },
+      "rights_holders": [
+        {
+          "name": "National Renewable Energy Laboratory (NREL) / Alliance for Sustainable Energy, LLC, for the U.S. DOE (GridMod consortium)",
+          "url": "https://github.com/GridMod/RTS-GMLC"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "National Renewable Energy Laboratory (NREL) / Alliance for Sustainable Energy, LLC, for the U.S. DOE (GridMod consortium)"
+        ],
+        "licence": "NREL Data Use Disclaimer Agreement of RTS-GMLC (use, copy and distribute for any purpose, provided the entire notice appears in all copies; credit DOE/NREL/ALLIANCE in publications); full notice in source/NOTICE.md and case/NOTICE.md",
+        "attribution": "RTS-GMLC v0.2.3 (GridMod consortium; DOE/NREL/ALLIANCE), C. Barrows et al., IEEE TPWRS 35(1), 2020, doi:10.1109/TPWRS.2019.2925557; converted to gtopt by the gtopt authors.",
+        "modified": "source: upstream CSVs zstd-compressed (plain when under 4 KiB); the time-series files are extracts with the header and the rows of 1-7 January 2020 only (tools/stage_make_case.py puts them back at their day-of-year offset); case: built by the gtopt builder",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "DC Kirchhoff dispatch, no commitment, linear cost = fuel price x average heat rate + VOM; storage and CSP left out.",
+        "model_options.ac_check = report on every block (AC power-flow check of the dispatch)."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 112392,
+          "cols": 287112,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 73,
+        "generators": 156,
+        "lines": 120,
+        "demands": 51,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 168,
+        "stages": 7,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 168.0
+      }
+    },
+    {
+      "id": "usa/unit_commitment/rts_gmlc_uc_d195",
+      "path": "usa/unit_commitment/rts_gmlc_uc_d195",
+      "collection": "countries",
+      "title": "RTS-GMLC 73-bus system, day 195 of 2020 (2020-07-13): hourly unit commitment + 5-minute real-time snapshots",
+      "date": "2020-07-13 (24 h)",
+      "country": "usa",
+      "application": "unit_commitment",
+      "method": "monolithic",
+      "represents": "Synthetic system, representative of the US Southwest, not the real network: the RTS-96 topology placed 'in SW United States that roughly covers L.A. to L.V.', with regional load profiles of LADWP (region 3), NV Energy (region 2) and Arizona Public Service (region 1); 'not intended to represent existing infrastructure' (RTS-GMLC.pdf, GridMod/RTS-GMLC v0.2.3)",
+      "case_json": "case/rts_gmlc_uc_d195.json",
+      "profile": null,
+      "source": {
+        "files": [
+          {
+            "path": "source/RTS_Data/SourceData/branch.csv.zst",
+            "sha256": "cb1cebcf67f119527049cf4a94e1956bb2673e402650b8905e8b16632a74eeb0",
+            "bytes": 986
+          },
+          {
+            "path": "source/RTS_Data/SourceData/bus.csv.zst",
+            "sha256": "e120aca81b5035a2de8ca99158bf306f96896187d1922bfa9a3e2f08ad25d373",
+            "bytes": 2173
+          },
+          {
+            "path": "source/RTS_Data/SourceData/gen.csv.zst",
+            "sha256": "cc76f0b0b32f0cf80c8493c550495f02072754d7b4696390f9116db8cf97e392",
+            "bytes": 3251
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/Hydro/DAY_AHEAD_hydro.csv",
+            "sha256": "f0ef4d7e6bdf290337314d54396e06cd511f93552298682de44401fd3090a854",
+            "bytes": 2869
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/Load/DAY_AHEAD_regional_Load.csv",
+            "sha256": "e1ac155353d5950ab0aafba07fcdc32a747e75525466b015bd87be7e10fd305c",
+            "bytes": 1194
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/Load/REAL_TIME_regional_Load.csv.zst",
+            "sha256": "f3032831c91324498ecb609ef10884ea34c6d31c6cd404a97322fa6aeee1f17e",
+            "bytes": 4576
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/PV/DAY_AHEAD_pv.csv",
+            "sha256": "67b6e1077bba9e52dd9f858371c197c5e28a3b0c75d6b87de5de894e19e45318",
+            "bytes": 2649
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/PV/REAL_TIME_pv.csv.zst",
+            "sha256": "8c1e9b3b829c83f97f13876f74436fcb0239b3e72be95635aa27c878fbf6d34e",
+            "bytes": 6871
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/RTPV/DAY_AHEAD_rtpv.csv",
+            "sha256": "05d9240781422d6a0228e1860e8f4b5e78953dd15e5a2ba4eba85c763a07218a",
+            "bytes": 3063
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/RTPV/REAL_TIME_rtpv.csv.zst",
+            "sha256": "714fa94357b3176cab4d052d89a2dc52df18f4d3fa757b7f1e8d01f11cd7ff3a",
+            "bytes": 7055
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/WIND/DAY_AHEAD_wind.csv",
+            "sha256": "145e77ac29f3deec37f7bc5f294ec1c5e873811bb0bf198f4bb7f802866d0578",
+            "bytes": 883
+          },
+          {
+            "path": "source/RTS_Data/timeseries_data_files/WIND/REAL_TIME_wind.csv.zst",
+            "sha256": "54d88c6139844624ad796e482b0464329509cf5d35f2e36b6820434a815d3cb9",
+            "bytes": 3175
+          }
+        ],
+        "origin": "GridMod/RTS-GMLC v0.2.3 (commit 3ece0d3725c844056132393ee252b3083dd4eab4), RTS_Data/SourceData, DAY_AHEAD and REAL_TIME time series",
+        "publisher": "NREL / GridMod consortium",
+        "licence": "NREL Data Use Disclaimer Agreement of RTS-GMLC (use, copy and distribute for any purpose, provided the entire notice appears in all copies; credit DOE/NREL/ALLIANCE in publications); full notice in source/NOTICE.md and case/NOTICE.md",
+        "redistribution_note": " Time-series files cut to the rows of 13 July 2020 (day 195)."
+      },
+      "converter": {
+        "tool": "gtopt cases/sced_rts_gmlc/make_case.py via tools/stage_make_case.py",
+        "flags": [
+          "rts_uc",
+          "--day",
+          "195"
+        ],
+        "input": "source",
+        "argv": [
+          "{python}",
+          "{repo}/tools/stage_make_case.py",
+          "rts_uc",
+          "--source",
+          "{input}",
+          "--gtopt-src",
+          "{gtopt_src}",
+          "--out-json",
+          "{out_json}",
+          "--day",
+          "195"
+        ],
+        "gtopt_revision": "70769bdf49",
+        "note": "needs GTOPT_SRC=<gtopt checkout> and the zstd command; also writes case/snapshots_5min.csv.zst (input of gtopt_sced)"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/unit_commitment/rts_gmlc_uc_d195/output && cd ~/gtopt-cases-out/usa/unit_commitment/rts_gmlc_uc_d195/output && gtopt \"$REPO/usa/unit_commitment/rts_gmlc_uc_d195/case/rts_gmlc_uc_d195.json\" --set input_directory=\"$REPO/usa/unit_commitment/rts_gmlc_uc_d195/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only rts_gmlc_uc_d195",
+        "output": "~/gtopt-cases-out/usa/unit_commitment/rts_gmlc_uc_d195",
+        "resources": {
+          "class": "small",
+          "guide": "MIP of one day, 73 commitments; minutes with HiGHS, < 1 GB RAM"
+        },
+        "rebuild": "GTOPT_SRC=<gtopt> tools/get_case.py rebuild rts_gmlc_uc_d195"
+      },
+      "rights_holders": [
+        {
+          "name": "National Renewable Energy Laboratory (NREL) / Alliance for Sustainable Energy, LLC, for the U.S. DOE (GridMod consortium)",
+          "url": "https://github.com/GridMod/RTS-GMLC"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "National Renewable Energy Laboratory (NREL) / Alliance for Sustainable Energy, LLC, for the U.S. DOE (GridMod consortium)"
+        ],
+        "licence": "NREL Data Use Disclaimer Agreement of RTS-GMLC (use, copy and distribute for any purpose, provided the entire notice appears in all copies; credit DOE/NREL/ALLIANCE in publications); full notice in source/NOTICE.md and case/NOTICE.md",
+        "attribution": "RTS-GMLC v0.2.3 (GridMod consortium; DOE/NREL/ALLIANCE), C. Barrows et al., IEEE TPWRS 35(1), 2020, doi:10.1109/TPWRS.2019.2925557; converted to gtopt by the gtopt authors.",
+        "modified": "source: upstream CSVs zstd-compressed (plain when under 4 KiB); the time-series files are extracts with the header and the rows of 13 July 2020 (day 195) only (tools/stage_make_case.py puts them back at their day-of-year offset); case: built by the gtopt builder",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Thermal fleet with unit commitment (PMin, ramps, min up/down, cold start cost); steam and nuclear start online at PMin.",
+        "snapshots_5min.csv.zst: REAL_TIME 5-minute loads and PV/RTPV/wind availability of the day, for the gtopt_sced real-time replay."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 8975,
+          "cols": 7428,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 73,
+        "generators": 156,
+        "lines": 120,
+        "demands": 51,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 73,
+        "user_constraints": 0,
+        "blocks": 24,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 24.0
+      }
+    },
+    {
+      "id": "usa/dc_opf/wecc240_2018",
+      "path": "usa/dc_opf/wecc240_2018",
+      "collection": "countries",
+      "title": "WECC 240-bus reduced model, 2018 case (one hour)",
+      "date": "snapshot (one hour)",
+      "country": "usa",
+      "application": "dc_opf",
+      "method": "monolithic",
+      "represents": "Reduced (synthetic equivalent) model of the US/Canada/Mexico Western Interconnection footprint (WECC, https://www.wecc.org), 2018 generation fleet (NREL, Yuan et al. 2020); not the real network",
+      "case_json": "case/wecc240_2018.json",
+      "profile": null,
+      "source": {
+        "files": [
+          {
+            "path": "source/COPYRIGHT.wecc240.md",
+            "sha256": "3ea664285b9cb673dd26dbaf007a349a35ce80adfeaf488a89c5624b186ac57e",
+            "bytes": 158
+          },
+          {
+            "path": "source/LICENSE.wecc240",
+            "sha256": "66de33ab9b636116ea61ed03f0fff2f1320c76eb4934df533b5632cd3e6d3cf2",
+            "bytes": 1073
+          },
+          {
+            "path": "source/wecc240_2018.py",
+            "sha256": "39a0c59ff30a483c7a9dd87d779810ffafc481f285f7053f127606fe288e4a38",
+            "bytes": 96122
+          }
+        ],
+        "origin": "eudoxys/wecc240 (https://github.com/eudoxys/wecc240, commit 193dd98fc6012c15e070cf8fad07af1d2017f144): wecc240/wecc240_2018.py",
+        "publisher": "Eudoxys Sciences LLC / NREL (Alliance for Sustainable Energy, LLC)",
+        "licence": "MIT"
+      },
+      "converter": {
+        "tool": "tools/build_wecc240.py (pp2gtopt)",
+        "flags": [
+          "opf"
+        ],
+        "input": "source",
+        "argv": [
+          "{python}",
+          "{repo}/tools/build_wecc240.py",
+          "opf",
+          "--source",
+          "{input}",
+          "-o",
+          "{out_json}"
+        ],
+        "gtopt_revision": "70769bdf49",
+        "note": "reads the PYPOWER case as data (ast), writes a MATPOWER .m and runs pp2gtopt; quadratic cost terms dropped"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/wecc240_2018/output && cd ~/gtopt-cases-out/usa/dc_opf/wecc240_2018/output && gtopt \"$REPO/usa/dc_opf/wecc240_2018/case/wecc240_2018.json\" --set input_directory=\"$REPO/usa/dc_opf/wecc240_2018/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only wecc240_2018",
+        "output": "~/gtopt-cases-out/usa/dc_opf/wecc240_2018",
+        "resources": {
+          "class": "small",
+          "guide": "single-hour DC OPF, 243 buses; seconds, < 1 GB RAM"
+        },
+        "rebuild": "tools/get_case.py rebuild wecc240_2018"
+      },
+      "rights_holders": [
+        {
+          "name": "Eudoxys Sciences LLC; Alliance for Sustainable Energy, LLC (eudoxys/wecc240, MIT licence)",
+          "url": "https://github.com/eudoxys/wecc240"
+        },
+        {
+          "name": "H. Yuan, R. S. Biswas, J. Tan, Y. Zhang (NREL, reduced 240-bus WECC model)",
+          "url": "https://doi.org/10.1109/TD39804.2020.9299666"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Eudoxys Sciences LLC; Alliance for Sustainable Energy, LLC (eudoxys/wecc240, MIT licence)",
+          "H. Yuan, R. S. Biswas, J. Tan, Y. Zhang (NREL, reduced 240-bus WECC model)"
+        ],
+        "licence": "MIT (eudoxys/wecc240 LICENSE, copied as source/LICENSE.wecc240 with COPYRIGHT.wecc240.md)",
+        "attribution": "WECC 240-bus 2018 case from eudoxys/wecc240 (Copyright (c) 2025-2026 Eudoxys Sciences LLC, (c) 2026 Alliance for Sustainable Energy, LLC; MIT), based on the NREL reduced 240-bus WECC model (Yuan et al., IEEE T&D 2020); converted to gtopt by the gtopt authors.",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "modified": "source: wecc240_2018.py unmodified; case: converted by gtopt pp2gtopt",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Single-hour DC OPF of the 2018 case as published (bus loads and costs of wecc240_2018.py).",
+        "The two HVDC lines (Pacific DC Intertie, Intermountain) are not converted (pp2gtopt has no DC-line element)."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 690,
+          "cols": 967,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 243,
+        "generators": 140,
+        "lines": 447,
+        "demands": 137,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "usa/production_cost/wecc240_2018w30",
+      "path": "usa/production_cost/wecc240_2018w30",
+      "collection": "countries",
+      "title": "WECC 240-bus reduced model, 2018 network and costs, week of 2018-07-23 (hourly bus loads)",
+      "date": "2018-07-23 to 2018-07-29 (168 h, Pacific time, daily stages)",
+      "country": "usa",
+      "application": "production_cost",
+      "method": "monolithic",
+      "represents": "Reduced (synthetic equivalent) model of the US/Canada/Mexico Western Interconnection footprint (WECC, https://www.wecc.org), 2018 generation fleet (NREL, Yuan et al. 2020); not the real network",
+      "case_json": "case/wecc240_2018w30.json",
+      "profile": null,
+      "source": {
+        "files": [
+          {
+            "path": "source/COPYRIGHT.wecc240.md",
+            "sha256": "3ea664285b9cb673dd26dbaf007a349a35ce80adfeaf488a89c5624b186ac57e",
+            "bytes": 158
+          },
+          {
+            "path": "source/LICENSE.wecc240",
+            "sha256": "66de33ab9b636116ea61ed03f0fff2f1320c76eb4934df533b5632cd3e6d3cf2",
+            "bytes": 1073
+          },
+          {
+            "path": "source/wecc240_2018.py",
+            "sha256": "39a0c59ff30a483c7a9dd87d779810ffafc481f285f7053f127606fe288e4a38",
+            "bytes": 96122
+          },
+          {
+            "path": "source/wecc240_bus_mw_2018w30.csv.zst",
+            "sha256": "3a6f2543dabe1bd96ef31b084cda7c53ae98896efcfd92ca7787f29f3f86dd51",
+            "bytes": 76742
+          }
+        ],
+        "origin": "eudoxys/wecc240 (https://github.com/eudoxys/wecc240, commit 193dd98fc6012c15e070cf8fad07af1d2017f144): wecc240/wecc240_2018.py, one-week extract of wecc240/data/bus_mw.csv.gz (sha256 3534477691d7399e0ef4f82ef7672587b180876509498bb28f9ebd7a5d5d236e)",
+        "publisher": "Eudoxys Sciences LLC / NREL (Alliance for Sustainable Energy, LLC)",
+        "licence": "MIT"
+      },
+      "converter": {
+        "tool": "tools/build_wecc240.py (pp2gtopt)",
+        "flags": [
+          "week"
+        ],
+        "input": "source",
+        "argv": [
+          "{python}",
+          "{repo}/tools/build_wecc240.py",
+          "week",
+          "--source",
+          "{input}",
+          "-o",
+          "{out_json}"
+        ],
+        "gtopt_revision": "70769bdf49",
+        "note": "reads the PYPOWER case as data (ast), writes a MATPOWER .m and runs pp2gtopt; quadratic cost terms dropped",
+        "flatten": true,
+        "drop": [
+          "options.input_directory"
+        ]
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/production_cost/wecc240_2018w30/output && cd ~/gtopt-cases-out/usa/production_cost/wecc240_2018w30/output && gtopt \"$REPO/usa/production_cost/wecc240_2018w30/case/wecc240_2018w30.json\" --set input_directory=\"$REPO/usa/production_cost/wecc240_2018w30/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only wecc240_2018w30",
+        "output": "~/gtopt-cases-out/usa/production_cost/wecc240_2018w30",
+        "resources": {
+          "class": "small",
+          "guide": "LP of one week, 243 buses, 140 units; seconds, < 1 GB RAM"
+        },
+        "rebuild": "tools/get_case.py rebuild wecc240_2018w30"
+      },
+      "rights_holders": [
+        {
+          "name": "Eudoxys Sciences LLC; Alliance for Sustainable Energy, LLC (eudoxys/wecc240, MIT licence)",
+          "url": "https://github.com/eudoxys/wecc240"
+        },
+        {
+          "name": "H. Yuan, R. S. Biswas, J. Tan, Y. Zhang (NREL, reduced 240-bus WECC model)",
+          "url": "https://doi.org/10.1109/TD39804.2020.9299666"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "Eudoxys Sciences LLC; Alliance for Sustainable Energy, LLC (eudoxys/wecc240, MIT licence)",
+          "H. Yuan, R. S. Biswas, J. Tan, Y. Zhang (NREL, reduced 240-bus WECC model)"
+        ],
+        "licence": "MIT (eudoxys/wecc240 LICENSE, copied as source/LICENSE.wecc240 with COPYRIGHT.wecc240.md)",
+        "attribution": "WECC 240-bus 2018 case from eudoxys/wecc240 (Copyright (c) 2025-2026 Eudoxys Sciences LLC, (c) 2026 Alliance for Sustainable Energy, LLC; MIT), based on the NREL reduced 240-bus WECC model (Yuan et al., IEEE T&D 2020); converted to gtopt by the gtopt authors.",
+        "conversion_layer": "CC0-1.0, to the extent the gtopt authors hold any rights; grants no right in the third-party data",
+        "modified": "source: wecc240_2018.py unmodified; wecc240_bus_mw_2018w30.csv.zst = the 168 hours 2018-07-23 00:00 to 2018-07-29 23:00 (America/Los_Angeles) of bus_mw.csv.gz, buses with load only, empty cells as 0, columns renamed load@bus:<n>; case: converted by gtopt pp2gtopt",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Hourly bus loads of the week of the 2018 annual peak (eudoxys/wecc240 data/bus_mw.csv.gz, 130 load buses; the other 7 load buses keep the case value).",
+        "The two HVDC lines are not converted (pp2gtopt has no DC-line element)."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 16560,
+          "cols": 23208,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 243,
+        "generators": 140,
+        "lines": 447,
+        "demands": 137,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 168,
+        "stages": 7,
+        "phases": 7,
+        "scenarios": 1,
+        "horizon_hours": 168.0
+      }
+    },
+    {
+      "id": "usa/dc_opf/wecc179",
+      "path": "usa/dc_opf/wecc179",
+      "collection": "countries",
+      "title": "WECC 179-bus reduced model (as distributed with ANDES), one hour",
+      "date": "snapshot (one hour)",
+      "country": "usa",
+      "application": "dc_opf",
+      "method": "monolithic",
+      "represents": "Reduced dynamic-study equivalent of the Western Interconnection (WECC, https://www.wecc.org): 179 buses, 29 machines; 'generator inertia data were built with reference to the WECC system and may not match the real system' (IEEE PES test cases library); not the real network",
+      "case_json": "case/wecc179.json",
+      "profile": null,
+      "source": {
+        "redistributed": false,
+        "redistribution_note": "Not in this repository: the original data have no stated licence (ANDES distributes a modified copy under GPL-3.0). tools/get_case.py fetch wecc179 downloads wecc.raw from a pinned ANDES commit, checks its sha256 and converts it.",
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/CURENT/andes/9341e6270cec68ebf118e67e612d28c85bc000b8/andes/cases/wecc/wecc.raw",
+            "path": "source/wecc.raw",
+            "sha256": "623ba186fc317abd3e61be456129bebfe8b1512819307e91b659ea7a299baad3"
+          }
+        ],
+        "origin": "ANDES andes/cases/wecc/wecc.raw ('CURENT WECC 179-BUS 263-BRANCH SYSTEM (MODIFIED)'); origin of the 179-bus, 29-machine WECC model: EPRI TR-104586 (1994), per the IEEE PES test cases library of power system sustained oscillations (https://web.eecs.utk.edu/~kaisun/Oscillation/)",
+        "publisher": "CURENT (ANDES); IEEE PES task force test cases",
+        "licence": "ANDES repository: GPL-3.0; original data: no licence stated; not redistributed here"
+      },
+      "converter": {
+        "tool": "psse2gtopt",
+        "flags": [],
+        "input": "source/wecc.raw",
+        "argv": [
+          "psse2gtopt",
+          "-i",
+          "{input}",
+          "-o",
+          "{out_dir}"
+        ],
+        "gtopt_revision": "70769bdf49",
+        "note": "PSS/E RAW holds no costs: every unit gets psse2gtopt's uniform 10 USD/MWh (synthetic, not WECC data); the 13 negative loads become fixed injections"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/dc_opf/wecc179/output && cd ~/gtopt-cases-out/usa/dc_opf/wecc179/output && gtopt \"$REPO/usa/dc_opf/wecc179/case/wecc179.json\" --set input_directory=\"$REPO/usa/dc_opf/wecc179/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only wecc179",
+        "output": "~/gtopt-cases-out/usa/dc_opf/wecc179",
+        "resources": {
+          "class": "small",
+          "guide": "single-hour DC OPF, 179 buses; seconds"
+        },
+        "rebuild": "tools/get_case.py fetch wecc179"
+      },
+      "rights_holders": [
+        {
+          "name": "CURENT (ANDES, H. Cui)",
+          "url": "https://github.com/CURENT/andes"
+        },
+        {
+          "name": "IEEE PES test cases library (K. Sun et al.)",
+          "url": "https://web.eecs.utk.edu/~kaisun/Oscillation/"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "CURENT (ANDES, H. Cui)",
+          "IEEE PES test cases library (K. Sun et al.)"
+        ],
+        "licence": "not redistributed (original data without a stated licence; ANDES copy GPL-3.0)",
+        "attribution": "WECC 179-bus system, wecc.raw as distributed with ANDES (CURENT); converted to gtopt by the user with psse2gtopt.",
+        "modified": "nothing redistributed",
+        "conversion_layer": "CC0-1.0 for the README and catalog entry",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Recipe only.",
+        "Synthetic uniform cost 10 USD/MWh for every unit (PSS/E has no economic data): a network / feasibility case, not an economic dispatch."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 442,
+          "cols": 575,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 179,
+        "generators": 42,
+        "lines": 263,
+        "demands": 91,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "usa/unit_commitment/pjm2017_example1_fixed",
+      "path": "usa/unit_commitment/pjm2017_example1_fixed",
+      "collection": "countries",
+      "title": "PJM 2017 fast-start pricing, Example 1, restricted LMP (pricing_mode fixed)",
+      "date": "snapshot",
+      "country": "usa",
+      "application": "unit_commitment",
+      "method": "monolithic",
+      "represents": "Illustrative 3-bus example published by PJM (https://www.pjm.com) in 'Proposed Enhancements to Energy Price Formation' (15 Nov 2017, Appendix B, Example 1; FERC docket EL18-34); not a model of the PJM network",
+      "case_json": "case/uc_pricing_lit_pjm1_fixed.json",
+      "profile": null,
+      "source": {
+        "redistributed": false,
+        "redistribution_note": "The case JSON lives in the gtopt repository (cases/uc_pricing_lit_pjm1_fixed); tools/get_case.py fetch pjm2017_example1_fixed downloads it from commit 9708b66a019d01b7044451bc927efe6d6d355963, checks its sha256 and copies it into the git-ignored case/.",
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/gtopt-community/gtopt/9708b66a019d01b7044451bc927efe6d6d355963/cases/uc_pricing_lit_pjm1_fixed/uc_pricing_lit_pjm1_fixed.json",
+            "path": "source/uc_pricing_lit_pjm1_fixed.json",
+            "sha256": "81f8c867a382f255cc1ad69552c7a1da7e56e6ecb0396b99f5a3c8d9a0cb68fc"
+          }
+        ],
+        "origin": "PJM Interconnection, 'Proposed Enhancements to Energy Price Formation', 15 Nov 2017, Appendix B, Example 1; hand-built gtopt case (gtopt cases/uc_pricing_lit_pjm1_fixed)",
+        "publisher": "gtopt authors",
+        "licence": "AGPL-3.0-or-later OR LicenseRef-gtopt-commercial (gtopt repository)"
+      },
+      "converter": {
+        "tool": "cp (case JSON hand-built in the gtopt repository)",
+        "flags": [],
+        "input": "source/uc_pricing_lit_pjm1_fixed.json",
+        "argv": [
+          "cp",
+          "{input}",
+          "{out_json}"
+        ],
+        "gtopt_revision": "9708b66a019d01b7044451bc927efe6d6d355963"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/unit_commitment/pjm2017_example1_fixed/output && cd ~/gtopt-cases-out/usa/unit_commitment/pjm2017_example1_fixed/output && gtopt \"$REPO/usa/unit_commitment/pjm2017_example1_fixed/case/uc_pricing_lit_pjm1_fixed.json\" --set input_directory=\"$REPO/usa/unit_commitment/pjm2017_example1_fixed/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only pjm2017_example1_fixed",
+        "output": "~/gtopt-cases-out/usa/unit_commitment/pjm2017_example1_fixed",
+        "resources": {
+          "class": "small",
+          "guide": "seconds, < 1 GB RAM"
+        },
+        "rebuild": "tools/get_case.py fetch pjm2017_example1_fixed"
+      },
+      "rights_holders": [
+        {
+          "name": "gtopt authors (gtopt repository, AGPL-3.0); system data from PJM Interconnection, 'Proposed Enhancements to Energy Price Formation', 15 Nov 2017, Appendix B, Example 1",
+          "url": "https://www.pjm.com"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "gtopt authors (gtopt repository, AGPL-3.0); system data from PJM Interconnection, 'Proposed Enhancements to Energy Price Formation', 15 Nov 2017, Appendix B, Example 1"
+        ],
+        "licence": "the gtopt case JSON is part of the gtopt repository (AGPL-3.0-or-later OR LicenseRef-gtopt-commercial); not redistributed here: fetched from a pinned commit",
+        "attribution": "gtopt repository (https://github.com/gtopt-community/gtopt), cases/<name>",
+        "modified": "nothing redistributed: the case JSON is downloaded from the gtopt repository by tools/get_case.py fetch",
+        "conversion_layer": "CC0-1.0 for the README and catalog entry",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Recipe only: the case JSON is in the gtopt repository.",
+        "3 buses, 4 units (2 block-loaded), one congested line; MIP."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 157,
+          "cols": 159,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 3,
+        "generators": 4,
+        "lines": 3,
+        "demands": 2,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 2,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "usa/unit_commitment/pjm2017_example1_fast_start",
+      "path": "usa/unit_commitment/pjm2017_example1_fast_start",
+      "collection": "countries",
+      "title": "PJM 2017 fast-start pricing, Example 1, integer relaxation (pricing_mode fast_start)",
+      "date": "snapshot",
+      "country": "usa",
+      "application": "unit_commitment",
+      "method": "monolithic",
+      "represents": "Illustrative 3-bus example published by PJM (https://www.pjm.com) in 'Proposed Enhancements to Energy Price Formation' (15 Nov 2017, Appendix B, Example 1; FERC docket EL18-34); not a model of the PJM network",
+      "case_json": "case/uc_pricing_lit_pjm1_fast_start.json",
+      "profile": null,
+      "source": {
+        "redistributed": false,
+        "redistribution_note": "The case JSON lives in the gtopt repository (cases/uc_pricing_lit_pjm1_fast_start); tools/get_case.py fetch pjm2017_example1_fast_start downloads it from commit 9708b66a019d01b7044451bc927efe6d6d355963, checks its sha256 and copies it into the git-ignored case/.",
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/gtopt-community/gtopt/9708b66a019d01b7044451bc927efe6d6d355963/cases/uc_pricing_lit_pjm1_fast_start/uc_pricing_lit_pjm1_fast_start.json",
+            "path": "source/uc_pricing_lit_pjm1_fast_start.json",
+            "sha256": "33948848779d7afb31b120acf7ac6fb1976dc51878e1d0d0e3bfa8978518b5b2"
+          }
+        ],
+        "origin": "PJM Interconnection, 'Proposed Enhancements to Energy Price Formation', 15 Nov 2017, Appendix B, Example 1; hand-built gtopt case (gtopt cases/uc_pricing_lit_pjm1_fast_start)",
+        "publisher": "gtopt authors",
+        "licence": "AGPL-3.0-or-later OR LicenseRef-gtopt-commercial (gtopt repository)"
+      },
+      "converter": {
+        "tool": "cp (case JSON hand-built in the gtopt repository)",
+        "flags": [],
+        "input": "source/uc_pricing_lit_pjm1_fast_start.json",
+        "argv": [
+          "cp",
+          "{input}",
+          "{out_json}"
+        ],
+        "gtopt_revision": "9708b66a019d01b7044451bc927efe6d6d355963"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/usa/unit_commitment/pjm2017_example1_fast_start/output && cd ~/gtopt-cases-out/usa/unit_commitment/pjm2017_example1_fast_start/output && gtopt \"$REPO/usa/unit_commitment/pjm2017_example1_fast_start/case/uc_pricing_lit_pjm1_fast_start.json\" --set input_directory=\"$REPO/usa/unit_commitment/pjm2017_example1_fast_start/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only pjm2017_example1_fast_start",
+        "output": "~/gtopt-cases-out/usa/unit_commitment/pjm2017_example1_fast_start",
+        "resources": {
+          "class": "small",
+          "guide": "seconds, < 1 GB RAM"
+        },
+        "rebuild": "tools/get_case.py fetch pjm2017_example1_fast_start"
+      },
+      "rights_holders": [
+        {
+          "name": "gtopt authors (gtopt repository, AGPL-3.0); system data from PJM Interconnection, 'Proposed Enhancements to Energy Price Formation', 15 Nov 2017, Appendix B, Example 1",
+          "url": "https://www.pjm.com"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "gtopt authors (gtopt repository, AGPL-3.0); system data from PJM Interconnection, 'Proposed Enhancements to Energy Price Formation', 15 Nov 2017, Appendix B, Example 1"
+        ],
+        "licence": "the gtopt case JSON is part of the gtopt repository (AGPL-3.0-or-later OR LicenseRef-gtopt-commercial); not redistributed here: fetched from a pinned commit",
+        "attribution": "gtopt repository (https://github.com/gtopt-community/gtopt), cases/<name>",
+        "modified": "nothing redistributed: the case JSON is downloaded from the gtopt repository by tools/get_case.py fetch",
+        "conversion_layer": "CC0-1.0 for the README and catalog entry",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Recipe only: the case JSON is in the gtopt repository.",
+        "3 buses, 4 units (2 block-loaded), one congested line; MIP."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 157,
+          "cols": 159,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 3,
+        "generators": 4,
+        "lines": 3,
+        "demands": 2,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 2,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "benchmarks/ieee/ieee24_tep_corridors",
+      "path": "benchmarks/ieee/ieee24_tep_corridors",
+      "collection": "benchmarks",
+      "family": "ieee",
+      "title": "IEEE RTS-79 24-bus transmission expansion with seven new corridors (gtopt example)",
+      "date": "snapshot",
+      "country": null,
+      "application": "transmission_planning",
+      "method": "monolithic",
+      "represents": "Generic: the IEEE Reliability Test System (RTS-79), a test system of the IEEE RTS Task Force; represents no region",
+      "case_json": "case/ieee_24b_tep.json",
+      "profile": null,
+      "source": {
+        "redistributed": false,
+        "redistribution_note": "The case JSON lives in the gtopt repository (cases/ieee_24b_tep); tools/get_case.py fetch ieee24_tep_corridors downloads it from commit ba9426d3571679c38bdc03af4511a291559467ff, checks its sha256 and copies it into the git-ignored case/.",
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/gtopt-community/gtopt/ba9426d3571679c38bdc03af4511a291559467ff/cases/ieee_24b_tep/ieee_24b_tep.json",
+            "path": "source/ieee_24b_tep.json",
+            "sha256": "2797c2f3c9213b2076e753c5c85092f349eb8e8670d4976b83c48b06367450a0"
+          }
+        ],
+        "origin": "gtopt cases/ieee_24b_tep (IEEE RTS 24-bus network via pandapower.networks.case24_ieee_rts, seven new corridors of the RTS TEP literature)",
+        "publisher": "gtopt authors",
+        "licence": "AGPL-3.0-or-later OR LicenseRef-gtopt-commercial (gtopt repository)"
+      },
+      "converter": {
+        "tool": "cp (case JSON hand-built in the gtopt repository)",
+        "flags": [],
+        "input": "source/ieee_24b_tep.json",
+        "argv": [
+          "cp",
+          "{input}",
+          "{out_json}"
+        ],
+        "gtopt_revision": "ba9426d3571679c38bdc03af4511a291559467ff"
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/ieee/ieee24_tep_corridors/output && cd ~/gtopt-cases-out/benchmarks/ieee/ieee24_tep_corridors/output && gtopt \"$REPO/benchmarks/ieee/ieee24_tep_corridors/case/ieee_24b_tep.json\" --set input_directory=\"$REPO/benchmarks/ieee/ieee24_tep_corridors/case\" -d . --solver highs",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only ieee24_tep_corridors",
+        "output": "~/gtopt-cases-out/benchmarks/ieee/ieee24_tep_corridors",
+        "resources": {
+          "class": "small",
+          "guide": "seconds, < 1 GB RAM"
+        },
+        "rebuild": "tools/get_case.py fetch ieee24_tep_corridors"
+      },
+      "rights_holders": [
+        {
+          "name": "gtopt authors (gtopt repository, AGPL-3.0); network data of the IEEE RTS-79 as distributed by pandapower",
+          "url": "https://github.com/gtopt-community/gtopt"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "gtopt authors (gtopt repository, AGPL-3.0); network data of the IEEE RTS-79 as distributed by pandapower"
+        ],
+        "licence": "the gtopt case JSON is part of the gtopt repository (AGPL-3.0-or-later OR LicenseRef-gtopt-commercial); not redistributed here: fetched from a pinned commit",
+        "attribution": "gtopt repository (https://github.com/gtopt-community/gtopt), cases/<name>",
+        "modified": "nothing redistributed: the case JSON is downloaded from the gtopt repository by tools/get_case.py fetch",
+        "conversion_layer": "CC0-1.0 for the README and catalog entry",
+        "removal": "marcelomatusacuna@gmail.com, subject 'gtopt-cases removal request' (see DISCLAIMER.md)"
+      },
+      "notes": [
+        "Recipe only: the case JSON is in the gtopt repository.",
+        "Loads scaled to 35 % and line ratings to 30 % so the network binds; candidate_line_kvl_disjunctive = true; MIP with whole modules."
+      ],
+      "size": {
+        "lp": {
+          "lps": 1,
+          "rows": 56,
+          "cols": 62,
+          "gtopt_revision": "73694b9ab1b6",
+          "note": "from the HiGHS smoke run log (gtopt 1.4.0); nonzeros not recorded"
+        },
+        "buses": 24,
+        "generators": 11,
+        "lines": 45,
+        "demands": 17,
+        "batteries": 0,
+        "reservoirs": 0,
+        "commitments": 0,
+        "user_constraints": 0,
+        "blocks": 1,
+        "stages": 1,
+        "phases": 1,
+        "scenarios": 1,
+        "horizon_hours": 1.0
+      }
+    },
+    {
+      "id": "chile/distribution/aysen_sea",
+      "path": "chile/distribution/aysen_sea",
+      "date": "2024 (one year, 22 representative blocks)",
+      "country": "chile",
+      "application": "distribution",
+      "method": "monolithic",
+      "case_json": "case/aysen_sea.json",
+      "profile": null,
+      "size": {
+        "buses": 2891,
+        "generators": 12,
+        "lines": 2891,
+        "demands": 1743,
+        "batteries": 0,
+        "blocks": 22,
+        "stages": 1,
+        "scenarios": 1,
+        "lp": {
+          "lps": 1,
+          "rows": 950000,
+          "cols": 1420000,
+          "note": "approximate, from the gtopt cases/aysen_sea README"
+        }
+      },
+      "source": {
+        "files": [
+          {
+            "path": "source/sea.json",
+            "sha256": "6eee7d1588b1b4f677acfc25ab6bbaff2bdb2e7f8160cc8579549bce737dac10",
+            "bytes": 7818
+          },
+          {
+            "path": "source/sea_blocks.csv",
+            "sha256": "6de1faa1b104fc142fb90d5c10d80d2eb72d7b3ce34d6261fa812a055d73870d",
+            "bytes": 1033
+          },
+          {
+            "path": "source/sea_plants.json",
+            "sha256": "96dbc6b8e16f6a60fd6dfabab5fb2824d4ab4a307d7b5b3971d593f18ef621a3",
+            "bytes": 2051
+          },
+          {
+            "path": "source/sea_published.json",
+            "sha256": "aed82c9be23521b9f34ec69d7341b5e4e5d11cf1706034638c817e218fa42256",
+            "bytes": 673
+          }
+        ],
+        "redistributed": true,
+        "origin": "gtopt public repository cases/aysen_sea (https://github.com/gtopt-community/gtopt, commit b5f901180e37bca92f300d54fa862102385276e4; first released in gtopt v1.3.0): config and derived inputs of gridrecon2gtopt",
+        "publisher": "The gtopt authors (reconstruction from public SEC, CNE, Ministerio de Energia / SMA and OpenStreetMap data)",
+        "licence": "ODbL-1.0 for the case (feeder routes derived from OpenStreetMap, (c) OpenStreetMap contributors); the SEC, CNE and Ministerio de Energia data are public data of the Chilean state, used with attribution"
+      },
+      "converter": {
+        "tool": "gridrecon2gtopt",
+        "flags": [
+          "build",
+          "--config",
+          "source/sea.json",
+          "--data-root",
+          "<data>",
+          "--variant",
+          "mixed",
+          "--parquet"
+        ],
+        "gtopt_revision": "b5f901180e37bca92f300d54fa862102385276e4",
+        "note": "Copied from gtopt cases/aysen_sea (inputs only; the solver outputs of that folder are not copied). Rebuilding needs the public layers listed in the README under <data>. derived/segments.csv and transformers.csv are zstd-compressed here."
+      },
+      "run": {
+        "command": "mkdir -p ~/gtopt-cases-out/chile/distribution/aysen_sea/output && cd ~/gtopt-cases-out/chile/distribution/aysen_sea/output && gtopt \"$REPO/chile/distribution/aysen_sea/case/aysen_sea.json\" --set input_directory=\"$REPO/chile/distribution/aysen_sea/case\" -d .",
+        "tool": "gtopt_check_cases --repo \"$REPO\" --only aysen_sea",
+        "output": "~/gtopt-cases-out/chile/distribution/aysen_sea",
+        "resources": {
+          "class": "medium",
+          "guide": "mixed and all-LinDistFlow variants: one LP of about 1.4 M columns and 0.95 M rows, minutes; DC equivalent: under a second"
+        },
+        "rebuild": "gridrecon2gtopt build --config source/sea.json --data-root <data> --variant mixed --parquet --name aysen_sea -o case"
+      },
+      "rights_holders": [
+        {
+          "name": "OpenStreetMap contributors (feeder routes, ODbL)",
+          "url": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "name": "Superintendencia de Electricidad y Combustibles (SEC) / Ministerio de Energía",
+          "url": "https://www.sec.cl"
+        },
+        {
+          "name": "Comisión Nacional de Energía (CNE)",
+          "url": "https://www.cne.cl"
+        }
+      ],
+      "terms": {
+        "rights_holders": [
+          "OpenStreetMap contributors",
+          "SEC / Ministerio de Energía",
+          "CNE"
+        ],
+        "licence": "ODbL-1.0 for the case (feeder routes derived from OpenStreetMap, (c) OpenStreetMap contributors); the SEC, CNE and Ministerio de Energia data are public data of the Chilean state, used with attribution",
+        "attribution": "Sistema Mediano de Aysén reconstruction by the gtopt authors from public SEC, CNE, Ministerio de Energía / SMA data and OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0).",
+        "modified": "copied from gtopt cases/aysen_sea; two derived CSVs zstd-compressed; solver outputs not copied",
+        "conversion_layer": "ODbL-1.0 (share-alike, because the feeder routes derive from OpenStreetMap)",
+        "removal": "see DISCLAIMER.md"
+      },
+      "notes": [
+        "Hybrid transmission + distribution case: DC backbone, 12 LinDistFlow feeders, AC check; three network variants (mixed, all LinDistFlow, DC equivalent).",
+        "Feeder routes, conductors and loads are a reconstruction from public data, not a published network model.",
+        "Needs gtopt 1.3.0 or later."
       ],
       "collection": "countries"
     }

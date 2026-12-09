@@ -31,3 +31,7 @@ The Bolivian SIN also appears, coupled to the Chilean SEN, in
   [`THIRD_PARTY_DATA.md`](../THIRD_PARTY_DATA.md).
 * Parameters the CNDC does not publish are engineering assumptions,
   listed with a confidence level in each case README.
+
+<sub>**Terms.**
+**SDDP**: Stochastic Dual Dynamic Programming, the method that plans the use of reservoirs over months or years under uncertain inflows and computes the value of water.
+**UC**: unit commitment, deciding which plants are on in each hour, with start-up costs, minimum output and minimum up/down times (a mixed-integer problem).</sub>

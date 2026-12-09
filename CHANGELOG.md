@@ -29,6 +29,24 @@ Each release states the minimum gtopt version its cases need.
 
 ### Added
 
+- **United States section (`usa/`)**: every US-origin system that
+  represents a US region, with a "Represents" line and its source.
+  - Moved from `benchmarks/` (pointers left there): IEEE 14, 30, 57 and
+    118 buses (historical AEP portions), New England 39, PJM 5-bus,
+    NREL-118.
+  - New, vendored: Texas A&M ACTIVSg2000 and ACTIVSg10k DC OPF (CC BY
+    4.0); RTS-GMLC first week of 2020 and the 13 July 2020 unit
+    commitment with 5-minute snapshots (NREL data use agreement); WECC
+    240-bus 2018 DC OPF and one hourly week (MIT).
+  - New, recipes: WECC 179-bus DC OPF, PJM 2017 fast-start pricing
+    example (two pricing modes).
+  - Tools: `tools/stage_make_case.py`, `tools/build_wecc240.py`;
+    `tools/get_case.py` writes `.json.zst` outputs.
+- **Benchmarks**: `benchmarks/ieee/ieee24_tep_corridors` (recipe),
+  IEEE RTS-79 transmission expansion with seven new corridors.
+- **Chile: `chile/distribution/aysen_sea/`**, the Aysén case inputs
+  (first published in gtopt 1.3.0), now in this repository.
+
 - **Colombia** (SIN · UPME): `colombia/medium_long_term/upme_2015_uninodal`,
   a 16-year monthly SDDP case (2015-2030, 5 load blocks, 40 historical
   hydrologies, one bus) converted with `sddp2gtopt` from the UPME PSR
@@ -44,9 +62,9 @@ Each release states the minimum gtopt version its cases need.
 - **Chile: the Aysén medium-size system (SEA)**, a second Chilean
   system next to the SEN: a hybrid transmission + distribution case
   (DC backbone, LinDistFlow feeders, AC check) rebuilt from public SEC,
-  CNE and Ministerio de Energía data.  It ships with gtopt 1.3.0
-  (`cases/aysen_sea`); `chile/distribution/` describes it and how to run
-  it.
+  CNE and Ministerio de Energía data.  It was first
+  published in gtopt 1.3.0 (`cases/aysen_sea`); `chile/distribution/`
+  describes it and how to run it.
 - **Benchmarks** for the study catalogue of the gtopt 1.3.0 manual:
   - `benchmarks/distribution/`: a new family, the Baran–Wu 33-bus
     (`case33bw`) and Mantovani et al. 136-bus (`case136ma`) distribution

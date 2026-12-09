@@ -10,7 +10,7 @@
 > original data belong to their authors.  See
 > [DISCLAIMER.md](../../../DISCLAIMER.md).
 
-**Represents:** the IEEE 118-bus network, a historical portion of the American Electric Power (AEP) system in the US Midwest as of December 1962 ([UW archive](https://labs.ece.uw.edu/pstca/pf118/pg_tca118bus.htm), [AEP](https://www.aep.com)), extended by NREL with a modern generation fleet and renewable/load time series (Peña, Martinez-Anido and Hodge, IEEE TPWRS 2018); the combination is a test system, not today's AEP grid.  Part of the [USA section](../../README.md).
+**Represents:** Hybrid, not a real system: the network is the IEEE 118-bus test case, a historical portion of the American Electric Power ([AEP](https://www.aep.com)) system (US Midwest, December 1962; [UW Power Systems Test Case Archive](https://labs.ece.uw.edu/pstca/pf118/pg_tca118bus.htm)), and the generation fleet is reconfigured into three regions of the US Western Interconnection from the WECC 2024 Common Case, with time-synchronous hourly load, wind and solar series for 8,784 hours (Peña, Martinez-Anido and Hodge, IEEE TPWRS 33(1), 2018, doi:[10.1109/TPWRS.2017.2695963](https://doi.org/10.1109/TPWRS.2017.2695963); abstract, [OSTI 1416258](https://www.osti.gov/biblio/1416258)).  Part of the [USA section](../../README.md).
 
 **Recipe only: nothing of this case is redistributed here.**  The
 upstream data have no licence, so this folder holds only this README

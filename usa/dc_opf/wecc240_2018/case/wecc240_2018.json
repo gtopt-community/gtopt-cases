@@ -1,0 +1,7676 @@
+{
+  "options": {
+    "method": "monolithic",
+    "annual_discount_rate": 0.0,
+    "output_format": "csv",
+    "output_compression": "uncompressed",
+    "model_options": {
+      "use_single_bus": false,
+      "scale_objective": 1000.0,
+      "use_kirchhoff": true
+    }
+  },
+  "simulation": {
+    "block_array": [
+      {
+        "uid": 1,
+        "duration": 1
+      }
+    ],
+    "stage_array": [
+      {
+        "uid": 1,
+        "first_block": 0,
+        "count_block": 1,
+        "active": 1
+      }
+    ],
+    "scenario_array": [
+      {
+        "uid": 1,
+        "probability_factor": 1
+      }
+    ]
+  },
+  "system": {
+    "name": "wecc240_2018",
+    "bus_array": [
+      {
+        "uid": 1001,
+        "name": "b1001"
+      },
+      {
+        "uid": 1002,
+        "name": "b1002"
+      },
+      {
+        "uid": 1003,
+        "name": "b1003"
+      },
+      {
+        "uid": 1004,
+        "name": "b1004"
+      },
+      {
+        "uid": 1032,
+        "name": "b1032"
+      },
+      {
+        "uid": 1034,
+        "name": "b1034"
+      },
+      {
+        "uid": 1101,
+        "name": "b1101"
+      },
+      {
+        "uid": 1102,
+        "name": "b1102"
+      },
+      {
+        "uid": 1131,
+        "name": "b1131"
+      },
+      {
+        "uid": 1201,
+        "name": "b1201"
+      },
+      {
+        "uid": 1202,
+        "name": "b1202"
+      },
+      {
+        "uid": 1232,
+        "name": "b1232"
+      },
+      {
+        "uid": 1301,
+        "name": "b1301"
+      },
+      {
+        "uid": 1302,
+        "name": "b1302"
+      },
+      {
+        "uid": 1303,
+        "name": "b1303"
+      },
+      {
+        "uid": 1331,
+        "name": "b1331"
+      },
+      {
+        "uid": 1333,
+        "name": "b1333"
+      },
+      {
+        "uid": 1401,
+        "name": "b1401"
+      },
+      {
+        "uid": 1402,
+        "name": "b1402"
+      },
+      {
+        "uid": 1403,
+        "name": "b1403"
+      },
+      {
+        "uid": 1431,
+        "name": "b1431"
+      },
+      {
+        "uid": 2000,
+        "name": "b2000"
+      },
+      {
+        "uid": 2030,
+        "name": "b2030"
+      },
+      {
+        "uid": 2100,
+        "name": "b2100"
+      },
+      {
+        "uid": 2130,
+        "name": "b2130"
+      },
+      {
+        "uid": 2201,
+        "name": "b2201"
+      },
+      {
+        "uid": 2202,
+        "name": "b2202"
+      },
+      {
+        "uid": 2203,
+        "name": "b2203"
+      },
+      {
+        "uid": 2233,
+        "name": "b2233"
+      },
+      {
+        "uid": 2301,
+        "name": "b2301"
+      },
+      {
+        "uid": 2302,
+        "name": "b2302"
+      },
+      {
+        "uid": 2332,
+        "name": "b2332"
+      },
+      {
+        "uid": 2400,
+        "name": "b2400"
+      },
+      {
+        "uid": 2401,
+        "name": "b2401"
+      },
+      {
+        "uid": 2402,
+        "name": "b2402"
+      },
+      {
+        "uid": 2403,
+        "name": "b2403"
+      },
+      {
+        "uid": 2404,
+        "name": "b2404"
+      },
+      {
+        "uid": 2405,
+        "name": "b2405"
+      },
+      {
+        "uid": 2406,
+        "name": "b2406"
+      },
+      {
+        "uid": 2407,
+        "name": "b2407"
+      },
+      {
+        "uid": 2408,
+        "name": "b2408"
+      },
+      {
+        "uid": 2409,
+        "name": "b2409"
+      },
+      {
+        "uid": 2410,
+        "name": "b2410"
+      },
+      {
+        "uid": 2411,
+        "name": "b2411"
+      },
+      {
+        "uid": 2431,
+        "name": "b2431"
+      },
+      {
+        "uid": 2434,
+        "name": "b2434"
+      },
+      {
+        "uid": 2438,
+        "name": "b2438"
+      },
+      {
+        "uid": 2439,
+        "name": "b2439"
+      },
+      {
+        "uid": 2501,
+        "name": "b2501"
+      },
+      {
+        "uid": 2502,
+        "name": "b2502"
+      },
+      {
+        "uid": 2503,
+        "name": "b2503"
+      },
+      {
+        "uid": 2533,
+        "name": "b2533"
+      },
+      {
+        "uid": 2600,
+        "name": "b2600"
+      },
+      {
+        "uid": 2601,
+        "name": "b2601"
+      },
+      {
+        "uid": 2602,
+        "name": "b2602"
+      },
+      {
+        "uid": 2603,
+        "name": "b2603"
+      },
+      {
+        "uid": 2604,
+        "name": "b2604"
+      },
+      {
+        "uid": 2605,
+        "name": "b2605"
+      },
+      {
+        "uid": 2606,
+        "name": "b2606"
+      },
+      {
+        "uid": 2607,
+        "name": "b2607"
+      },
+      {
+        "uid": 2608,
+        "name": "b2608"
+      },
+      {
+        "uid": 2609,
+        "name": "b2609"
+      },
+      {
+        "uid": 2610,
+        "name": "b2610"
+      },
+      {
+        "uid": 2611,
+        "name": "b2611"
+      },
+      {
+        "uid": 2612,
+        "name": "b2612"
+      },
+      {
+        "uid": 2613,
+        "name": "b2613"
+      },
+      {
+        "uid": 2614,
+        "name": "b2614"
+      },
+      {
+        "uid": 2615,
+        "name": "b2615"
+      },
+      {
+        "uid": 2616,
+        "name": "b2616"
+      },
+      {
+        "uid": 2617,
+        "name": "b2617"
+      },
+      {
+        "uid": 2618,
+        "name": "b2618"
+      },
+      {
+        "uid": 2619,
+        "name": "b2619"
+      },
+      {
+        "uid": 2620,
+        "name": "b2620"
+      },
+      {
+        "uid": 2621,
+        "name": "b2621"
+      },
+      {
+        "uid": 2630,
+        "name": "b2630"
+      },
+      {
+        "uid": 2631,
+        "name": "b2631"
+      },
+      {
+        "uid": 2634,
+        "name": "b2634"
+      },
+      {
+        "uid": 2637,
+        "name": "b2637"
+      },
+      {
+        "uid": 2638,
+        "name": "b2638"
+      },
+      {
+        "uid": 2901,
+        "name": "b2901"
+      },
+      {
+        "uid": 2902,
+        "name": "b2902"
+      },
+      {
+        "uid": 3101,
+        "name": "b3101"
+      },
+      {
+        "uid": 3102,
+        "name": "b3102"
+      },
+      {
+        "uid": 3103,
+        "name": "b3103"
+      },
+      {
+        "uid": 3104,
+        "name": "b3104"
+      },
+      {
+        "uid": 3105,
+        "name": "b3105"
+      },
+      {
+        "uid": 3133,
+        "name": "b3133"
+      },
+      {
+        "uid": 3135,
+        "name": "b3135"
+      },
+      {
+        "uid": 3201,
+        "name": "b3201"
+      },
+      {
+        "uid": 3202,
+        "name": "b3202"
+      },
+      {
+        "uid": 3203,
+        "name": "b3203"
+      },
+      {
+        "uid": 3204,
+        "name": "b3204"
+      },
+      {
+        "uid": 3205,
+        "name": "b3205"
+      },
+      {
+        "uid": 3234,
+        "name": "b3234"
+      },
+      {
+        "uid": 3301,
+        "name": "b3301"
+      },
+      {
+        "uid": 3302,
+        "name": "b3302"
+      },
+      {
+        "uid": 3303,
+        "name": "b3303"
+      },
+      {
+        "uid": 3304,
+        "name": "b3304"
+      },
+      {
+        "uid": 3305,
+        "name": "b3305"
+      },
+      {
+        "uid": 3333,
+        "name": "b3333"
+      },
+      {
+        "uid": 3401,
+        "name": "b3401"
+      },
+      {
+        "uid": 3402,
+        "name": "b3402"
+      },
+      {
+        "uid": 3403,
+        "name": "b3403"
+      },
+      {
+        "uid": 3404,
+        "name": "b3404"
+      },
+      {
+        "uid": 3405,
+        "name": "b3405"
+      },
+      {
+        "uid": 3432,
+        "name": "b3432"
+      },
+      {
+        "uid": 3433,
+        "name": "b3433"
+      },
+      {
+        "uid": 3501,
+        "name": "b3501"
+      },
+      {
+        "uid": 3531,
+        "name": "b3531"
+      },
+      {
+        "uid": 3601,
+        "name": "b3601"
+      },
+      {
+        "uid": 3631,
+        "name": "b3631"
+      },
+      {
+        "uid": 3701,
+        "name": "b3701"
+      },
+      {
+        "uid": 3731,
+        "name": "b3731"
+      },
+      {
+        "uid": 3801,
+        "name": "b3801"
+      },
+      {
+        "uid": 3802,
+        "name": "b3802"
+      },
+      {
+        "uid": 3803,
+        "name": "b3803"
+      },
+      {
+        "uid": 3804,
+        "name": "b3804"
+      },
+      {
+        "uid": 3805,
+        "name": "b3805"
+      },
+      {
+        "uid": 3806,
+        "name": "b3806"
+      },
+      {
+        "uid": 3831,
+        "name": "b3831"
+      },
+      {
+        "uid": 3835,
+        "name": "b3835"
+      },
+      {
+        "uid": 3836,
+        "name": "b3836"
+      },
+      {
+        "uid": 3891,
+        "name": "b3891"
+      },
+      {
+        "uid": 3892,
+        "name": "b3892"
+      },
+      {
+        "uid": 3893,
+        "name": "b3893"
+      },
+      {
+        "uid": 3894,
+        "name": "b3894"
+      },
+      {
+        "uid": 3895,
+        "name": "b3895"
+      },
+      {
+        "uid": 3896,
+        "name": "b3896"
+      },
+      {
+        "uid": 3897,
+        "name": "b3897"
+      },
+      {
+        "uid": 3901,
+        "name": "b3901"
+      },
+      {
+        "uid": 3902,
+        "name": "b3902"
+      },
+      {
+        "uid": 3903,
+        "name": "b3903"
+      },
+      {
+        "uid": 3904,
+        "name": "b3904"
+      },
+      {
+        "uid": 3905,
+        "name": "b3905"
+      },
+      {
+        "uid": 3906,
+        "name": "b3906"
+      },
+      {
+        "uid": 3907,
+        "name": "b3907"
+      },
+      {
+        "uid": 3908,
+        "name": "b3908"
+      },
+      {
+        "uid": 3909,
+        "name": "b3909"
+      },
+      {
+        "uid": 3910,
+        "name": "b3910"
+      },
+      {
+        "uid": 3911,
+        "name": "b3911"
+      },
+      {
+        "uid": 3912,
+        "name": "b3912"
+      },
+      {
+        "uid": 3913,
+        "name": "b3913"
+      },
+      {
+        "uid": 3914,
+        "name": "b3914"
+      },
+      {
+        "uid": 3915,
+        "name": "b3915"
+      },
+      {
+        "uid": 3916,
+        "name": "b3916"
+      },
+      {
+        "uid": 3917,
+        "name": "b3917"
+      },
+      {
+        "uid": 3918,
+        "name": "b3918"
+      },
+      {
+        "uid": 3919,
+        "name": "b3919"
+      },
+      {
+        "uid": 3920,
+        "name": "b3920"
+      },
+      {
+        "uid": 3921,
+        "name": "b3921"
+      },
+      {
+        "uid": 3922,
+        "name": "b3922"
+      },
+      {
+        "uid": 3923,
+        "name": "b3923"
+      },
+      {
+        "uid": 3924,
+        "name": "b3924"
+      },
+      {
+        "uid": 3925,
+        "name": "b3925"
+      },
+      {
+        "uid": 3926,
+        "name": "b3926"
+      },
+      {
+        "uid": 3931,
+        "name": "b3931"
+      },
+      {
+        "uid": 3932,
+        "name": "b3932"
+      },
+      {
+        "uid": 3933,
+        "name": "b3933",
+        "reference_theta": 0
+      },
+      {
+        "uid": 4001,
+        "name": "b4001"
+      },
+      {
+        "uid": 4002,
+        "name": "b4002"
+      },
+      {
+        "uid": 4003,
+        "name": "b4003"
+      },
+      {
+        "uid": 4004,
+        "name": "b4004"
+      },
+      {
+        "uid": 4005,
+        "name": "b4005"
+      },
+      {
+        "uid": 4006,
+        "name": "b4006"
+      },
+      {
+        "uid": 4007,
+        "name": "b4007"
+      },
+      {
+        "uid": 4008,
+        "name": "b4008"
+      },
+      {
+        "uid": 4009,
+        "name": "b4009"
+      },
+      {
+        "uid": 4010,
+        "name": "b4010"
+      },
+      {
+        "uid": 4031,
+        "name": "b4031"
+      },
+      {
+        "uid": 4035,
+        "name": "b4035"
+      },
+      {
+        "uid": 4039,
+        "name": "b4039"
+      },
+      {
+        "uid": 4090,
+        "name": "b4090"
+      },
+      {
+        "uid": 4091,
+        "name": "b4091"
+      },
+      {
+        "uid": 4092,
+        "name": "b4092"
+      },
+      {
+        "uid": 4093,
+        "name": "b4093"
+      },
+      {
+        "uid": 4094,
+        "name": "b4094"
+      },
+      {
+        "uid": 4095,
+        "name": "b4095"
+      },
+      {
+        "uid": 4096,
+        "name": "b4096"
+      },
+      {
+        "uid": 4097,
+        "name": "b4097"
+      },
+      {
+        "uid": 4101,
+        "name": "b4101"
+      },
+      {
+        "uid": 4102,
+        "name": "b4102"
+      },
+      {
+        "uid": 4103,
+        "name": "b4103"
+      },
+      {
+        "uid": 4104,
+        "name": "b4104"
+      },
+      {
+        "uid": 4131,
+        "name": "b4131"
+      },
+      {
+        "uid": 4132,
+        "name": "b4132"
+      },
+      {
+        "uid": 4201,
+        "name": "b4201"
+      },
+      {
+        "uid": 4202,
+        "name": "b4202"
+      },
+      {
+        "uid": 4203,
+        "name": "b4203"
+      },
+      {
+        "uid": 4204,
+        "name": "b4204"
+      },
+      {
+        "uid": 4231,
+        "name": "b4231"
+      },
+      {
+        "uid": 4232,
+        "name": "b4232"
+      },
+      {
+        "uid": 5001,
+        "name": "b5001"
+      },
+      {
+        "uid": 5002,
+        "name": "b5002"
+      },
+      {
+        "uid": 5003,
+        "name": "b5003"
+      },
+      {
+        "uid": 5004,
+        "name": "b5004"
+      },
+      {
+        "uid": 5031,
+        "name": "b5031"
+      },
+      {
+        "uid": 5032,
+        "name": "b5032"
+      },
+      {
+        "uid": 6101,
+        "name": "b6101"
+      },
+      {
+        "uid": 6102,
+        "name": "b6102"
+      },
+      {
+        "uid": 6103,
+        "name": "b6103"
+      },
+      {
+        "uid": 6104,
+        "name": "b6104"
+      },
+      {
+        "uid": 6132,
+        "name": "b6132"
+      },
+      {
+        "uid": 6201,
+        "name": "b6201"
+      },
+      {
+        "uid": 6202,
+        "name": "b6202"
+      },
+      {
+        "uid": 6203,
+        "name": "b6203"
+      },
+      {
+        "uid": 6204,
+        "name": "b6204"
+      },
+      {
+        "uid": 6205,
+        "name": "b6205"
+      },
+      {
+        "uid": 6231,
+        "name": "b6231"
+      },
+      {
+        "uid": 6235,
+        "name": "b6235"
+      },
+      {
+        "uid": 6301,
+        "name": "b6301"
+      },
+      {
+        "uid": 6302,
+        "name": "b6302"
+      },
+      {
+        "uid": 6303,
+        "name": "b6303"
+      },
+      {
+        "uid": 6304,
+        "name": "b6304"
+      },
+      {
+        "uid": 6305,
+        "name": "b6305"
+      },
+      {
+        "uid": 6333,
+        "name": "b6333"
+      },
+      {
+        "uid": 6335,
+        "name": "b6335"
+      },
+      {
+        "uid": 6401,
+        "name": "b6401"
+      },
+      {
+        "uid": 6402,
+        "name": "b6402"
+      },
+      {
+        "uid": 6403,
+        "name": "b6403"
+      },
+      {
+        "uid": 6404,
+        "name": "b6404"
+      },
+      {
+        "uid": 6433,
+        "name": "b6433"
+      },
+      {
+        "uid": 6501,
+        "name": "b6501"
+      },
+      {
+        "uid": 6502,
+        "name": "b6502"
+      },
+      {
+        "uid": 6503,
+        "name": "b6503"
+      },
+      {
+        "uid": 6504,
+        "name": "b6504"
+      },
+      {
+        "uid": 6505,
+        "name": "b6505"
+      },
+      {
+        "uid": 6506,
+        "name": "b6506"
+      },
+      {
+        "uid": 6507,
+        "name": "b6507"
+      },
+      {
+        "uid": 6508,
+        "name": "b6508"
+      },
+      {
+        "uid": 6509,
+        "name": "b6509"
+      },
+      {
+        "uid": 6510,
+        "name": "b6510"
+      },
+      {
+        "uid": 6533,
+        "name": "b6533"
+      },
+      {
+        "uid": 7001,
+        "name": "b7001"
+      },
+      {
+        "uid": 7002,
+        "name": "b7002"
+      },
+      {
+        "uid": 7031,
+        "name": "b7031"
+      },
+      {
+        "uid": 7032,
+        "name": "b7032"
+      },
+      {
+        "uid": 8001,
+        "name": "b8001"
+      },
+      {
+        "uid": 8002,
+        "name": "b8002"
+      },
+      {
+        "uid": 8003,
+        "name": "b8003"
+      },
+      {
+        "uid": 8004,
+        "name": "b8004"
+      },
+      {
+        "uid": 8005,
+        "name": "b8005"
+      },
+      {
+        "uid": 8033,
+        "name": "b8033"
+      },
+      {
+        "uid": 8034,
+        "name": "b8034"
+      }
+    ],
+    "generator_array": [
+      {
+        "uid": 1,
+        "name": "g1",
+        "bus": 3933,
+        "pmin": 0.0,
+        "pmax": 865.0,
+        "gcost": 38.75,
+        "capacity": 865.0
+      },
+      {
+        "uid": 2,
+        "name": "g2",
+        "bus": 1032,
+        "pmin": 0.0,
+        "pmax": 873.0,
+        "gcost": 2.496,
+        "capacity": 873.0
+      },
+      {
+        "uid": 3,
+        "name": "g3",
+        "bus": 1034,
+        "pmin": 0.0,
+        "pmax": 1944.0,
+        "gcost": 2.496,
+        "capacity": 1944.0
+      },
+      {
+        "uid": 4,
+        "name": "g4",
+        "bus": 1131,
+        "pmin": 0.0,
+        "pmax": 1268.0,
+        "gcost": 2.496,
+        "capacity": 1268.0
+      },
+      {
+        "uid": 5,
+        "name": "g5",
+        "bus": 1232,
+        "pmin": 0.0,
+        "pmax": 4977.0,
+        "gcost": 2.496,
+        "capacity": 4977.0
+      },
+      {
+        "uid": 6,
+        "name": "g6",
+        "bus": 1331,
+        "pmin": 0.0,
+        "pmax": 2167.0,
+        "gcost": 40.98,
+        "capacity": 2167.0
+      },
+      {
+        "uid": 7,
+        "name": "g7",
+        "bus": 1333,
+        "pmin": 0.0,
+        "pmax": 418.0,
+        "gcost": 2.496,
+        "capacity": 418.0
+      },
+      {
+        "uid": 8,
+        "name": "g8",
+        "bus": 1431,
+        "pmin": 0.0,
+        "pmax": 9170.0,
+        "gcost": 40.98,
+        "capacity": 9170.0
+      },
+      {
+        "uid": 9,
+        "name": "g9",
+        "bus": 2030,
+        "pmin": 0.0,
+        "pmax": 699.0,
+        "gcost": 3.663,
+        "capacity": 699.0
+      },
+      {
+        "uid": 10,
+        "name": "g10",
+        "bus": 2130,
+        "pmin": 0.0,
+        "pmax": 831.0,
+        "gcost": 3.663,
+        "capacity": 831.0
+      },
+      {
+        "uid": 11,
+        "name": "g11",
+        "bus": 2233,
+        "pmin": 0.0,
+        "pmax": 1035.0,
+        "gcost": 56.62,
+        "capacity": 1035.0
+      },
+      {
+        "uid": 12,
+        "name": "g12",
+        "bus": 2332,
+        "pmin": 0.0,
+        "pmax": 1333.0,
+        "gcost": 0.0,
+        "capacity": 1333.0
+      },
+      {
+        "uid": 13,
+        "name": "g13",
+        "bus": 2431,
+        "pmin": 0.0,
+        "pmax": 1666.0,
+        "gcost": 0.0,
+        "capacity": 1666.0
+      },
+      {
+        "uid": 14,
+        "name": "g14",
+        "bus": 2434,
+        "pmin": 0.0,
+        "pmax": 1489.0,
+        "gcost": 0.0,
+        "capacity": 1489.0
+      },
+      {
+        "uid": 15,
+        "name": "g15",
+        "bus": 2438,
+        "pmin": 0.0,
+        "pmax": 2292.0,
+        "gcost": 56.78,
+        "capacity": 2292.0
+      },
+      {
+        "uid": 16,
+        "name": "g16",
+        "bus": 2439,
+        "pmin": 0.0,
+        "pmax": 1666.0,
+        "gcost": 0.0,
+        "capacity": 1666.0
+      },
+      {
+        "uid": 17,
+        "name": "g17",
+        "bus": 2533,
+        "pmin": 0.0,
+        "pmax": 1999.0,
+        "gcost": 0.0,
+        "capacity": 1999.0
+      },
+      {
+        "uid": 18,
+        "name": "g18",
+        "bus": 2630,
+        "pmin": 0.0,
+        "pmax": 3947.0,
+        "gcost": 40.98,
+        "capacity": 3947.0
+      },
+      {
+        "uid": 19,
+        "name": "g19",
+        "bus": 2631,
+        "pmin": 0.0,
+        "pmax": 520.0,
+        "gcost": 0.0,
+        "capacity": 520.0
+      },
+      {
+        "uid": 20,
+        "name": "g20",
+        "bus": 2634,
+        "pmin": 0.0,
+        "pmax": 1618.0,
+        "gcost": 2.496,
+        "capacity": 1618.0
+      },
+      {
+        "uid": 21,
+        "name": "g21",
+        "bus": 2637,
+        "pmin": 0.0,
+        "pmax": 87.0,
+        "gcost": 0.0,
+        "capacity": 87.0
+      },
+      {
+        "uid": 22,
+        "name": "g22",
+        "bus": 2638,
+        "pmin": 0.0,
+        "pmax": 407.0,
+        "gcost": 0.0,
+        "capacity": 407.0
+      },
+      {
+        "uid": 23,
+        "name": "g23",
+        "bus": 3133,
+        "pmin": 0.0,
+        "pmax": 62.0,
+        "gcost": 53.8,
+        "capacity": 62.0
+      },
+      {
+        "uid": 24,
+        "name": "g24",
+        "bus": 3135,
+        "pmin": 0.0,
+        "pmax": 541.0,
+        "gcost": 56.01,
+        "capacity": 541.0
+      },
+      {
+        "uid": 25,
+        "name": "g25",
+        "bus": 3234,
+        "pmin": 0.0,
+        "pmax": 177.0,
+        "gcost": 56.62,
+        "capacity": 177.0
+      },
+      {
+        "uid": 26,
+        "name": "g26",
+        "bus": 3333,
+        "pmin": 0.0,
+        "pmax": 1012.0,
+        "gcost": 38.75,
+        "capacity": 1012.0
+      },
+      {
+        "uid": 27,
+        "name": "g27",
+        "bus": 3433,
+        "pmin": 0.0,
+        "pmax": 921.0,
+        "gcost": 53.8,
+        "capacity": 921.0
+      },
+      {
+        "uid": 28,
+        "name": "g28",
+        "bus": 3531,
+        "pmin": 0.0,
+        "pmax": 1424.0,
+        "gcost": 0.0,
+        "capacity": 1424.0
+      },
+      {
+        "uid": 29,
+        "name": "g29",
+        "bus": 3631,
+        "pmin": 0.0,
+        "pmax": 96.0,
+        "gcost": 0.0,
+        "capacity": 96.0
+      },
+      {
+        "uid": 30,
+        "name": "g30",
+        "bus": 3731,
+        "pmin": 0.0,
+        "pmax": 243.0,
+        "gcost": 0.0,
+        "capacity": 243.0
+      },
+      {
+        "uid": 31,
+        "name": "g31",
+        "bus": 3831,
+        "pmin": 0.0,
+        "pmax": 2323.0,
+        "gcost": 0.0,
+        "capacity": 2323.0
+      },
+      {
+        "uid": 32,
+        "name": "g32",
+        "bus": 3836,
+        "pmin": 0.0,
+        "pmax": 1497.0,
+        "gcost": 56.62,
+        "capacity": 1497.0
+      },
+      {
+        "uid": 33,
+        "name": "g33",
+        "bus": 3931,
+        "pmin": 0.0,
+        "pmax": 567.0,
+        "gcost": 0.0,
+        "capacity": 567.0
+      },
+      {
+        "uid": 34,
+        "name": "g34",
+        "bus": 3932,
+        "pmin": 0.0,
+        "pmax": 1426.0,
+        "gcost": 0.0,
+        "capacity": 1426.0
+      },
+      {
+        "uid": 35,
+        "name": "g35",
+        "bus": 4031,
+        "pmin": 0.0,
+        "pmax": 2710.0,
+        "gcost": 40.98,
+        "capacity": 2710.0
+      },
+      {
+        "uid": 36,
+        "name": "g36",
+        "bus": 4035,
+        "pmin": 0.0,
+        "pmax": 642.0,
+        "gcost": 2.496,
+        "capacity": 642.0
+      },
+      {
+        "uid": 37,
+        "name": "g37",
+        "bus": 4039,
+        "pmin": 0.0,
+        "pmax": 150.0,
+        "gcost": 40.98,
+        "capacity": 150.0
+      },
+      {
+        "uid": 38,
+        "name": "g38",
+        "bus": 4131,
+        "pmin": 0.0,
+        "pmax": 711.0,
+        "gcost": 0.0,
+        "capacity": 711.0
+      },
+      {
+        "uid": 39,
+        "name": "g39",
+        "bus": 4132,
+        "pmin": 0.0,
+        "pmax": 2170.0,
+        "gcost": 40.98,
+        "capacity": 2170.0
+      },
+      {
+        "uid": 40,
+        "name": "g40",
+        "bus": 4231,
+        "pmin": 0.0,
+        "pmax": 1460.0,
+        "gcost": 2.496,
+        "capacity": 1460.0
+      },
+      {
+        "uid": 41,
+        "name": "g41",
+        "bus": 4232,
+        "pmin": 0.0,
+        "pmax": 872.0,
+        "gcost": 40.98,
+        "capacity": 872.0
+      },
+      {
+        "uid": 42,
+        "name": "g42",
+        "bus": 5031,
+        "pmin": 0.0,
+        "pmax": 2650.0,
+        "gcost": 40.98,
+        "capacity": 2650.0
+      },
+      {
+        "uid": 43,
+        "name": "g43",
+        "bus": 5032,
+        "pmin": 0.0,
+        "pmax": 13039.0,
+        "gcost": 2.496,
+        "capacity": 13039.0
+      },
+      {
+        "uid": 44,
+        "name": "g44",
+        "bus": 6132,
+        "pmin": 0.0,
+        "pmax": 122.0,
+        "gcost": 0.0,
+        "capacity": 122.0
+      },
+      {
+        "uid": 45,
+        "name": "g45",
+        "bus": 6231,
+        "pmin": 0.0,
+        "pmax": 2488.0,
+        "gcost": 2.496,
+        "capacity": 2488.0
+      },
+      {
+        "uid": 46,
+        "name": "g46",
+        "bus": 6235,
+        "pmin": 0.0,
+        "pmax": 226.0,
+        "gcost": 40.98,
+        "capacity": 226.0
+      },
+      {
+        "uid": 47,
+        "name": "g47",
+        "bus": 6333,
+        "pmin": 0.0,
+        "pmax": 4594.0,
+        "gcost": 2.496,
+        "capacity": 4594.0
+      },
+      {
+        "uid": 48,
+        "name": "g48",
+        "bus": 6335,
+        "pmin": 0.0,
+        "pmax": 2660.0,
+        "gcost": 2.496,
+        "capacity": 2660.0
+      },
+      {
+        "uid": 49,
+        "name": "g49",
+        "bus": 6433,
+        "pmin": 0.0,
+        "pmax": 391.0,
+        "gcost": 2.496,
+        "capacity": 391.0
+      },
+      {
+        "uid": 50,
+        "name": "g50",
+        "bus": 6533,
+        "pmin": 0.0,
+        "pmax": 3276.0,
+        "gcost": 2.496,
+        "capacity": 3276.0
+      },
+      {
+        "uid": 51,
+        "name": "g51",
+        "bus": 7031,
+        "pmin": 0.0,
+        "pmax": 3127.0,
+        "gcost": 2.496,
+        "capacity": 3127.0
+      },
+      {
+        "uid": 52,
+        "name": "g52",
+        "bus": 7032,
+        "pmin": 0.0,
+        "pmax": 1821.0,
+        "gcost": 2.496,
+        "capacity": 1821.0
+      },
+      {
+        "uid": 53,
+        "name": "g53",
+        "bus": 8033,
+        "pmin": 0.0,
+        "pmax": 1394.0,
+        "gcost": 0.0,
+        "capacity": 1394.0
+      },
+      {
+        "uid": 54,
+        "name": "g54",
+        "bus": 8034,
+        "pmin": 0.0,
+        "pmax": 3754.0,
+        "gcost": 40.98,
+        "capacity": 3754.0
+      },
+      {
+        "uid": 55,
+        "name": "g55",
+        "bus": 1032,
+        "pmin": 0.0,
+        "pmax": 1050.0,
+        "gcost": 40.98,
+        "capacity": 1050.0
+      },
+      {
+        "uid": 56,
+        "name": "g56",
+        "bus": 1032,
+        "pmin": 0.0,
+        "pmax": 638.0,
+        "gcost": 0.0,
+        "capacity": 638.0
+      },
+      {
+        "uid": 57,
+        "name": "g57",
+        "bus": 1034,
+        "pmin": 0.0,
+        "pmax": 2700.0,
+        "gcost": 40.98,
+        "capacity": 2700.0
+      },
+      {
+        "uid": 58,
+        "name": "g58",
+        "bus": 1034,
+        "pmin": 0.0,
+        "pmax": 1682.0,
+        "gcost": 0.0,
+        "capacity": 1682.0
+      },
+      {
+        "uid": 59,
+        "name": "g59",
+        "bus": 1131,
+        "pmin": 0.0,
+        "pmax": 4934.0,
+        "gcost": 40.98,
+        "capacity": 4934.0
+      },
+      {
+        "uid": 60,
+        "name": "g60",
+        "bus": 1232,
+        "pmin": 0.0,
+        "pmax": 1199.0,
+        "gcost": 0.0,
+        "capacity": 1199.0
+      },
+      {
+        "uid": 61,
+        "name": "g61",
+        "bus": 1331,
+        "pmin": 0.0,
+        "pmax": 2328.0,
+        "gcost": 0.0,
+        "capacity": 2328.0
+      },
+      {
+        "uid": 62,
+        "name": "g62",
+        "bus": 1333,
+        "pmin": 0.0,
+        "pmax": 7011.0,
+        "gcost": 40.98,
+        "capacity": 7011.0
+      },
+      {
+        "uid": 63,
+        "name": "g63",
+        "bus": 1333,
+        "pmin": 0.0,
+        "pmax": 2423.0,
+        "gcost": 0.0,
+        "capacity": 2423.0
+      },
+      {
+        "uid": 64,
+        "name": "g64",
+        "bus": 1431,
+        "pmin": 0.0,
+        "pmax": 4210.0,
+        "gcost": 2.0,
+        "capacity": 4210.0
+      },
+      {
+        "uid": 65,
+        "name": "g65",
+        "bus": 1431,
+        "pmin": 0.0,
+        "pmax": 2419.0,
+        "gcost": 0.0,
+        "capacity": 2419.0
+      },
+      {
+        "uid": 66,
+        "name": "g66",
+        "bus": 2030,
+        "pmin": 0.0,
+        "pmax": 2140.0,
+        "gcost": 40.98,
+        "capacity": 2140.0
+      },
+      {
+        "uid": 67,
+        "name": "g67",
+        "bus": 2130,
+        "pmin": 0.0,
+        "pmax": 586.0,
+        "gcost": 40.98,
+        "capacity": 586.0
+      },
+      {
+        "uid": 68,
+        "name": "g68",
+        "bus": 2130,
+        "pmin": 0.0,
+        "pmax": 396.0,
+        "gcost": 0.0,
+        "capacity": 396.0
+      },
+      {
+        "uid": 69,
+        "name": "g69",
+        "bus": 2130,
+        "pmin": 0.0,
+        "pmax": 115.0,
+        "gcost": 0.0,
+        "capacity": 115.0
+      },
+      {
+        "uid": 70,
+        "name": "g70",
+        "bus": 2233,
+        "pmin": 0.0,
+        "pmax": 1837.0,
+        "gcost": 56.78,
+        "capacity": 1837.0
+      },
+      {
+        "uid": 71,
+        "name": "g71",
+        "bus": 2233,
+        "pmin": 0.0,
+        "pmax": 733.0,
+        "gcost": 60.0,
+        "capacity": 733.0
+      },
+      {
+        "uid": 72,
+        "name": "g72",
+        "bus": 2438,
+        "pmin": 0.0,
+        "pmax": 5451.0,
+        "gcost": 53.97,
+        "capacity": 5451.0
+      },
+      {
+        "uid": 73,
+        "name": "g73",
+        "bus": 2438,
+        "pmin": 0.0,
+        "pmax": 1146.0,
+        "gcost": 0.0,
+        "capacity": 1146.0
+      },
+      {
+        "uid": 74,
+        "name": "g74",
+        "bus": 2438,
+        "pmin": 0.0,
+        "pmax": 4110.0,
+        "gcost": 53.39,
+        "capacity": 4110.0
+      },
+      {
+        "uid": 75,
+        "name": "g75",
+        "bus": 2438,
+        "pmin": 0.0,
+        "pmax": 1460.0,
+        "gcost": 0.0,
+        "capacity": 1460.0
+      },
+      {
+        "uid": 76,
+        "name": "g76",
+        "bus": 2438,
+        "pmin": 0.0,
+        "pmax": 3210.0,
+        "gcost": 0.0,
+        "capacity": 3210.0
+      },
+      {
+        "uid": 77,
+        "name": "g77",
+        "bus": 2438,
+        "pmin": 0.0,
+        "pmax": 5817.0,
+        "gcost": 53.8,
+        "capacity": 5817.0
+      },
+      {
+        "uid": 78,
+        "name": "g78",
+        "bus": 3135,
+        "pmin": 0.0,
+        "pmax": 38.0,
+        "gcost": 53.8,
+        "capacity": 38.0
+      },
+      {
+        "uid": 79,
+        "name": "g79",
+        "bus": 3234,
+        "pmin": 0.0,
+        "pmax": 3853.0,
+        "gcost": 56.01,
+        "capacity": 3853.0
+      },
+      {
+        "uid": 80,
+        "name": "g80",
+        "bus": 3234,
+        "pmin": 0.0,
+        "pmax": 1037.0,
+        "gcost": 53.8,
+        "capacity": 1037.0
+      },
+      {
+        "uid": 81,
+        "name": "g81",
+        "bus": 3234,
+        "pmin": 0.0,
+        "pmax": 1740.0,
+        "gcost": 0.0,
+        "capacity": 1740.0
+      },
+      {
+        "uid": 82,
+        "name": "g82",
+        "bus": 3333,
+        "pmin": 0.0,
+        "pmax": 312.0,
+        "gcost": 53.8,
+        "capacity": 312.0
+      },
+      {
+        "uid": 83,
+        "name": "g83",
+        "bus": 3433,
+        "pmin": 0.0,
+        "pmax": 1426.0,
+        "gcost": 0.0,
+        "capacity": 1426.0
+      },
+      {
+        "uid": 84,
+        "name": "g84",
+        "bus": 3531,
+        "pmin": 0.0,
+        "pmax": 533.0,
+        "gcost": 0.0,
+        "capacity": 533.0
+      },
+      {
+        "uid": 85,
+        "name": "g85",
+        "bus": 3531,
+        "pmin": 0.0,
+        "pmax": 24.0,
+        "gcost": 0.0,
+        "capacity": 24.0
+      },
+      {
+        "uid": 86,
+        "name": "g86",
+        "bus": 3631,
+        "pmin": 0.0,
+        "pmax": 210.0,
+        "gcost": 53.8,
+        "capacity": 210.0
+      },
+      {
+        "uid": 87,
+        "name": "g87",
+        "bus": 3835,
+        "pmin": 0.0,
+        "pmax": 2025.0,
+        "gcost": 53.8,
+        "capacity": 2025.0
+      },
+      {
+        "uid": 88,
+        "name": "g88",
+        "bus": 3835,
+        "pmin": 0.0,
+        "pmax": 1333.0,
+        "gcost": 0.0,
+        "capacity": 1333.0
+      },
+      {
+        "uid": 89,
+        "name": "g89",
+        "bus": 3931,
+        "pmin": 0.0,
+        "pmax": 2875.0,
+        "gcost": 0.0,
+        "capacity": 2875.0
+      },
+      {
+        "uid": 90,
+        "name": "g90",
+        "bus": 3933,
+        "pmin": 0.0,
+        "pmax": 345.0,
+        "gcost": 0.0,
+        "capacity": 345.0
+      },
+      {
+        "uid": 91,
+        "name": "g91",
+        "bus": 3933,
+        "pmin": 0.0,
+        "pmax": 1927.0,
+        "gcost": 53.8,
+        "capacity": 1927.0
+      },
+      {
+        "uid": 92,
+        "name": "g92",
+        "bus": 3933,
+        "pmin": 0.0,
+        "pmax": 2724.0,
+        "gcost": 0.0,
+        "capacity": 2724.0
+      },
+      {
+        "uid": 93,
+        "name": "g93",
+        "bus": 3933,
+        "pmin": 0.0,
+        "pmax": 740.0,
+        "gcost": 0.0,
+        "capacity": 740.0
+      },
+      {
+        "uid": 94,
+        "name": "g94",
+        "bus": 3933,
+        "pmin": 0.0,
+        "pmax": 1333.0,
+        "gcost": 0.0,
+        "capacity": 1333.0
+      },
+      {
+        "uid": 95,
+        "name": "g95",
+        "bus": 4031,
+        "pmin": 0.0,
+        "pmax": 952.0,
+        "gcost": 0.0,
+        "capacity": 952.0
+      },
+      {
+        "uid": 96,
+        "name": "g96",
+        "bus": 4031,
+        "pmin": 0.0,
+        "pmax": 427.0,
+        "gcost": 0.0,
+        "capacity": 427.0
+      },
+      {
+        "uid": 97,
+        "name": "g97",
+        "bus": 4031,
+        "pmin": 0.0,
+        "pmax": 635.0,
+        "gcost": 0.0,
+        "capacity": 635.0
+      },
+      {
+        "uid": 98,
+        "name": "g98",
+        "bus": 4035,
+        "pmin": 0.0,
+        "pmax": 1656.0,
+        "gcost": 40.98,
+        "capacity": 1656.0
+      },
+      {
+        "uid": 99,
+        "name": "g99",
+        "bus": 4035,
+        "pmin": 0.0,
+        "pmax": 3572.0,
+        "gcost": 0.0,
+        "capacity": 3572.0
+      },
+      {
+        "uid": 100,
+        "name": "g100",
+        "bus": 4035,
+        "pmin": 0.0,
+        "pmax": 2578.0,
+        "gcost": 0.0,
+        "capacity": 2578.0
+      },
+      {
+        "uid": 101,
+        "name": "g101",
+        "bus": 4039,
+        "pmin": 0.0,
+        "pmax": 2839.0,
+        "gcost": 0.0,
+        "capacity": 2839.0
+      },
+      {
+        "uid": 102,
+        "name": "g102",
+        "bus": 4039,
+        "pmin": 0.0,
+        "pmax": 1290.0,
+        "gcost": 0.0,
+        "capacity": 1290.0
+      },
+      {
+        "uid": 103,
+        "name": "g103",
+        "bus": 4131,
+        "pmin": 0.0,
+        "pmax": 12613.0,
+        "gcost": 0.0,
+        "capacity": 12613.0
+      },
+      {
+        "uid": 104,
+        "name": "g104",
+        "bus": 4131,
+        "pmin": 0.0,
+        "pmax": 790.0,
+        "gcost": 0.0,
+        "capacity": 790.0
+      },
+      {
+        "uid": 105,
+        "name": "g105",
+        "bus": 4132,
+        "pmin": 0.0,
+        "pmax": 5539.0,
+        "gcost": 0.0,
+        "capacity": 5539.0
+      },
+      {
+        "uid": 106,
+        "name": "g106",
+        "bus": 4132,
+        "pmin": 0.0,
+        "pmax": 1200.0,
+        "gcost": 2.0,
+        "capacity": 1200.0
+      },
+      {
+        "uid": 107,
+        "name": "g107",
+        "bus": 4132,
+        "pmin": 0.0,
+        "pmax": 300.0,
+        "gcost": 0.0,
+        "capacity": 300.0
+      },
+      {
+        "uid": 108,
+        "name": "g108",
+        "bus": 4231,
+        "pmin": 0.0,
+        "pmax": 970.0,
+        "gcost": 40.98,
+        "capacity": 970.0
+      },
+      {
+        "uid": 109,
+        "name": "g109",
+        "bus": 4231,
+        "pmin": 0.0,
+        "pmax": 3517.0,
+        "gcost": 0.0,
+        "capacity": 3517.0
+      },
+      {
+        "uid": 110,
+        "name": "g110",
+        "bus": 4232,
+        "pmin": 0.0,
+        "pmax": 558.0,
+        "gcost": 0.0,
+        "capacity": 558.0
+      },
+      {
+        "uid": 111,
+        "name": "g111",
+        "bus": 4232,
+        "pmin": 0.0,
+        "pmax": 695.0,
+        "gcost": 0.0,
+        "capacity": 695.0
+      },
+      {
+        "uid": 112,
+        "name": "g112",
+        "bus": 5031,
+        "pmin": 0.0,
+        "pmax": 10747.0,
+        "gcost": 0.0,
+        "capacity": 10747.0
+      },
+      {
+        "uid": 113,
+        "name": "g113",
+        "bus": 5032,
+        "pmin": 0.0,
+        "pmax": 9636.0,
+        "gcost": 40.98,
+        "capacity": 9636.0
+      },
+      {
+        "uid": 114,
+        "name": "g114",
+        "bus": 5032,
+        "pmin": 0.0,
+        "pmax": 108.0,
+        "gcost": 0.0,
+        "capacity": 108.0
+      },
+      {
+        "uid": 115,
+        "name": "g115",
+        "bus": 5032,
+        "pmin": 0.0,
+        "pmax": 4410.2,
+        "gcost": 0.0,
+        "capacity": 4410.2
+      },
+      {
+        "uid": 116,
+        "name": "g116",
+        "bus": 5032,
+        "pmin": 0.0,
+        "pmax": 541.0,
+        "gcost": 0.0,
+        "capacity": 541.0
+      },
+      {
+        "uid": 117,
+        "name": "g117",
+        "bus": 6132,
+        "pmin": 0.0,
+        "pmax": 1272.0,
+        "gcost": 40.98,
+        "capacity": 1272.0
+      },
+      {
+        "uid": 118,
+        "name": "g118",
+        "bus": 6132,
+        "pmin": 0.0,
+        "pmax": 2541.0,
+        "gcost": 0.0,
+        "capacity": 2541.0
+      },
+      {
+        "uid": 119,
+        "name": "g119",
+        "bus": 6132,
+        "pmin": 0.0,
+        "pmax": 395.0,
+        "gcost": 0.0,
+        "capacity": 395.0
+      },
+      {
+        "uid": 120,
+        "name": "g120",
+        "bus": 6132,
+        "pmin": 0.0,
+        "pmax": 973.0,
+        "gcost": 0.0,
+        "capacity": 973.0
+      },
+      {
+        "uid": 121,
+        "name": "g121",
+        "bus": 6231,
+        "pmin": 0.0,
+        "pmax": 250.0,
+        "gcost": 40.98,
+        "capacity": 250.0
+      },
+      {
+        "uid": 122,
+        "name": "g122",
+        "bus": 6235,
+        "pmin": 0.0,
+        "pmax": 2671.0,
+        "gcost": 0.0,
+        "capacity": 2671.0
+      },
+      {
+        "uid": 123,
+        "name": "g123",
+        "bus": 6235,
+        "pmin": 0.0,
+        "pmax": 720.0,
+        "gcost": 0.0,
+        "capacity": 720.0
+      },
+      {
+        "uid": 124,
+        "name": "g124",
+        "bus": 6333,
+        "pmin": 0.0,
+        "pmax": 1489.0,
+        "gcost": 0.0,
+        "capacity": 1489.0
+      },
+      {
+        "uid": 125,
+        "name": "g125",
+        "bus": 6335,
+        "pmin": 0.0,
+        "pmax": 418.0,
+        "gcost": 40.98,
+        "capacity": 418.0
+      },
+      {
+        "uid": 126,
+        "name": "g126",
+        "bus": 6335,
+        "pmin": 0.0,
+        "pmax": 303.0,
+        "gcost": 0.0,
+        "capacity": 303.0
+      },
+      {
+        "uid": 127,
+        "name": "g127",
+        "bus": 6433,
+        "pmin": 0.0,
+        "pmax": 751.0,
+        "gcost": 3.663,
+        "capacity": 751.0
+      },
+      {
+        "uid": 128,
+        "name": "g128",
+        "bus": 6433,
+        "pmin": 0.0,
+        "pmax": 1369.0,
+        "gcost": 40.98,
+        "capacity": 1369.0
+      },
+      {
+        "uid": 129,
+        "name": "g129",
+        "bus": 6433,
+        "pmin": 0.0,
+        "pmax": 152.0,
+        "gcost": 0.0,
+        "capacity": 152.0
+      },
+      {
+        "uid": 130,
+        "name": "g130",
+        "bus": 6533,
+        "pmin": 0.0,
+        "pmax": 3239.0,
+        "gcost": 40.98,
+        "capacity": 3239.0
+      },
+      {
+        "uid": 131,
+        "name": "g131",
+        "bus": 6533,
+        "pmin": 0.0,
+        "pmax": 275.0,
+        "gcost": 0.0,
+        "capacity": 275.0
+      },
+      {
+        "uid": 132,
+        "name": "g132",
+        "bus": 6533,
+        "pmin": 0.0,
+        "pmax": 1407.0,
+        "gcost": 0.0,
+        "capacity": 1407.0
+      },
+      {
+        "uid": 133,
+        "name": "g133",
+        "bus": 6533,
+        "pmin": 0.0,
+        "pmax": 391.0,
+        "gcost": 0.0,
+        "capacity": 391.0
+      },
+      {
+        "uid": 134,
+        "name": "g134",
+        "bus": 7031,
+        "pmin": 0.0,
+        "pmax": 6346.0,
+        "gcost": 40.98,
+        "capacity": 6346.0
+      },
+      {
+        "uid": 135,
+        "name": "g135",
+        "bus": 7031,
+        "pmin": -509.0,
+        "pmax": 509.0,
+        "gcost": 0.0,
+        "capacity": 509.0
+      },
+      {
+        "uid": 136,
+        "name": "g136",
+        "bus": 7031,
+        "pmin": 0.0,
+        "pmax": 3106.0,
+        "gcost": 0.0,
+        "capacity": 3106.0
+      },
+      {
+        "uid": 137,
+        "name": "g137",
+        "bus": 7032,
+        "pmin": 0.0,
+        "pmax": 1483.0,
+        "gcost": 40.98,
+        "capacity": 1483.0
+      },
+      {
+        "uid": 138,
+        "name": "g138",
+        "bus": 7032,
+        "pmin": 0.0,
+        "pmax": 672.0,
+        "gcost": 0.0,
+        "capacity": 672.0
+      },
+      {
+        "uid": 139,
+        "name": "g139",
+        "bus": 7032,
+        "pmin": 0.0,
+        "pmax": 738.0,
+        "gcost": 0.0,
+        "capacity": 738.0
+      },
+      {
+        "uid": 140,
+        "name": "g140",
+        "bus": 8034,
+        "pmin": 0.0,
+        "pmax": 544.0,
+        "gcost": 0.0,
+        "capacity": 544.0
+      }
+    ],
+    "demand_array": [
+      {
+        "uid": 1,
+        "name": "d1",
+        "bus": 1002,
+        "lmax": [
+          [
+            226.84194
+          ]
+        ]
+      },
+      {
+        "uid": 2,
+        "name": "d2",
+        "bus": 1003,
+        "lmax": [
+          [
+            2153.320352
+          ]
+        ]
+      },
+      {
+        "uid": 3,
+        "name": "d3",
+        "bus": 1004,
+        "lmax": [
+          [
+            1037.94954
+          ]
+        ]
+      },
+      {
+        "uid": 4,
+        "name": "d4",
+        "bus": 1101,
+        "lmax": [
+          [
+            4527.36641
+          ]
+        ]
+      },
+      {
+        "uid": 5,
+        "name": "d5",
+        "bus": 1102,
+        "lmax": [
+          [
+            178.9106795
+          ]
+        ]
+      },
+      {
+        "uid": 6,
+        "name": "d6",
+        "bus": 1201,
+        "lmax": [
+          [
+            168.0519782
+          ]
+        ]
+      },
+      {
+        "uid": 7,
+        "name": "d7",
+        "bus": 1202,
+        "lmax": [
+          [
+            875.61
+          ]
+        ]
+      },
+      {
+        "uid": 8,
+        "name": "d8",
+        "bus": 1301,
+        "lmax": [
+          [
+            2704.778725
+          ]
+        ]
+      },
+      {
+        "uid": 9,
+        "name": "d9",
+        "bus": 1302,
+        "lmax": [
+          [
+            17.50528896
+          ]
+        ]
+      },
+      {
+        "uid": 10,
+        "name": "d10",
+        "bus": 1303,
+        "lmax": [
+          [
+            6235.13658
+          ]
+        ]
+      },
+      {
+        "uid": 11,
+        "name": "d11",
+        "bus": 1401,
+        "lmax": [
+          [
+            6535.537515
+          ]
+        ]
+      },
+      {
+        "uid": 12,
+        "name": "d12",
+        "bus": 1402,
+        "lmax": [
+          [
+            5373.326208
+          ]
+        ]
+      },
+      {
+        "uid": 13,
+        "name": "d13",
+        "bus": 2000,
+        "lmax": [
+          [
+            2207.188
+          ]
+        ]
+      },
+      {
+        "uid": 14,
+        "name": "d14",
+        "bus": 2100,
+        "lmax": [
+          [
+            253.035765
+          ]
+        ]
+      },
+      {
+        "uid": 15,
+        "name": "d15",
+        "bus": 2202,
+        "lmax": [
+          [
+            1400.764781
+          ]
+        ]
+      },
+      {
+        "uid": 16,
+        "name": "d16",
+        "bus": 2203,
+        "lmax": [
+          [
+            1537.697235
+          ]
+        ]
+      },
+      {
+        "uid": 17,
+        "name": "d17",
+        "bus": 2400,
+        "lmax": [
+          [
+            763.5130412
+          ]
+        ]
+      },
+      {
+        "uid": 18,
+        "name": "d18",
+        "bus": 2401,
+        "lmax": [
+          [
+            794.3859
+          ]
+        ]
+      },
+      {
+        "uid": 19,
+        "name": "d19",
+        "bus": 2402,
+        "lmax": [
+          [
+            974.1534319
+          ]
+        ]
+      },
+      {
+        "uid": 20,
+        "name": "d20",
+        "bus": 2403,
+        "lmax": [
+          [
+            949.958617
+          ]
+        ]
+      },
+      {
+        "uid": 21,
+        "name": "d21",
+        "bus": 2405,
+        "lmax": [
+          [
+            742.7464333
+          ]
+        ]
+      },
+      {
+        "uid": 22,
+        "name": "d22",
+        "bus": 2406,
+        "lmax": [
+          [
+            664.3371006
+          ]
+        ]
+      },
+      {
+        "uid": 23,
+        "name": "d23",
+        "bus": 2407,
+        "lmax": [
+          [
+            1569.981379
+          ]
+        ]
+      },
+      {
+        "uid": 24,
+        "name": "d24",
+        "bus": 2408,
+        "lmax": [
+          [
+            1568.949595
+          ]
+        ]
+      },
+      {
+        "uid": 25,
+        "name": "d25",
+        "bus": 2409,
+        "lmax": [
+          [
+            1441.60068
+          ]
+        ]
+      },
+      {
+        "uid": 26,
+        "name": "d26",
+        "bus": 2410,
+        "lmax": [
+          [
+            1421.477338
+          ]
+        ]
+      },
+      {
+        "uid": 27,
+        "name": "d27",
+        "bus": 2411,
+        "lmax": [
+          [
+            978.9709234
+          ]
+        ]
+      },
+      {
+        "uid": 28,
+        "name": "d28",
+        "bus": 2502,
+        "lmax": [
+          [
+            2136.280958
+          ]
+        ]
+      },
+      {
+        "uid": 29,
+        "name": "d29",
+        "bus": 2503,
+        "lmax": [
+          [
+            1661.333635
+          ]
+        ]
+      },
+      {
+        "uid": 30,
+        "name": "d30",
+        "bus": 2600,
+        "lmax": [
+          [
+            100.3251997
+          ]
+        ]
+      },
+      {
+        "uid": 31,
+        "name": "d31",
+        "bus": 2602,
+        "lmax": [
+          [
+            89.50132281
+          ]
+        ]
+      },
+      {
+        "uid": 32,
+        "name": "d32",
+        "bus": 2608,
+        "lmax": [
+          [
+            89.35045
+          ]
+        ]
+      },
+      {
+        "uid": 33,
+        "name": "d33",
+        "bus": 2609,
+        "lmax": [
+          [
+            120.7549709
+          ]
+        ]
+      },
+      {
+        "uid": 34,
+        "name": "d34",
+        "bus": 2610,
+        "lmax": [
+          [
+            89.349976
+          ]
+        ]
+      },
+      {
+        "uid": 35,
+        "name": "d35",
+        "bus": 2611,
+        "lmax": [
+          [
+            89.35045
+          ]
+        ]
+      },
+      {
+        "uid": 36,
+        "name": "d36",
+        "bus": 2612,
+        "lmax": [
+          [
+            108.1144712
+          ]
+        ]
+      },
+      {
+        "uid": 37,
+        "name": "d37",
+        "bus": 2613,
+        "lmax": [
+          [
+            286.2201983
+          ]
+        ]
+      },
+      {
+        "uid": 38,
+        "name": "d38",
+        "bus": 2614,
+        "lmax": [
+          [
+            123.4167768
+          ]
+        ]
+      },
+      {
+        "uid": 39,
+        "name": "d39",
+        "bus": 2615,
+        "lmax": [
+          [
+            722.5275451
+          ]
+        ]
+      },
+      {
+        "uid": 40,
+        "name": "d40",
+        "bus": 2616,
+        "lmax": [
+          [
+            104.643533
+          ]
+        ]
+      },
+      {
+        "uid": 41,
+        "name": "d41",
+        "bus": 2617,
+        "lmax": [
+          [
+            108.2224274
+          ]
+        ]
+      },
+      {
+        "uid": 42,
+        "name": "d42",
+        "bus": 2618,
+        "lmax": [
+          [
+            793.4309196
+          ]
+        ]
+      },
+      {
+        "uid": 43,
+        "name": "d43",
+        "bus": 2619,
+        "lmax": [
+          [
+            526.0133505
+          ]
+        ]
+      },
+      {
+        "uid": 44,
+        "name": "d44",
+        "bus": 2620,
+        "lmax": [
+          [
+            183.4445132
+          ]
+        ]
+      },
+      {
+        "uid": 45,
+        "name": "d45",
+        "bus": 2621,
+        "lmax": [
+          [
+            212.0913237
+          ]
+        ]
+      },
+      {
+        "uid": 46,
+        "name": "d46",
+        "bus": 3101,
+        "lmax": [
+          [
+            307.7223256
+          ]
+        ]
+      },
+      {
+        "uid": 47,
+        "name": "d47",
+        "bus": 3102,
+        "lmax": [
+          [
+            143.6882357
+          ]
+        ]
+      },
+      {
+        "uid": 48,
+        "name": "d48",
+        "bus": 3103,
+        "lmax": [
+          [
+            377.6495497
+          ]
+        ]
+      },
+      {
+        "uid": 49,
+        "name": "d49",
+        "bus": 3104,
+        "lmax": [
+          [
+            279.4889647
+          ]
+        ]
+      },
+      {
+        "uid": 50,
+        "name": "d50",
+        "bus": 3105,
+        "lmax": [
+          [
+            215.372
+          ]
+        ]
+      },
+      {
+        "uid": 51,
+        "name": "d51",
+        "bus": 3201,
+        "lmax": [
+          [
+            418.6820054
+          ]
+        ]
+      },
+      {
+        "uid": 52,
+        "name": "d52",
+        "bus": 3202,
+        "lmax": [
+          [
+            530.1648583
+          ]
+        ]
+      },
+      {
+        "uid": 53,
+        "name": "d53",
+        "bus": 3203,
+        "lmax": [
+          [
+            592.8688987
+          ]
+        ]
+      },
+      {
+        "uid": 54,
+        "name": "d54",
+        "bus": 3204,
+        "lmax": [
+          [
+            601.90849
+          ]
+        ]
+      },
+      {
+        "uid": 55,
+        "name": "d55",
+        "bus": 3205,
+        "lmax": [
+          [
+            492.5996828
+          ]
+        ]
+      },
+      {
+        "uid": 56,
+        "name": "d56",
+        "bus": 3302,
+        "lmax": [
+          [
+            311.4098811
+          ]
+        ]
+      },
+      {
+        "uid": 57,
+        "name": "d57",
+        "bus": 3303,
+        "lmax": [
+          [
+            562.87
+          ]
+        ]
+      },
+      {
+        "uid": 58,
+        "name": "d58",
+        "bus": 3304,
+        "lmax": [
+          [
+            480.8512212
+          ]
+        ]
+      },
+      {
+        "uid": 59,
+        "name": "d59",
+        "bus": 3305,
+        "lmax": [
+          [
+            387.7171737
+          ]
+        ]
+      },
+      {
+        "uid": 60,
+        "name": "d60",
+        "bus": 3401,
+        "lmax": [
+          [
+            505.8187775
+          ]
+        ]
+      },
+      {
+        "uid": 61,
+        "name": "d61",
+        "bus": 3403,
+        "lmax": [
+          [
+            464.372
+          ]
+        ]
+      },
+      {
+        "uid": 62,
+        "name": "d62",
+        "bus": 3404,
+        "lmax": [
+          [
+            395.7136969
+          ]
+        ]
+      },
+      {
+        "uid": 63,
+        "name": "d63",
+        "bus": 3405,
+        "lmax": [
+          [
+            406.9933146
+          ]
+        ]
+      },
+      {
+        "uid": 64,
+        "name": "d64",
+        "bus": 3501,
+        "lmax": [
+          [
+            562.514
+          ]
+        ]
+      },
+      {
+        "uid": 65,
+        "name": "d65",
+        "bus": 3601,
+        "lmax": [
+          [
+            94.369625
+          ]
+        ]
+      },
+      {
+        "uid": 66,
+        "name": "d66",
+        "bus": 3701,
+        "lmax": [
+          [
+            319.1340251
+          ]
+        ]
+      },
+      {
+        "uid": 67,
+        "name": "d67",
+        "bus": 3801,
+        "lmax": [
+          [
+            172.101038
+          ]
+        ]
+      },
+      {
+        "uid": 68,
+        "name": "d68",
+        "bus": 3804,
+        "lmax": [
+          [
+            202.2942499
+          ]
+        ]
+      },
+      {
+        "uid": 69,
+        "name": "d69",
+        "bus": 3805,
+        "lmax": [
+          [
+            449.449785
+          ]
+        ]
+      },
+      {
+        "uid": 70,
+        "name": "d70",
+        "bus": 3806,
+        "lmax": [
+          [
+            260.626573
+          ]
+        ]
+      },
+      {
+        "uid": 71,
+        "name": "d71",
+        "bus": 3902,
+        "lmax": [
+          [
+            137.692
+          ]
+        ]
+      },
+      {
+        "uid": 72,
+        "name": "d72",
+        "bus": 3903,
+        "lmax": [
+          [
+            197.3543143
+          ]
+        ]
+      },
+      {
+        "uid": 73,
+        "name": "d73",
+        "bus": 3907,
+        "lmax": [
+          [
+            417.2792328
+          ]
+        ]
+      },
+      {
+        "uid": 74,
+        "name": "d74",
+        "bus": 3908,
+        "lmax": [
+          [
+            182.2281492
+          ]
+        ]
+      },
+      {
+        "uid": 75,
+        "name": "d75",
+        "bus": 3909,
+        "lmax": [
+          [
+            157.3908684
+          ]
+        ]
+      },
+      {
+        "uid": 76,
+        "name": "d76",
+        "bus": 3910,
+        "lmax": [
+          [
+            223.7746008
+          ]
+        ]
+      },
+      {
+        "uid": 77,
+        "name": "d77",
+        "bus": 3911,
+        "lmax": [
+          [
+            213.1629557
+          ]
+        ]
+      },
+      {
+        "uid": 78,
+        "name": "d78",
+        "bus": 3912,
+        "lmax": [
+          [
+            160.7682231
+          ]
+        ]
+      },
+      {
+        "uid": 79,
+        "name": "d79",
+        "bus": 3913,
+        "lmax": [
+          [
+            297.3789239
+          ]
+        ]
+      },
+      {
+        "uid": 80,
+        "name": "d80",
+        "bus": 3914,
+        "lmax": [
+          [
+            205.4544032
+          ]
+        ]
+      },
+      {
+        "uid": 81,
+        "name": "d81",
+        "bus": 3915,
+        "lmax": [
+          [
+            230.16107
+          ]
+        ]
+      },
+      {
+        "uid": 82,
+        "name": "d82",
+        "bus": 3916,
+        "lmax": [
+          [
+            142.8674075
+          ]
+        ]
+      },
+      {
+        "uid": 83,
+        "name": "d83",
+        "bus": 3917,
+        "lmax": [
+          [
+            216.325279
+          ]
+        ]
+      },
+      {
+        "uid": 84,
+        "name": "d84",
+        "bus": 3918,
+        "lmax": [
+          [
+            287.760409
+          ]
+        ]
+      },
+      {
+        "uid": 85,
+        "name": "d85",
+        "bus": 3919,
+        "lmax": [
+          [
+            171.1189393
+          ]
+        ]
+      },
+      {
+        "uid": 86,
+        "name": "d86",
+        "bus": 3920,
+        "lmax": [
+          [
+            157.2784367
+          ]
+        ]
+      },
+      {
+        "uid": 87,
+        "name": "d87",
+        "bus": 3921,
+        "lmax": [
+          [
+            135.80119
+          ]
+        ]
+      },
+      {
+        "uid": 88,
+        "name": "d88",
+        "bus": 3922,
+        "lmax": [
+          [
+            235.5902501
+          ]
+        ]
+      },
+      {
+        "uid": 89,
+        "name": "d89",
+        "bus": 3923,
+        "lmax": [
+          [
+            359.6762897
+          ]
+        ]
+      },
+      {
+        "uid": 90,
+        "name": "d90",
+        "bus": 3924,
+        "lmax": [
+          [
+            302.995395
+          ]
+        ]
+      },
+      {
+        "uid": 91,
+        "name": "d91",
+        "bus": 3926,
+        "lmax": [
+          [
+            243.691382
+          ]
+        ]
+      },
+      {
+        "uid": 92,
+        "name": "d92",
+        "bus": 4002,
+        "lmax": [
+          [
+            172.1340205
+          ]
+        ]
+      },
+      {
+        "uid": 93,
+        "name": "d93",
+        "bus": 4004,
+        "lmax": [
+          [
+            273.3255976
+          ]
+        ]
+      },
+      {
+        "uid": 94,
+        "name": "d94",
+        "bus": 4005,
+        "lmax": [
+          [
+            480.114
+          ]
+        ]
+      },
+      {
+        "uid": 95,
+        "name": "d95",
+        "bus": 4008,
+        "lmax": [
+          [
+            286.351104
+          ]
+        ]
+      },
+      {
+        "uid": 96,
+        "name": "d96",
+        "bus": 4009,
+        "lmax": [
+          [
+            2208.74256
+          ]
+        ]
+      },
+      {
+        "uid": 97,
+        "name": "d97",
+        "bus": 4101,
+        "lmax": [
+          [
+            995.027976
+          ]
+        ]
+      },
+      {
+        "uid": 98,
+        "name": "d98",
+        "bus": 4102,
+        "lmax": [
+          [
+            480.648608
+          ]
+        ]
+      },
+      {
+        "uid": 99,
+        "name": "d99",
+        "bus": 4103,
+        "lmax": [
+          [
+            11.67836815
+          ]
+        ]
+      },
+      {
+        "uid": 100,
+        "name": "d100",
+        "bus": 4104,
+        "lmax": [
+          [
+            2550.576025
+          ]
+        ]
+      },
+      {
+        "uid": 101,
+        "name": "d101",
+        "bus": 4201,
+        "lmax": [
+          [
+            5762.65872
+          ]
+        ]
+      },
+      {
+        "uid": 102,
+        "name": "d102",
+        "bus": 4202,
+        "lmax": [
+          [
+            4558.23956
+          ]
+        ]
+      },
+      {
+        "uid": 103,
+        "name": "d103",
+        "bus": 4203,
+        "lmax": [
+          [
+            4434.752138
+          ]
+        ]
+      },
+      {
+        "uid": 104,
+        "name": "d104",
+        "bus": 4204,
+        "lmax": [
+          [
+            1008.37305
+          ]
+        ]
+      },
+      {
+        "uid": 105,
+        "name": "d105",
+        "bus": 5001,
+        "lmax": [
+          [
+            7574.05215
+          ]
+        ]
+      },
+      {
+        "uid": 106,
+        "name": "d106",
+        "bus": 5002,
+        "lmax": [
+          [
+            9003.98401
+          ]
+        ]
+      },
+      {
+        "uid": 107,
+        "name": "d107",
+        "bus": 5003,
+        "lmax": [
+          [
+            620.8946378
+          ]
+        ]
+      },
+      {
+        "uid": 108,
+        "name": "d108",
+        "bus": 6102,
+        "lmax": [
+          [
+            1053.1441
+          ]
+        ]
+      },
+      {
+        "uid": 109,
+        "name": "d109",
+        "bus": 6103,
+        "lmax": [
+          [
+            392.4479015
+          ]
+        ]
+      },
+      {
+        "uid": 110,
+        "name": "d110",
+        "bus": 6104,
+        "lmax": [
+          [
+            1700.080404
+          ]
+        ]
+      },
+      {
+        "uid": 111,
+        "name": "d111",
+        "bus": 6201,
+        "lmax": [
+          [
+            205.8202
+          ]
+        ]
+      },
+      {
+        "uid": 112,
+        "name": "d112",
+        "bus": 6202,
+        "lmax": [
+          [
+            89.02560163
+          ]
+        ]
+      },
+      {
+        "uid": 113,
+        "name": "d113",
+        "bus": 6203,
+        "lmax": [
+          [
+            612.72787
+          ]
+        ]
+      },
+      {
+        "uid": 114,
+        "name": "d114",
+        "bus": 6204,
+        "lmax": [
+          [
+            702.075686
+          ]
+        ]
+      },
+      {
+        "uid": 115,
+        "name": "d115",
+        "bus": 6205,
+        "lmax": [
+          [
+            489.2832
+          ]
+        ]
+      },
+      {
+        "uid": 116,
+        "name": "d116",
+        "bus": 6301,
+        "lmax": [
+          [
+            517.6622603
+          ]
+        ]
+      },
+      {
+        "uid": 117,
+        "name": "d117",
+        "bus": 6302,
+        "lmax": [
+          [
+            592.5016209
+          ]
+        ]
+      },
+      {
+        "uid": 118,
+        "name": "d118",
+        "bus": 6303,
+        "lmax": [
+          [
+            746.60168
+          ]
+        ]
+      },
+      {
+        "uid": 119,
+        "name": "d119",
+        "bus": 6305,
+        "lmax": [
+          [
+            60.23238
+          ]
+        ]
+      },
+      {
+        "uid": 120,
+        "name": "d120",
+        "bus": 6401,
+        "lmax": [
+          [
+            1746.2203
+          ]
+        ]
+      },
+      {
+        "uid": 121,
+        "name": "d121",
+        "bus": 6402,
+        "lmax": [
+          [
+            280.5651517
+          ]
+        ]
+      },
+      {
+        "uid": 122,
+        "name": "d122",
+        "bus": 6403,
+        "lmax": [
+          [
+            2.1978
+          ]
+        ]
+      },
+      {
+        "uid": 123,
+        "name": "d123",
+        "bus": 6404,
+        "lmax": [
+          [
+            29.75118612
+          ]
+        ]
+      },
+      {
+        "uid": 124,
+        "name": "d124",
+        "bus": 6501,
+        "lmax": [
+          [
+            197.3318449
+          ]
+        ]
+      },
+      {
+        "uid": 125,
+        "name": "d125",
+        "bus": 6502,
+        "lmax": [
+          [
+            1570.436799
+          ]
+        ]
+      },
+      {
+        "uid": 126,
+        "name": "d126",
+        "bus": 6503,
+        "lmax": [
+          [
+            441.15282
+          ]
+        ]
+      },
+      {
+        "uid": 127,
+        "name": "d127",
+        "bus": 6504,
+        "lmax": [
+          [
+            300.4072438
+          ]
+        ]
+      },
+      {
+        "uid": 128,
+        "name": "d128",
+        "bus": 6505,
+        "lmax": [
+          [
+            7.023027
+          ]
+        ]
+      },
+      {
+        "uid": 129,
+        "name": "d129",
+        "bus": 6507,
+        "lmax": [
+          [
+            554.9224409
+          ]
+        ]
+      },
+      {
+        "uid": 130,
+        "name": "d130",
+        "bus": 6508,
+        "lmax": [
+          [
+            132.6272563
+          ]
+        ]
+      },
+      {
+        "uid": 131,
+        "name": "d131",
+        "bus": 6509,
+        "lmax": [
+          [
+            8.67297025
+          ]
+        ]
+      },
+      {
+        "uid": 132,
+        "name": "d132",
+        "bus": 6510,
+        "lmax": [
+          [
+            1949.223201
+          ]
+        ]
+      },
+      {
+        "uid": 133,
+        "name": "d133",
+        "bus": 7001,
+        "lmax": [
+          [
+            7000.9179
+          ]
+        ]
+      },
+      {
+        "uid": 134,
+        "name": "d134",
+        "bus": 7002,
+        "lmax": [
+          [
+            2554.83417
+          ]
+        ]
+      },
+      {
+        "uid": 135,
+        "name": "d135",
+        "bus": 8003,
+        "lmax": [
+          [
+            587.404725
+          ]
+        ]
+      },
+      {
+        "uid": 136,
+        "name": "d136",
+        "bus": 8004,
+        "lmax": [
+          [
+            3409.103
+          ]
+        ]
+      },
+      {
+        "uid": 137,
+        "name": "d137",
+        "bus": 8005,
+        "lmax": [
+          [
+            1216.873798
+          ]
+        ]
+      }
+    ],
+    "line_array": [
+      {
+        "name": "l1001_1201",
+        "bus_a": 1001,
+        "bus_b": 1201,
+        "reactance": 0.03169,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 1
+      },
+      {
+        "name": "l1001_1202",
+        "bus_a": 1001,
+        "bus_b": 1202,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 2
+      },
+      {
+        "name": "l1002_1004",
+        "bus_a": 1002,
+        "bus_b": 1004,
+        "reactance": 0.0053,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 3
+      },
+      {
+        "name": "l1002_1102",
+        "bus_a": 1002,
+        "bus_b": 1102,
+        "reactance": 0.01988,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 4
+      },
+      {
+        "name": "l1002_1102_2",
+        "bus_a": 1002,
+        "bus_b": 1102,
+        "reactance": 0.01988,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 5
+      },
+      {
+        "name": "l1002_6506",
+        "bus_a": 1002,
+        "bus_b": 6506,
+        "reactance": 0.0436,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 6
+      },
+      {
+        "name": "l1004_7001",
+        "bus_a": 1004,
+        "bus_b": 7001,
+        "reactance": 0.1369,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 7
+      },
+      {
+        "name": "l1004_7002",
+        "bus_a": 1004,
+        "bus_b": 7002,
+        "reactance": 0.11,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 8
+      },
+      {
+        "name": "l1101_1401",
+        "bus_a": 1101,
+        "bus_b": 1401,
+        "reactance": 0.0211,
+        "tmax_ab": 1630.0,
+        "tmax_ba": 1630.0,
+        "uid": 9
+      },
+      {
+        "name": "l1101_1401_2",
+        "bus_a": 1101,
+        "bus_b": 1401,
+        "reactance": 0.0211,
+        "tmax_ab": 1630.0,
+        "tmax_ba": 1630.0,
+        "uid": 10
+      },
+      {
+        "name": "l1201_1202",
+        "bus_a": 1201,
+        "bus_b": 1202,
+        "reactance": 0.00536,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 11
+      },
+      {
+        "name": "l1201_1402",
+        "bus_a": 1201,
+        "bus_b": 1402,
+        "reactance": 0.02592,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 12
+      },
+      {
+        "name": "l1201_2901",
+        "bus_a": 1201,
+        "bus_b": 2901,
+        "reactance": 0.01369,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 13
+      },
+      {
+        "name": "l1202_1302",
+        "bus_a": 1202,
+        "bus_b": 1302,
+        "reactance": 0.0211,
+        "tmax_ab": 1630.0,
+        "tmax_ba": 1630.0,
+        "uid": 14
+      },
+      {
+        "name": "l1202_1402",
+        "bus_a": 1202,
+        "bus_b": 1402,
+        "reactance": 0.03489,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 15
+      },
+      {
+        "name": "l1301_1302",
+        "bus_a": 1301,
+        "bus_b": 1302,
+        "reactance": 0.0211,
+        "tmax_ab": 1630.0,
+        "tmax_ba": 1630.0,
+        "uid": 16
+      },
+      {
+        "name": "l1301_1402",
+        "bus_a": 1301,
+        "bus_b": 1402,
+        "reactance": 0.0211,
+        "tmax_ab": 1630.0,
+        "tmax_ba": 1630.0,
+        "uid": 17
+      },
+      {
+        "name": "l1301_1402_2",
+        "bus_a": 1301,
+        "bus_b": 1402,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 18
+      },
+      {
+        "name": "l1301_2603",
+        "bus_a": 1301,
+        "bus_b": 2603,
+        "reactance": 0.02524,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 19
+      },
+      {
+        "name": "l1301_2901",
+        "bus_a": 1301,
+        "bus_b": 2901,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 20
+      },
+      {
+        "name": "l1303_6507",
+        "bus_a": 1303,
+        "bus_b": 6507,
+        "reactance": 0.1369,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 21
+      },
+      {
+        "name": "l1401_1402",
+        "bus_a": 1401,
+        "bus_b": 1402,
+        "reactance": 0.0096,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 22
+      },
+      {
+        "name": "l1401_1402_2",
+        "bus_a": 1401,
+        "bus_b": 1402,
+        "reactance": 0.0096,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 23
+      },
+      {
+        "name": "l1401_2301",
+        "bus_a": 1401,
+        "bus_b": 2301,
+        "reactance": 0.02967,
+        "tmax_ab": 1800.0,
+        "tmax_ba": 1800.0,
+        "uid": 24
+      },
+      {
+        "name": "l1401_2400",
+        "bus_a": 1401,
+        "bus_b": 2400,
+        "reactance": 0.02967,
+        "tmax_ab": 1800.0,
+        "tmax_ba": 1800.0,
+        "uid": 25
+      },
+      {
+        "name": "l1403_2100",
+        "bus_a": 1403,
+        "bus_b": 2100,
+        "reactance": 0.07034,
+        "tmax_ab": 1160.0,
+        "tmax_ba": 1160.0,
+        "uid": 26
+      },
+      {
+        "name": "l2000_2202",
+        "bus_a": 2000,
+        "bus_b": 2202,
+        "reactance": 0.05399,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 27
+      },
+      {
+        "name": "l2000_2302",
+        "bus_a": 2000,
+        "bus_b": 2302,
+        "reactance": 0.05399,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 28
+      },
+      {
+        "name": "l2100_2302",
+        "bus_a": 2100,
+        "bus_b": 2302,
+        "reactance": 0.07034,
+        "tmax_ab": 1160.0,
+        "tmax_ba": 1160.0,
+        "uid": 29
+      },
+      {
+        "name": "l2201_2301",
+        "bus_a": 2201,
+        "bus_b": 2301,
+        "reactance": 0.02524,
+        "tmax_ab": 1800.0,
+        "tmax_ba": 1800.0,
+        "uid": 30
+      },
+      {
+        "name": "l2202_2203",
+        "bus_a": 2202,
+        "bus_b": 2203,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 31
+      },
+      {
+        "name": "l2202_2203_2",
+        "bus_a": 2202,
+        "bus_b": 2203,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 32
+      },
+      {
+        "name": "l2202_2503",
+        "bus_a": 2202,
+        "bus_b": 2503,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 33
+      },
+      {
+        "name": "l2203_2503",
+        "bus_a": 2203,
+        "bus_b": 2503,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 34
+      },
+      {
+        "name": "l2203_2503_2",
+        "bus_a": 2203,
+        "bus_b": 2503,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 35
+      },
+      {
+        "name": "l2400_2403",
+        "bus_a": 2400,
+        "bus_b": 2403,
+        "reactance": 0.00905,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 36
+      },
+      {
+        "name": "l2401_2402",
+        "bus_a": 2401,
+        "bus_b": 2402,
+        "reactance": 0.00753,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 37
+      },
+      {
+        "name": "l2401_2402_2",
+        "bus_a": 2401,
+        "bus_b": 2402,
+        "reactance": 0.0075,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 38
+      },
+      {
+        "name": "l2401_2404",
+        "bus_a": 2401,
+        "bus_b": 2404,
+        "reactance": 0.01125,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 39
+      },
+      {
+        "name": "l2401_2404_2",
+        "bus_a": 2401,
+        "bus_b": 2404,
+        "reactance": 0.01125,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 40
+      },
+      {
+        "name": "l2401_2501",
+        "bus_a": 2401,
+        "bus_b": 2501,
+        "reactance": 0.0128,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 41
+      },
+      {
+        "name": "l2401_2603",
+        "bus_a": 2401,
+        "bus_b": 2603,
+        "reactance": 0.0041,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 42
+      },
+      {
+        "name": "l2401_2901",
+        "bus_a": 2401,
+        "bus_b": 2901,
+        "reactance": 0.02779,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 43
+      },
+      {
+        "name": "l2401_2902",
+        "bus_a": 2401,
+        "bus_b": 2902,
+        "reactance": 0.031,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 44
+      },
+      {
+        "name": "l2402_2501",
+        "bus_a": 2402,
+        "bus_b": 2501,
+        "reactance": 0.00457,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 45
+      },
+      {
+        "name": "l2403_2501",
+        "bus_a": 2403,
+        "bus_b": 2501,
+        "reactance": 0.0093,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 46
+      },
+      {
+        "name": "l2404_3893",
+        "bus_a": 2404,
+        "bus_b": 3893,
+        "reactance": -0.00935,
+        "tmax_ab": 2134.0,
+        "tmax_ba": 2134.0,
+        "uid": 47
+      },
+      {
+        "name": "l2404_3895",
+        "bus_a": 2404,
+        "bus_b": 3895,
+        "reactance": -0.00935,
+        "tmax_ab": 2134.0,
+        "tmax_ba": 2134.0,
+        "uid": 48
+      },
+      {
+        "name": "l2404_3897",
+        "bus_a": 2404,
+        "bus_b": 3897,
+        "reactance": -0.0084,
+        "tmax_ab": 2100.0,
+        "tmax_ba": 2100.0,
+        "uid": 49
+      },
+      {
+        "name": "l2405_2406",
+        "bus_a": 2405,
+        "bus_b": 2406,
+        "reactance": 0.0264,
+        "tmax_ab": 3070.0,
+        "tmax_ba": 3070.0,
+        "uid": 50
+      },
+      {
+        "name": "l2405_2410",
+        "bus_a": 2405,
+        "bus_b": 2410,
+        "reactance": 0.01187,
+        "tmax_ab": 3070.0,
+        "tmax_ba": 3070.0,
+        "uid": 51
+      },
+      {
+        "name": "l2405_2410_2",
+        "bus_a": 2405,
+        "bus_b": 2410,
+        "reactance": 0.01187,
+        "tmax_ab": 3070.0,
+        "tmax_ba": 3070.0,
+        "uid": 52
+      },
+      {
+        "name": "l2406_2408",
+        "bus_a": 2406,
+        "bus_b": 2408,
+        "reactance": 0.0258,
+        "tmax_ab": 2320.0,
+        "tmax_ba": 2320.0,
+        "uid": 53
+      },
+      {
+        "name": "l2406_2410",
+        "bus_a": 2406,
+        "bus_b": 2410,
+        "reactance": 0.07034,
+        "tmax_ab": 1160.0,
+        "tmax_ba": 1160.0,
+        "uid": 54
+      },
+      {
+        "name": "l2407_2408",
+        "bus_a": 2407,
+        "bus_b": 2408,
+        "reactance": 0.0127,
+        "tmax_ab": 2320.0,
+        "tmax_ba": 2320.0,
+        "uid": 55
+      },
+      {
+        "name": "l2408_2409",
+        "bus_a": 2408,
+        "bus_b": 2409,
+        "reactance": 0.05399,
+        "tmax_ab": 2320.0,
+        "tmax_ba": 2320.0,
+        "uid": 56
+      },
+      {
+        "name": "l2408_2409_2",
+        "bus_a": 2408,
+        "bus_b": 2409,
+        "reactance": 0.05399,
+        "tmax_ab": 2320.0,
+        "tmax_ba": 2320.0,
+        "uid": 57
+      },
+      {
+        "name": "l2408_2411",
+        "bus_a": 2408,
+        "bus_b": 2411,
+        "reactance": 0.0395,
+        "tmax_ab": 2320.0,
+        "tmax_ba": 2320.0,
+        "uid": 58
+      },
+      {
+        "name": "l2408_2502",
+        "bus_a": 2408,
+        "bus_b": 2502,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 59
+      },
+      {
+        "name": "l2409_2502",
+        "bus_a": 2409,
+        "bus_b": 2502,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 60
+      },
+      {
+        "name": "l2409_2503",
+        "bus_a": 2409,
+        "bus_b": 2503,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 61
+      },
+      {
+        "name": "l2410_2411",
+        "bus_a": 2410,
+        "bus_b": 2411,
+        "reactance": 0.03649,
+        "tmax_ab": 2320.0,
+        "tmax_ba": 2320.0,
+        "uid": 62
+      },
+      {
+        "name": "l2410_2411_2",
+        "bus_a": 2410,
+        "bus_b": 2411,
+        "reactance": 0.03399,
+        "tmax_ab": 2320.0,
+        "tmax_ba": 2320.0,
+        "uid": 63
+      },
+      {
+        "name": "l2502_2503",
+        "bus_a": 2502,
+        "bus_b": 2503,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 64
+      },
+      {
+        "name": "l2502_2503_2",
+        "bus_a": 2502,
+        "bus_b": 2503,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 65
+      },
+      {
+        "name": "l2600_2601",
+        "bus_a": 2600,
+        "bus_b": 2601,
+        "reactance": 0.01861,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 66
+      },
+      {
+        "name": "l2600_2602",
+        "bus_a": 2600,
+        "bus_b": 2602,
+        "reactance": 0.01668,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 67
+      },
+      {
+        "name": "l2600_2603",
+        "bus_a": 2600,
+        "bus_b": 2603,
+        "reactance": 0.00159,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 68
+      },
+      {
+        "name": "l2600_2603_2",
+        "bus_a": 2600,
+        "bus_b": 2603,
+        "reactance": 0.00159,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 69
+      },
+      {
+        "name": "l2601_2603",
+        "bus_a": 2601,
+        "bus_b": 2603,
+        "reactance": 0.01884,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 70
+      },
+      {
+        "name": "l2603_2901",
+        "bus_a": 2603,
+        "bus_b": 2901,
+        "reactance": 0.02524,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 71
+      },
+      {
+        "name": "l2604_6404",
+        "bus_a": 2604,
+        "bus_b": 6404,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 72
+      },
+      {
+        "name": "l2604_6504",
+        "bus_a": 2604,
+        "bus_b": 6504,
+        "reactance": 0.0245,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 73
+      },
+      {
+        "name": "l2604_6504_2",
+        "bus_a": 2604,
+        "bus_b": 6504,
+        "reactance": 0.0245,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 74
+      },
+      {
+        "name": "l2605_2607",
+        "bus_a": 2605,
+        "bus_b": 2607,
+        "reactance": 0.07905,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 75
+      },
+      {
+        "name": "l2606_2607",
+        "bus_a": 2606,
+        "bus_b": 2607,
+        "reactance": 0.07905,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 76
+      },
+      {
+        "name": "l2608_2611",
+        "bus_a": 2608,
+        "bus_b": 2611,
+        "reactance": 0.03346,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 77
+      },
+      {
+        "name": "l2608_2612",
+        "bus_a": 2608,
+        "bus_b": 2612,
+        "reactance": 0.038,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 78
+      },
+      {
+        "name": "l2608_2618",
+        "bus_a": 2608,
+        "bus_b": 2618,
+        "reactance": 0.04677,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 79
+      },
+      {
+        "name": "l2608_2619",
+        "bus_a": 2608,
+        "bus_b": 2619,
+        "reactance": 0.03422,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 80
+      },
+      {
+        "name": "l2609_2615",
+        "bus_a": 2609,
+        "bus_b": 2615,
+        "reactance": 0.00723,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 81
+      },
+      {
+        "name": "l2609_2617",
+        "bus_a": 2609,
+        "bus_b": 2617,
+        "reactance": 0.00536,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 82
+      },
+      {
+        "name": "l2610_2613",
+        "bus_a": 2610,
+        "bus_b": 2613,
+        "reactance": 0.03422,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 83
+      },
+      {
+        "name": "l2610_2613_2",
+        "bus_a": 2610,
+        "bus_b": 2613,
+        "reactance": 0.03669,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 84
+      },
+      {
+        "name": "l2610_2616",
+        "bus_a": 2610,
+        "bus_b": 2616,
+        "reactance": 0.03074,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 85
+      },
+      {
+        "name": "l2610_2617",
+        "bus_a": 2610,
+        "bus_b": 2617,
+        "reactance": 0.04296,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 86
+      },
+      {
+        "name": "l2611_2612",
+        "bus_a": 2611,
+        "bus_b": 2612,
+        "reactance": 0.00434,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 87
+      },
+      {
+        "name": "l2612_2615",
+        "bus_a": 2612,
+        "bus_b": 2615,
+        "reactance": 0.01583,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 88
+      },
+      {
+        "name": "l2612_2615_2",
+        "bus_a": 2612,
+        "bus_b": 2615,
+        "reactance": 0.01583,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 89
+      },
+      {
+        "name": "l2612_2618",
+        "bus_a": 2612,
+        "bus_b": 2618,
+        "reactance": 0.00967,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 90
+      },
+      {
+        "name": "l2612_2618_2",
+        "bus_a": 2612,
+        "bus_b": 2618,
+        "reactance": 0.00967,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 91
+      },
+      {
+        "name": "l2612_2618_3",
+        "bus_a": 2612,
+        "bus_b": 2618,
+        "reactance": 0.00971,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 92
+      },
+      {
+        "name": "l2612_2618_4",
+        "bus_a": 2612,
+        "bus_b": 2618,
+        "reactance": 0.00971,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 93
+      },
+      {
+        "name": "l2612_2619",
+        "bus_a": 2612,
+        "bus_b": 2619,
+        "reactance": 0.00393,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 94
+      },
+      {
+        "name": "l2612_2619_2",
+        "bus_a": 2612,
+        "bus_b": 2619,
+        "reactance": 0.00393,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 95
+      },
+      {
+        "name": "l2612_2619_3",
+        "bus_a": 2612,
+        "bus_b": 2619,
+        "reactance": 0.00393,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 96
+      },
+      {
+        "name": "l2612_2620",
+        "bus_a": 2612,
+        "bus_b": 2620,
+        "reactance": 0.01116,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 97
+      },
+      {
+        "name": "l2612_2620_2",
+        "bus_a": 2612,
+        "bus_b": 2620,
+        "reactance": 0.01116,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 98
+      },
+      {
+        "name": "l2613_2616",
+        "bus_a": 2613,
+        "bus_b": 2616,
+        "reactance": 0.00366,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 99
+      },
+      {
+        "name": "l2613_2617",
+        "bus_a": 2613,
+        "bus_b": 2617,
+        "reactance": 0.00586,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 100
+      },
+      {
+        "name": "l2614_2616",
+        "bus_a": 2614,
+        "bus_b": 2616,
+        "reactance": 0.01025,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 101
+      },
+      {
+        "name": "l2614_2616_2",
+        "bus_a": 2614,
+        "bus_b": 2616,
+        "reactance": 0.01025,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 102
+      },
+      {
+        "name": "l2615_2617",
+        "bus_a": 2615,
+        "bus_b": 2617,
+        "reactance": 0.01244,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 103
+      },
+      {
+        "name": "l2615_2617_2",
+        "bus_a": 2615,
+        "bus_b": 2617,
+        "reactance": 0.01244,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 104
+      },
+      {
+        "name": "l2615_2620",
+        "bus_a": 2615,
+        "bus_b": 2620,
+        "reactance": 0.00979,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 105
+      },
+      {
+        "name": "l2616_2617",
+        "bus_a": 2616,
+        "bus_b": 2617,
+        "reactance": 0.01189,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 106
+      },
+      {
+        "name": "l2901_2902",
+        "bus_a": 2901,
+        "bus_b": 2902,
+        "reactance": 0.01415,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 107
+      },
+      {
+        "name": "l3101_3102",
+        "bus_a": 3101,
+        "bus_b": 3102,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 108
+      },
+      {
+        "name": "l3101_3102_2",
+        "bus_a": 3101,
+        "bus_b": 3102,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 109
+      },
+      {
+        "name": "l3102_3103",
+        "bus_a": 3102,
+        "bus_b": 3103,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 110
+      },
+      {
+        "name": "l3102_3103_2",
+        "bus_a": 3102,
+        "bus_b": 3103,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 111
+      },
+      {
+        "name": "l3102_3103_3",
+        "bus_a": 3102,
+        "bus_b": 3103,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 112
+      },
+      {
+        "name": "l3102_3302",
+        "bus_a": 3102,
+        "bus_b": 3302,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 113
+      },
+      {
+        "name": "l3103_3204",
+        "bus_a": 3103,
+        "bus_b": 3204,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 114
+      },
+      {
+        "name": "l3103_3204_2",
+        "bus_a": 3103,
+        "bus_b": 3204,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 115
+      },
+      {
+        "name": "l3103_3305",
+        "bus_a": 3103,
+        "bus_b": 3305,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 116
+      },
+      {
+        "name": "l3103_3305_2",
+        "bus_a": 3103,
+        "bus_b": 3305,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 117
+      },
+      {
+        "name": "l3104_3105",
+        "bus_a": 3104,
+        "bus_b": 3105,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 118
+      },
+      {
+        "name": "l3201_3202",
+        "bus_a": 3201,
+        "bus_b": 3202,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 119
+      },
+      {
+        "name": "l3201_3202_2",
+        "bus_a": 3201,
+        "bus_b": 3202,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 120
+      },
+      {
+        "name": "l3201_3203",
+        "bus_a": 3201,
+        "bus_b": 3203,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 121
+      },
+      {
+        "name": "l3201_3203_2",
+        "bus_a": 3201,
+        "bus_b": 3203,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 122
+      },
+      {
+        "name": "l3201_3923",
+        "bus_a": 3201,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 123
+      },
+      {
+        "name": "l3201_3923_2",
+        "bus_a": 3201,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 124
+      },
+      {
+        "name": "l3201_3924",
+        "bus_a": 3201,
+        "bus_b": 3924,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 125
+      },
+      {
+        "name": "l3201_3924_2",
+        "bus_a": 3201,
+        "bus_b": 3924,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 126
+      },
+      {
+        "name": "l3202_3203",
+        "bus_a": 3202,
+        "bus_b": 3203,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 127
+      },
+      {
+        "name": "l3202_3204",
+        "bus_a": 3202,
+        "bus_b": 3204,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 128
+      },
+      {
+        "name": "l3202_3205",
+        "bus_a": 3202,
+        "bus_b": 3205,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 129
+      },
+      {
+        "name": "l3202_3924",
+        "bus_a": 3202,
+        "bus_b": 3924,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 130
+      },
+      {
+        "name": "l3202_3924_2",
+        "bus_a": 3202,
+        "bus_b": 3924,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 131
+      },
+      {
+        "name": "l3203_3204",
+        "bus_a": 3203,
+        "bus_b": 3204,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 132
+      },
+      {
+        "name": "l3203_3303",
+        "bus_a": 3203,
+        "bus_b": 3303,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 133
+      },
+      {
+        "name": "l3203_3303_2",
+        "bus_a": 3203,
+        "bus_b": 3303,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 134
+      },
+      {
+        "name": "l3203_3305",
+        "bus_a": 3203,
+        "bus_b": 3305,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 135
+      },
+      {
+        "name": "l3203_3923",
+        "bus_a": 3203,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 136
+      },
+      {
+        "name": "l3203_3923_2",
+        "bus_a": 3203,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 137
+      },
+      {
+        "name": "l3204_3205",
+        "bus_a": 3204,
+        "bus_b": 3205,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 138
+      },
+      {
+        "name": "l3204_3205_2",
+        "bus_a": 3204,
+        "bus_b": 3205,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 139
+      },
+      {
+        "name": "l3204_3923",
+        "bus_a": 3204,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 140
+      },
+      {
+        "name": "l3204_3923_2",
+        "bus_a": 3204,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 141
+      },
+      {
+        "name": "l3205_3914",
+        "bus_a": 3205,
+        "bus_b": 3914,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 142
+      },
+      {
+        "name": "l3205_3915",
+        "bus_a": 3205,
+        "bus_b": 3915,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 143
+      },
+      {
+        "name": "l3301_3902",
+        "bus_a": 3301,
+        "bus_b": 3902,
+        "reactance": 0.01297,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 144
+      },
+      {
+        "name": "l3301_3903",
+        "bus_a": 3301,
+        "bus_b": 3903,
+        "reactance": 0.00881,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 145
+      },
+      {
+        "name": "l3302_3304",
+        "bus_a": 3302,
+        "bus_b": 3304,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 146
+      },
+      {
+        "name": "l3302_3304_2",
+        "bus_a": 3302,
+        "bus_b": 3304,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 147
+      },
+      {
+        "name": "l3303_3304",
+        "bus_a": 3303,
+        "bus_b": 3304,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 148
+      },
+      {
+        "name": "l3303_3304_2",
+        "bus_a": 3303,
+        "bus_b": 3304,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 149
+      },
+      {
+        "name": "l3303_3304_3",
+        "bus_a": 3303,
+        "bus_b": 3304,
+        "reactance": 0.0127,
+        "tmax_ab": 1120.0,
+        "tmax_ba": 1120.0,
+        "uid": 150
+      },
+      {
+        "name": "l3303_3918",
+        "bus_a": 3303,
+        "bus_b": 3918,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 151
+      },
+      {
+        "name": "l3303_3918_2",
+        "bus_a": 3303,
+        "bus_b": 3918,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 152
+      },
+      {
+        "name": "l3305_3923",
+        "bus_a": 3305,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 153
+      },
+      {
+        "name": "l3401_3402",
+        "bus_a": 3401,
+        "bus_b": 3402,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 154
+      },
+      {
+        "name": "l3401_3402_2",
+        "bus_a": 3401,
+        "bus_b": 3402,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 155
+      },
+      {
+        "name": "l3401_3404",
+        "bus_a": 3401,
+        "bus_b": 3404,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 156
+      },
+      {
+        "name": "l3401_3405",
+        "bus_a": 3401,
+        "bus_b": 3405,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 157
+      },
+      {
+        "name": "l3401_3405_2",
+        "bus_a": 3401,
+        "bus_b": 3405,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 158
+      },
+      {
+        "name": "l3401_3804",
+        "bus_a": 3401,
+        "bus_b": 3804,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 159
+      },
+      {
+        "name": "l3403_3404",
+        "bus_a": 3403,
+        "bus_b": 3404,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 160
+      },
+      {
+        "name": "l3403_3804",
+        "bus_a": 3403,
+        "bus_b": 3804,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 161
+      },
+      {
+        "name": "l3404_3804",
+        "bus_a": 3404,
+        "bus_b": 3804,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 162
+      },
+      {
+        "name": "l3404_3917",
+        "bus_a": 3404,
+        "bus_b": 3917,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 163
+      },
+      {
+        "name": "l3404_3918",
+        "bus_a": 3404,
+        "bus_b": 3918,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 164
+      },
+      {
+        "name": "l3405_3907",
+        "bus_a": 3405,
+        "bus_b": 3907,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 165
+      },
+      {
+        "name": "l3405_3907_2",
+        "bus_a": 3405,
+        "bus_b": 3907,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 166
+      },
+      {
+        "name": "l3501_3914",
+        "bus_a": 3501,
+        "bus_b": 3914,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 167
+      },
+      {
+        "name": "l3501_3915",
+        "bus_a": 3501,
+        "bus_b": 3915,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 168
+      },
+      {
+        "name": "l3601_3925",
+        "bus_a": 3601,
+        "bus_b": 3925,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 169
+      },
+      {
+        "name": "l3701_3926",
+        "bus_a": 3701,
+        "bus_b": 3926,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 170
+      },
+      {
+        "name": "l3701_3926_2",
+        "bus_a": 3701,
+        "bus_b": 3926,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 171
+      },
+      {
+        "name": "l3801_3802",
+        "bus_a": 3801,
+        "bus_b": 3802,
+        "reactance": 0.01937,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 172
+      },
+      {
+        "name": "l3801_3803",
+        "bus_a": 3801,
+        "bus_b": 3803,
+        "reactance": 0.02087,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 173
+      },
+      {
+        "name": "l3801_3803_2",
+        "bus_a": 3801,
+        "bus_b": 3803,
+        "reactance": 0.02087,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 174
+      },
+      {
+        "name": "l3802_3891",
+        "bus_a": 3802,
+        "bus_b": 3891,
+        "reactance": 0.016,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 175
+      },
+      {
+        "name": "l3802_3901",
+        "bus_a": 3802,
+        "bus_b": 3901,
+        "reactance": 0.01985,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 176
+      },
+      {
+        "name": "l3803_3891",
+        "bus_a": 3803,
+        "bus_b": 3891,
+        "reactance": -0.00998,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 177
+      },
+      {
+        "name": "l3803_3892",
+        "bus_a": 3803,
+        "bus_b": 3892,
+        "reactance": -0.00935,
+        "tmax_ab": 2134.0,
+        "tmax_ba": 2134.0,
+        "uid": 178
+      },
+      {
+        "name": "l3803_3894",
+        "bus_a": 3803,
+        "bus_b": 3894,
+        "reactance": -0.00944,
+        "tmax_ab": 2134.0,
+        "tmax_ba": 2134.0,
+        "uid": 179
+      },
+      {
+        "name": "l3803_3896",
+        "bus_a": 3803,
+        "bus_b": 3896,
+        "reactance": -0.00935,
+        "tmax_ab": 2134.0,
+        "tmax_ba": 2134.0,
+        "uid": 180
+      },
+      {
+        "name": "l3803_3901",
+        "bus_a": 3803,
+        "bus_b": 3901,
+        "reactance": 0.0147,
+        "tmax_ab": 1560.0,
+        "tmax_ba": 1560.0,
+        "uid": 181
+      },
+      {
+        "name": "l3804_3806",
+        "bus_a": 3804,
+        "bus_b": 3806,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 182
+      },
+      {
+        "name": "l3805_3806",
+        "bus_a": 3805,
+        "bus_b": 3806,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 183
+      },
+      {
+        "name": "l3892_3893",
+        "bus_a": 3892,
+        "bus_b": 3893,
+        "reactance": 0.02659,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 184
+      },
+      {
+        "name": "l3894_3895",
+        "bus_a": 3894,
+        "bus_b": 3895,
+        "reactance": 0.02662,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 185
+      },
+      {
+        "name": "l3896_3897",
+        "bus_a": 3896,
+        "bus_b": 3897,
+        "reactance": 0.02517,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 186
+      },
+      {
+        "name": "l3901_3902",
+        "bus_a": 3901,
+        "bus_b": 3902,
+        "reactance": 0.01297,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 187
+      },
+      {
+        "name": "l3901_3903",
+        "bus_a": 3901,
+        "bus_b": 3903,
+        "reactance": 0.03644,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 188
+      },
+      {
+        "name": "l3901_8002",
+        "bus_a": 3901,
+        "bus_b": 8002,
+        "reactance": 0.01585,
+        "tmax_ab": 1800.0,
+        "tmax_ba": 1800.0,
+        "uid": 189
+      },
+      {
+        "name": "l3903_3904",
+        "bus_a": 3903,
+        "bus_b": 3904,
+        "reactance": 0.00359,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 190
+      },
+      {
+        "name": "l3903_3905",
+        "bus_a": 3903,
+        "bus_b": 3905,
+        "reactance": 0.01035,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 191
+      },
+      {
+        "name": "l3903_8002",
+        "bus_a": 3903,
+        "bus_b": 8002,
+        "reactance": 0.05719,
+        "tmax_ab": 2450.0,
+        "tmax_ba": 2450.0,
+        "uid": 192
+      },
+      {
+        "name": "l3904_3905",
+        "bus_a": 3904,
+        "bus_b": 3905,
+        "reactance": 0.01229,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 193
+      },
+      {
+        "name": "l3905_3906",
+        "bus_a": 3905,
+        "bus_b": 3906,
+        "reactance": 0.00346,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 194
+      },
+      {
+        "name": "l3906_4001",
+        "bus_a": 3906,
+        "bus_b": 4001,
+        "reactance": 0.00456,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 195
+      },
+      {
+        "name": "l3906_4001_2",
+        "bus_a": 3906,
+        "bus_b": 4001,
+        "reactance": 0.00456,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 196
+      },
+      {
+        "name": "l3907_3908",
+        "bus_a": 3907,
+        "bus_b": 3908,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 197
+      },
+      {
+        "name": "l3907_3923",
+        "bus_a": 3907,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 198
+      },
+      {
+        "name": "l3907_8004",
+        "bus_a": 3907,
+        "bus_b": 8004,
+        "reactance": 0.09268,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 199
+      },
+      {
+        "name": "l3908_3920",
+        "bus_a": 3908,
+        "bus_b": 3920,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 200
+      },
+      {
+        "name": "l3909_3919",
+        "bus_a": 3909,
+        "bus_b": 3919,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 201
+      },
+      {
+        "name": "l3909_3920",
+        "bus_a": 3909,
+        "bus_b": 3920,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 202
+      },
+      {
+        "name": "l3910_3911",
+        "bus_a": 3910,
+        "bus_b": 3911,
+        "reactance": 0.16938,
+        "tmax_ab": 838.0,
+        "tmax_ba": 838.0,
+        "uid": 203
+      },
+      {
+        "name": "l3910_3924",
+        "bus_a": 3910,
+        "bus_b": 3924,
+        "reactance": 0.10101,
+        "tmax_ab": 838.0,
+        "tmax_ba": 838.0,
+        "uid": 204
+      },
+      {
+        "name": "l3911_3912",
+        "bus_a": 3911,
+        "bus_b": 3912,
+        "reactance": 0.09268,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 205
+      },
+      {
+        "name": "l3911_3916",
+        "bus_a": 3911,
+        "bus_b": 3916,
+        "reactance": 0.11381,
+        "tmax_ab": 838.0,
+        "tmax_ba": 838.0,
+        "uid": 206
+      },
+      {
+        "name": "l3911_3921",
+        "bus_a": 3911,
+        "bus_b": 3921,
+        "reactance": 0.06678,
+        "tmax_ab": 752.0,
+        "tmax_ba": 752.0,
+        "uid": 207
+      },
+      {
+        "name": "l3911_3921_2",
+        "bus_a": 3911,
+        "bus_b": 3921,
+        "reactance": 0.0654,
+        "tmax_ab": 602.0,
+        "tmax_ba": 602.0,
+        "uid": 208
+      },
+      {
+        "name": "l3911_3921_3",
+        "bus_a": 3911,
+        "bus_b": 3921,
+        "reactance": 0.06642,
+        "tmax_ab": 752.0,
+        "tmax_ba": 752.0,
+        "uid": 209
+      },
+      {
+        "name": "l3911_3924",
+        "bus_a": 3911,
+        "bus_b": 3924,
+        "reactance": 0.27403,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 210
+      },
+      {
+        "name": "l3911_8003",
+        "bus_a": 3911,
+        "bus_b": 8003,
+        "reactance": 0.09268,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 211
+      },
+      {
+        "name": "l3911_8003_2",
+        "bus_a": 3911,
+        "bus_b": 8003,
+        "reactance": 0.09268,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 212
+      },
+      {
+        "name": "l3912_3924",
+        "bus_a": 3912,
+        "bus_b": 3924,
+        "reactance": 0.2046,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 213
+      },
+      {
+        "name": "l3913_3920",
+        "bus_a": 3913,
+        "bus_b": 3920,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 214
+      },
+      {
+        "name": "l3913_3920_2",
+        "bus_a": 3913,
+        "bus_b": 3920,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 215
+      },
+      {
+        "name": "l3913_3923",
+        "bus_a": 3913,
+        "bus_b": 3923,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 216
+      },
+      {
+        "name": "l3913_8004",
+        "bus_a": 3913,
+        "bus_b": 8004,
+        "reactance": 0.09268,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 217
+      },
+      {
+        "name": "l3915_3924",
+        "bus_a": 3915,
+        "bus_b": 3924,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 218
+      },
+      {
+        "name": "l3916_3924",
+        "bus_a": 3916,
+        "bus_b": 3924,
+        "reactance": 0.16106,
+        "tmax_ab": 838.0,
+        "tmax_ba": 838.0,
+        "uid": 219
+      },
+      {
+        "name": "l3919_3922",
+        "bus_a": 3919,
+        "bus_b": 3922,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 220
+      },
+      {
+        "name": "l3920_3922",
+        "bus_a": 3920,
+        "bus_b": 3922,
+        "reactance": 0.02886,
+        "tmax_ab": 986.0,
+        "tmax_ba": 986.0,
+        "uid": 221
+      },
+      {
+        "name": "l3923_8005",
+        "bus_a": 3923,
+        "bus_b": 8005,
+        "reactance": 0.09268,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 222
+      },
+      {
+        "name": "l3923_8005_2",
+        "bus_a": 3923,
+        "bus_b": 8005,
+        "reactance": 0.09268,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 223
+      },
+      {
+        "name": "l4001_4090",
+        "bus_a": 4001,
+        "bus_b": 4090,
+        "reactance": 0.01382,
+        "tmax_ab": 3600.0,
+        "tmax_ba": 3600.0,
+        "uid": 224
+      },
+      {
+        "name": "l4001_4094",
+        "bus_a": 4001,
+        "bus_b": 4094,
+        "reactance": 0.01502,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 225
+      },
+      {
+        "name": "l4001_4097",
+        "bus_a": 4001,
+        "bus_b": 4097,
+        "reactance": 0.01413,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 226
+      },
+      {
+        "name": "l4001_4204",
+        "bus_a": 4001,
+        "bus_b": 4204,
+        "reactance": 0.00239,
+        "tmax_ab": 2400.0,
+        "tmax_ba": 2400.0,
+        "uid": 227
+      },
+      {
+        "name": "l4001_8001",
+        "bus_a": 4001,
+        "bus_b": 8001,
+        "reactance": 0.01293,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 228
+      },
+      {
+        "name": "l4002_4003",
+        "bus_a": 4002,
+        "bus_b": 4003,
+        "reactance": 0.02373,
+        "tmax_ab": 1732.0,
+        "tmax_ba": 1732.0,
+        "uid": 229
+      },
+      {
+        "name": "l4002_4090",
+        "bus_a": 4002,
+        "bus_b": 4090,
+        "reactance": 0.00238,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 230
+      },
+      {
+        "name": "l4002_4091",
+        "bus_a": 4002,
+        "bus_b": 4091,
+        "reactance": 0.01036,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 231
+      },
+      {
+        "name": "l4003_6101",
+        "bus_a": 4003,
+        "bus_b": 6101,
+        "reactance": 0.02689,
+        "tmax_ab": 1732.0,
+        "tmax_ba": 1732.0,
+        "uid": 232
+      },
+      {
+        "name": "l4004_4005",
+        "bus_a": 4004,
+        "bus_b": 4005,
+        "reactance": 0.01412,
+        "tmax_ab": 3450.0,
+        "tmax_ba": 3450.0,
+        "uid": 233
+      },
+      {
+        "name": "l4004_4005_2",
+        "bus_a": 4004,
+        "bus_b": 4005,
+        "reactance": 0.02408,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 234
+      },
+      {
+        "name": "l4004_4005_3",
+        "bus_a": 4004,
+        "bus_b": 4005,
+        "reactance": 0.02409,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 235
+      },
+      {
+        "name": "l4004_4091",
+        "bus_a": 4004,
+        "bus_b": 4091,
+        "reactance": 0.00737,
+        "tmax_ab": 3450.0,
+        "tmax_ba": 3450.0,
+        "uid": 236
+      },
+      {
+        "name": "l4004_4092",
+        "bus_a": 4004,
+        "bus_b": 4092,
+        "reactance": 0.01266,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 237
+      },
+      {
+        "name": "l4004_4095",
+        "bus_a": 4004,
+        "bus_b": 4095,
+        "reactance": 0.01266,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 238
+      },
+      {
+        "name": "l4005_4006",
+        "bus_a": 4005,
+        "bus_b": 4006,
+        "reactance": 0.00451,
+        "tmax_ab": 2175.0,
+        "tmax_ba": 2175.0,
+        "uid": 239
+      },
+      {
+        "name": "l4005_4006_2",
+        "bus_a": 4005,
+        "bus_b": 4006,
+        "reactance": 0.00446,
+        "tmax_ab": 2175.0,
+        "tmax_ba": 2175.0,
+        "uid": 240
+      },
+      {
+        "name": "l4005_4102",
+        "bus_a": 4005,
+        "bus_b": 4102,
+        "reactance": 0.02316,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 241
+      },
+      {
+        "name": "l4005_4102_2",
+        "bus_a": 4005,
+        "bus_b": 4102,
+        "reactance": 0.02,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 242
+      },
+      {
+        "name": "l4005_4202",
+        "bus_a": 4005,
+        "bus_b": 4202,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 243
+      },
+      {
+        "name": "l4005_6202",
+        "bus_a": 4005,
+        "bus_b": 6202,
+        "reactance": 0.03304,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 244
+      },
+      {
+        "name": "l4006_4007",
+        "bus_a": 4006,
+        "bus_b": 4007,
+        "reactance": 0.0003,
+        "tmax_ab": 3450.0,
+        "tmax_ba": 3450.0,
+        "uid": 245
+      },
+      {
+        "name": "l4006_4007_2",
+        "bus_a": 4006,
+        "bus_b": 4007,
+        "reactance": 0.0003,
+        "tmax_ab": 3450.0,
+        "tmax_ba": 3450.0,
+        "uid": 246
+      },
+      {
+        "name": "l4006_4202",
+        "bus_a": 4006,
+        "bus_b": 4202,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 247
+      },
+      {
+        "name": "l4008_6401",
+        "bus_a": 4008,
+        "bus_b": 6401,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 248
+      },
+      {
+        "name": "l4009_4010",
+        "bus_a": 4009,
+        "bus_b": 4010,
+        "reactance": 0.00131,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 249
+      },
+      {
+        "name": "l4009_4010_2",
+        "bus_a": 4009,
+        "bus_b": 4010,
+        "reactance": 0.00116,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 250
+      },
+      {
+        "name": "l4009_4104",
+        "bus_a": 4009,
+        "bus_b": 4104,
+        "reactance": 0.02,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 251
+      },
+      {
+        "name": "l4092_4093",
+        "bus_a": 4092,
+        "bus_b": 4093,
+        "reactance": 0.00165,
+        "tmax_ab": 2400.0,
+        "tmax_ba": 2400.0,
+        "uid": 252
+      },
+      {
+        "name": "l4093_4094",
+        "bus_a": 4093,
+        "bus_b": 4094,
+        "reactance": -0.01263,
+        "tmax_ab": 2400.0,
+        "tmax_ba": 2400.0,
+        "uid": 253
+      },
+      {
+        "name": "l4095_4096",
+        "bus_a": 4095,
+        "bus_b": 4096,
+        "reactance": 0.00165,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 254
+      },
+      {
+        "name": "l4096_4097",
+        "bus_a": 4096,
+        "bus_b": 4097,
+        "reactance": -0.01263,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 255
+      },
+      {
+        "name": "l4101_4102",
+        "bus_a": 4101,
+        "bus_b": 4102,
+        "reactance": 0.02069,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 256
+      },
+      {
+        "name": "l4101_4102_2",
+        "bus_a": 4101,
+        "bus_b": 4102,
+        "reactance": 0.02069,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 257
+      },
+      {
+        "name": "l4101_4103",
+        "bus_a": 4101,
+        "bus_b": 4103,
+        "reactance": 0.074,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 258
+      },
+      {
+        "name": "l4101_4103_2",
+        "bus_a": 4101,
+        "bus_b": 4103,
+        "reactance": 0.02,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 259
+      },
+      {
+        "name": "l4101_4201",
+        "bus_a": 4101,
+        "bus_b": 4201,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 260
+      },
+      {
+        "name": "l4101_4201_2",
+        "bus_a": 4101,
+        "bus_b": 4201,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 261
+      },
+      {
+        "name": "l4102_4201",
+        "bus_a": 4102,
+        "bus_b": 4201,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 262
+      },
+      {
+        "name": "l4102_4201_2",
+        "bus_a": 4102,
+        "bus_b": 4201,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 263
+      },
+      {
+        "name": "l4102_4202",
+        "bus_a": 4102,
+        "bus_b": 4202,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 264
+      },
+      {
+        "name": "l4102_4202_2",
+        "bus_a": 4102,
+        "bus_b": 4202,
+        "reactance": 0.0082,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 265
+      },
+      {
+        "name": "l4102_6202",
+        "bus_a": 4102,
+        "bus_b": 6202,
+        "reactance": 0.02258,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 266
+      },
+      {
+        "name": "l4103_6202",
+        "bus_a": 4103,
+        "bus_b": 6202,
+        "reactance": 0.074,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 267
+      },
+      {
+        "name": "l4104_5004",
+        "bus_a": 4104,
+        "bus_b": 5004,
+        "reactance": 0.08,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 268
+      },
+      {
+        "name": "l4201_4202",
+        "bus_a": 4201,
+        "bus_b": 4202,
+        "reactance": 0.02408,
+        "tmax_ab": 3020.0,
+        "tmax_ba": 3020.0,
+        "uid": 269
+      },
+      {
+        "name": "l4201_5001",
+        "bus_a": 4201,
+        "bus_b": 5001,
+        "reactance": 0.02,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 270
+      },
+      {
+        "name": "l4202_4203",
+        "bus_a": 4202,
+        "bus_b": 4203,
+        "reactance": 0.00165,
+        "tmax_ab": 4969.0,
+        "tmax_ba": 4969.0,
+        "uid": 271
+      },
+      {
+        "name": "l4203_4204",
+        "bus_a": 4203,
+        "bus_b": 4204,
+        "reactance": 0.01266,
+        "tmax_ab": 2400.0,
+        "tmax_ba": 2400.0,
+        "uid": 272
+      },
+      {
+        "name": "l5001_5002",
+        "bus_a": 5001,
+        "bus_b": 5002,
+        "reactance": 0.007,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 273
+      },
+      {
+        "name": "l5003_5004",
+        "bus_a": 5003,
+        "bus_b": 5004,
+        "reactance": 0.08,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 274
+      },
+      {
+        "name": "l6102_6103",
+        "bus_a": 6102,
+        "bus_b": 6103,
+        "reactance": 0.002316,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 275
+      },
+      {
+        "name": "l6102_6301",
+        "bus_a": 6102,
+        "bus_b": 6301,
+        "reactance": 0.0046,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 276
+      },
+      {
+        "name": "l6102_6403",
+        "bus_a": 6102,
+        "bus_b": 6403,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 277
+      },
+      {
+        "name": "l6103_6301",
+        "bus_a": 6103,
+        "bus_b": 6301,
+        "reactance": 0.0046,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 278
+      },
+      {
+        "name": "l6103_6301_2",
+        "bus_a": 6103,
+        "bus_b": 6301,
+        "reactance": 0.0046,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 279
+      },
+      {
+        "name": "l6103_6501",
+        "bus_a": 6103,
+        "bus_b": 6501,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 280
+      },
+      {
+        "name": "l6103_6501_2",
+        "bus_a": 6103,
+        "bus_b": 6501,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 281
+      },
+      {
+        "name": "l6104_6204",
+        "bus_a": 6104,
+        "bus_b": 6204,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 282
+      },
+      {
+        "name": "l6104_6305",
+        "bus_a": 6104,
+        "bus_b": 6305,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 283
+      },
+      {
+        "name": "l6201_6202",
+        "bus_a": 6201,
+        "bus_b": 6202,
+        "reactance": 0.01405,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 284
+      },
+      {
+        "name": "l6203_6205",
+        "bus_a": 6203,
+        "bus_b": 6205,
+        "reactance": 0.074,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 285
+      },
+      {
+        "name": "l6203_6303",
+        "bus_a": 6203,
+        "bus_b": 6303,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 286
+      },
+      {
+        "name": "l6203_6303_2",
+        "bus_a": 6203,
+        "bus_b": 6303,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 287
+      },
+      {
+        "name": "l6203_6304",
+        "bus_a": 6203,
+        "bus_b": 6304,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 288
+      },
+      {
+        "name": "l6204_6205",
+        "bus_a": 6204,
+        "bus_b": 6205,
+        "reactance": 0.025,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 289
+      },
+      {
+        "name": "l6302_7001",
+        "bus_a": 6302,
+        "bus_b": 7001,
+        "reactance": 0.0046,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 290
+      },
+      {
+        "name": "l6303_6304",
+        "bus_a": 6303,
+        "bus_b": 6304,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 291
+      },
+      {
+        "name": "l6303_6305",
+        "bus_a": 6303,
+        "bus_b": 6305,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 292
+      },
+      {
+        "name": "l6303_6305_2",
+        "bus_a": 6303,
+        "bus_b": 6305,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 293
+      },
+      {
+        "name": "l6305_6510",
+        "bus_a": 6305,
+        "bus_b": 6510,
+        "reactance": 0.04825,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 294
+      },
+      {
+        "name": "l6305_6510_2",
+        "bus_a": 6305,
+        "bus_b": 6510,
+        "reactance": 0.04825,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 295
+      },
+      {
+        "name": "l6401_6403",
+        "bus_a": 6401,
+        "bus_b": 6403,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 296
+      },
+      {
+        "name": "l6401_6403_2",
+        "bus_a": 6401,
+        "bus_b": 6403,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 297
+      },
+      {
+        "name": "l6401_6404",
+        "bus_a": 6401,
+        "bus_b": 6404,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 298
+      },
+      {
+        "name": "l6403_6404",
+        "bus_a": 6403,
+        "bus_b": 6404,
+        "reactance": 0.0673,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 299
+      },
+      {
+        "name": "l6404_6507",
+        "bus_a": 6404,
+        "bus_b": 6507,
+        "reactance": 0.0965,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 300
+      },
+      {
+        "name": "l6501_6502",
+        "bus_a": 6501,
+        "bus_b": 6502,
+        "reactance": 0.00332,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 301
+      },
+      {
+        "name": "l6501_6504",
+        "bus_a": 6501,
+        "bus_b": 6504,
+        "reactance": 0.00238,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 302
+      },
+      {
+        "name": "l6501_6509",
+        "bus_a": 6501,
+        "bus_b": 6509,
+        "reactance": 0.0226,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 303
+      },
+      {
+        "name": "l6501_6509_2",
+        "bus_a": 6501,
+        "bus_b": 6509,
+        "reactance": 0.0226,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 304
+      },
+      {
+        "name": "l6502_6503",
+        "bus_a": 6502,
+        "bus_b": 6503,
+        "reactance": 0.0602,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 305
+      },
+      {
+        "name": "l6502_6503_2",
+        "bus_a": 6502,
+        "bus_b": 6503,
+        "reactance": 0.0537,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 306
+      },
+      {
+        "name": "l6502_6504",
+        "bus_a": 6502,
+        "bus_b": 6504,
+        "reactance": 0.00238,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 307
+      },
+      {
+        "name": "l6502_6504_2",
+        "bus_a": 6502,
+        "bus_b": 6504,
+        "reactance": 0.00225,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 308
+      },
+      {
+        "name": "l6502_6508",
+        "bus_a": 6502,
+        "bus_b": 6508,
+        "reactance": 0.0172,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 309
+      },
+      {
+        "name": "l6502_6509",
+        "bus_a": 6502,
+        "bus_b": 6509,
+        "reactance": 0.00106,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 310
+      },
+      {
+        "name": "l6502_6509_2",
+        "bus_a": 6502,
+        "bus_b": 6509,
+        "reactance": 0.00106,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 311
+      },
+      {
+        "name": "l6503_6504",
+        "bus_a": 6503,
+        "bus_b": 6504,
+        "reactance": 0.0349,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 312
+      },
+      {
+        "name": "l6503_6505",
+        "bus_a": 6503,
+        "bus_b": 6505,
+        "reactance": 0.0878,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 313
+      },
+      {
+        "name": "l6503_6507",
+        "bus_a": 6503,
+        "bus_b": 6507,
+        "reactance": 0.0374,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 314
+      },
+      {
+        "name": "l6503_6507_2",
+        "bus_a": 6503,
+        "bus_b": 6507,
+        "reactance": 0.0372,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 315
+      },
+      {
+        "name": "l6503_6508",
+        "bus_a": 6503,
+        "bus_b": 6508,
+        "reactance": 0.0392,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 316
+      },
+      {
+        "name": "l6504_6507",
+        "bus_a": 6504,
+        "bus_b": 6507,
+        "reactance": 0.034,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 317
+      },
+      {
+        "name": "l6504_6507_2",
+        "bus_a": 6504,
+        "bus_b": 6507,
+        "reactance": 0.0349,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 318
+      },
+      {
+        "name": "l6504_7002",
+        "bus_a": 6504,
+        "bus_b": 7002,
+        "reactance": 0.1369,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 319
+      },
+      {
+        "name": "l7001_7002",
+        "bus_a": 7001,
+        "bus_b": 7002,
+        "reactance": 0.0046,
+        "tmax_ab": 2000.0,
+        "tmax_ba": 2000.0,
+        "uid": 320
+      },
+      {
+        "name": "l8001_8002",
+        "bus_a": 8001,
+        "bus_b": 8002,
+        "reactance": 0.0111,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 321
+      },
+      {
+        "name": "l8003_8004",
+        "bus_a": 8003,
+        "bus_b": 8004,
+        "reactance": 0.13702,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 322
+      },
+      {
+        "name": "l8003_8005",
+        "bus_a": 8003,
+        "bus_b": 8005,
+        "reactance": 0.27403,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 323
+      },
+      {
+        "name": "l8003_8005_2",
+        "bus_a": 8003,
+        "bus_b": 8005,
+        "reactance": 0.27403,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 324
+      },
+      {
+        "name": "l8004_8005",
+        "bus_a": 8004,
+        "bus_b": 8005,
+        "reactance": 0.13702,
+        "tmax_ab": 747.0,
+        "tmax_ba": 747.0,
+        "uid": 325
+      },
+      {
+        "name": "l2405_2619",
+        "bus_a": 2405,
+        "bus_b": 2619,
+        "reactance": 0.00115,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 326
+      },
+      {
+        "name": "l3701_6402",
+        "bus_a": 3701,
+        "bus_b": 6402,
+        "reactance": 0.0299,
+        "tmax_ab": 250.0,
+        "tmax_ba": 250.0,
+        "uid": 327
+      },
+      {
+        "name": "l3701_6402_2",
+        "bus_a": 3701,
+        "bus_b": 6402,
+        "reactance": 0.0299,
+        "tmax_ab": 250.0,
+        "tmax_ba": 250.0,
+        "uid": 328
+      },
+      {
+        "name": "l6505_6506",
+        "bus_a": 6505,
+        "bus_b": 6506,
+        "reactance": 0.0195,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 329
+      },
+      {
+        "name": "t6103_6104",
+        "bus_a": 6103,
+        "bus_b": 6104,
+        "reactance": 0.0181,
+        "type": "transformer",
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "tap_ratio": 1.00345,
+        "uid": 330
+      },
+      {
+        "name": "t6302_6304",
+        "bus_a": 6302,
+        "bus_b": 6304,
+        "reactance": 0.0181,
+        "type": "transformer",
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "tap_ratio": 1.00286,
+        "uid": 331
+      },
+      {
+        "name": "z1001_1002",
+        "bus_a": 1001,
+        "bus_b": 1002,
+        "reactance": 0.011,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 332
+      },
+      {
+        "name": "z1001_1002_2",
+        "bus_a": 1001,
+        "bus_b": 1002,
+        "reactance": 0.011,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 333
+      },
+      {
+        "name": "z1002_1003",
+        "bus_a": 1002,
+        "bus_b": 1003,
+        "reactance": 0.0138,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 334
+      },
+      {
+        "name": "z1002_1003_2",
+        "bus_a": 1002,
+        "bus_b": 1003,
+        "reactance": 0.0139,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 335
+      },
+      {
+        "name": "z1002_1032",
+        "bus_a": 1002,
+        "bus_b": 1032,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 336
+      },
+      {
+        "name": "z1004_1034",
+        "bus_a": 1004,
+        "bus_b": 1034,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 337
+      },
+      {
+        "name": "z1101_1102",
+        "bus_a": 1101,
+        "bus_b": 1102,
+        "reactance": 0.0146,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 338
+      },
+      {
+        "name": "z1101_1102_2",
+        "bus_a": 1101,
+        "bus_b": 1102,
+        "reactance": 0.0146,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 339
+      },
+      {
+        "name": "z1101_1131",
+        "bus_a": 1101,
+        "bus_b": 1131,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 340
+      },
+      {
+        "name": "z1202_1232",
+        "bus_a": 1202,
+        "bus_b": 1232,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 341
+      },
+      {
+        "name": "z1301_1331",
+        "bus_a": 1301,
+        "bus_b": 1331,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 342
+      },
+      {
+        "name": "z1302_1303",
+        "bus_a": 1302,
+        "bus_b": 1303,
+        "reactance": 0.0072,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 343
+      },
+      {
+        "name": "z1303_1333",
+        "bus_a": 1303,
+        "bus_b": 1333,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 344
+      },
+      {
+        "name": "z1401_1403",
+        "bus_a": 1401,
+        "bus_b": 1403,
+        "reactance": 0.0138,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 345
+      },
+      {
+        "name": "z1401_1431",
+        "bus_a": 1401,
+        "bus_b": 1431,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 346
+      },
+      {
+        "name": "z2000_2030",
+        "bus_a": 2000,
+        "bus_b": 2030,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 347
+      },
+      {
+        "name": "z2100_2130",
+        "bus_a": 2100,
+        "bus_b": 2130,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 348
+      },
+      {
+        "name": "z2100_2400",
+        "bus_a": 2100,
+        "bus_b": 2400,
+        "reactance": 0.0138,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 349
+      },
+      {
+        "name": "z2201_2202",
+        "bus_a": 2201,
+        "bus_b": 2202,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 350
+      },
+      {
+        "name": "z2201_2202_2",
+        "bus_a": 2201,
+        "bus_b": 2202,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 351
+      },
+      {
+        "name": "z2203_2233",
+        "bus_a": 2203,
+        "bus_b": 2233,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 352
+      },
+      {
+        "name": "z2301_2302",
+        "bus_a": 2301,
+        "bus_b": 2302,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 353
+      },
+      {
+        "name": "z2301_2302_2",
+        "bus_a": 2301,
+        "bus_b": 2302,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 354
+      },
+      {
+        "name": "z2302_2332",
+        "bus_a": 2302,
+        "bus_b": 2332,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 355
+      },
+      {
+        "name": "z2401_2431",
+        "bus_a": 2401,
+        "bus_b": 2431,
+        "reactance": 0.0001,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 356
+      },
+      {
+        "name": "z2402_2409",
+        "bus_a": 2402,
+        "bus_b": 2409,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 357
+      },
+      {
+        "name": "z2404_2411",
+        "bus_a": 2404,
+        "bus_b": 2411,
+        "reactance": 0.01149,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 358
+      },
+      {
+        "name": "z2404_2411_2",
+        "bus_a": 2404,
+        "bus_b": 2411,
+        "reactance": 0.01149,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 359
+      },
+      {
+        "name": "z2404_2411_3",
+        "bus_a": 2404,
+        "bus_b": 2411,
+        "reactance": 0.01149,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 360
+      },
+      {
+        "name": "z2408_2438",
+        "bus_a": 2408,
+        "bus_b": 2438,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 361
+      },
+      {
+        "name": "z2409_2439",
+        "bus_a": 2409,
+        "bus_b": 2439,
+        "reactance": 0.0001,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 362
+      },
+      {
+        "name": "z2411_2434",
+        "bus_a": 2411,
+        "bus_b": 2434,
+        "reactance": 0.0001,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 363
+      },
+      {
+        "name": "z2501_2502",
+        "bus_a": 2501,
+        "bus_b": 2502,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 364
+      },
+      {
+        "name": "z2501_2502_2",
+        "bus_a": 2501,
+        "bus_b": 2502,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 365
+      },
+      {
+        "name": "z2501_2502_3",
+        "bus_a": 2501,
+        "bus_b": 2502,
+        "reactance": 0.005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 366
+      },
+      {
+        "name": "z2503_2533",
+        "bus_a": 2503,
+        "bus_b": 2533,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 367
+      },
+      {
+        "name": "z2601_2612",
+        "bus_a": 2601,
+        "bus_b": 2612,
+        "reactance": 0.01386,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 368
+      },
+      {
+        "name": "z2602_2615",
+        "bus_a": 2602,
+        "bus_b": 2615,
+        "reactance": 0.01386,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 369
+      },
+      {
+        "name": "z2602_2615_2",
+        "bus_a": 2602,
+        "bus_b": 2615,
+        "reactance": 0.01386,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 370
+      },
+      {
+        "name": "z2603_2607",
+        "bus_a": 2603,
+        "bus_b": 2607,
+        "reactance": 0.02338,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 371
+      },
+      {
+        "name": "z2604_2634",
+        "bus_a": 2604,
+        "bus_b": 2634,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 372
+      },
+      {
+        "name": "z2605_2621",
+        "bus_a": 2605,
+        "bus_b": 2621,
+        "reactance": 0.01491,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 373
+      },
+      {
+        "name": "z2606_2621",
+        "bus_a": 2606,
+        "bus_b": 2621,
+        "reactance": 0.01491,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 374
+      },
+      {
+        "name": "z2608_2638",
+        "bus_a": 2608,
+        "bus_b": 2638,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 375
+      },
+      {
+        "name": "z2610_2630",
+        "bus_a": 2610,
+        "bus_b": 2630,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 376
+      },
+      {
+        "name": "z2611_2631",
+        "bus_a": 2611,
+        "bus_b": 2631,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 377
+      },
+      {
+        "name": "z2612_2637",
+        "bus_a": 2612,
+        "bus_b": 2637,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 378
+      },
+      {
+        "name": "z2614_2621",
+        "bus_a": 2614,
+        "bus_b": 2621,
+        "reactance": 0.0133,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 379
+      },
+      {
+        "name": "z2614_2621_2",
+        "bus_a": 2614,
+        "bus_b": 2621,
+        "reactance": 0.0134,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 380
+      },
+      {
+        "name": "z3102_3104",
+        "bus_a": 3102,
+        "bus_b": 3104,
+        "reactance": 0.0299,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 381
+      },
+      {
+        "name": "z3103_3133",
+        "bus_a": 3103,
+        "bus_b": 3133,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 382
+      },
+      {
+        "name": "z3105_3135",
+        "bus_a": 3105,
+        "bus_b": 3135,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 383
+      },
+      {
+        "name": "z3204_3234",
+        "bus_a": 3204,
+        "bus_b": 3234,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 384
+      },
+      {
+        "name": "z3301_3303",
+        "bus_a": 3301,
+        "bus_b": 3303,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 385
+      },
+      {
+        "name": "z3301_3303_2",
+        "bus_a": 3301,
+        "bus_b": 3303,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 386
+      },
+      {
+        "name": "z3301_3303_3",
+        "bus_a": 3301,
+        "bus_b": 3303,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 387
+      },
+      {
+        "name": "z3303_3333",
+        "bus_a": 3303,
+        "bus_b": 3333,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 388
+      },
+      {
+        "name": "z3402_3432",
+        "bus_a": 3402,
+        "bus_b": 3432,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 389
+      },
+      {
+        "name": "z3403_3433",
+        "bus_a": 3403,
+        "bus_b": 3433,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 390
+      },
+      {
+        "name": "z3501_3531",
+        "bus_a": 3501,
+        "bus_b": 3531,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 391
+      },
+      {
+        "name": "z3601_3631",
+        "bus_a": 3601,
+        "bus_b": 3631,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 392
+      },
+      {
+        "name": "z3701_3731",
+        "bus_a": 3701,
+        "bus_b": 3731,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 393
+      },
+      {
+        "name": "z3801_3831",
+        "bus_a": 3801,
+        "bus_b": 3831,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 394
+      },
+      {
+        "name": "z3802_3804",
+        "bus_a": 3802,
+        "bus_b": 3804,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 395
+      },
+      {
+        "name": "z3803_3805",
+        "bus_a": 3803,
+        "bus_b": 3805,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 396
+      },
+      {
+        "name": "z3803_3805_2",
+        "bus_a": 3803,
+        "bus_b": 3805,
+        "reactance": 0.0119,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 397
+      },
+      {
+        "name": "z3805_3835",
+        "bus_a": 3805,
+        "bus_b": 3835,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 398
+      },
+      {
+        "name": "z3806_3836",
+        "bus_a": 3806,
+        "bus_b": 3836,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 399
+      },
+      {
+        "name": "z3901_3917",
+        "bus_a": 3901,
+        "bus_b": 3917,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 400
+      },
+      {
+        "name": "z3902_3918",
+        "bus_a": 3902,
+        "bus_b": 3918,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 401
+      },
+      {
+        "name": "z3902_3932",
+        "bus_a": 3902,
+        "bus_b": 3932,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 402
+      },
+      {
+        "name": "z3903_3923",
+        "bus_a": 3903,
+        "bus_b": 3923,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 403
+      },
+      {
+        "name": "z3904_3924",
+        "bus_a": 3904,
+        "bus_b": 3924,
+        "reactance": 0.0125,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 404
+      },
+      {
+        "name": "z3905_3922",
+        "bus_a": 3905,
+        "bus_b": 3922,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 405
+      },
+      {
+        "name": "z3906_3921",
+        "bus_a": 3906,
+        "bus_b": 3921,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 406
+      },
+      {
+        "name": "z3911_3925",
+        "bus_a": 3911,
+        "bus_b": 3925,
+        "reactance": 0.0299,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 407
+      },
+      {
+        "name": "z3920_3926",
+        "bus_a": 3920,
+        "bus_b": 3926,
+        "reactance": 0.0299,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 408
+      },
+      {
+        "name": "z3920_3926_2",
+        "bus_a": 3920,
+        "bus_b": 3926,
+        "reactance": 0.0299,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 409
+      },
+      {
+        "name": "z3921_3931",
+        "bus_a": 3921,
+        "bus_b": 3931,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 410
+      },
+      {
+        "name": "z3923_3933",
+        "bus_a": 3923,
+        "bus_b": 3933,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 411
+      },
+      {
+        "name": "z4001_4008",
+        "bus_a": 4001,
+        "bus_b": 4008,
+        "reactance": 0.0072,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 412
+      },
+      {
+        "name": "z4001_4031",
+        "bus_a": 4001,
+        "bus_b": 4031,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 413
+      },
+      {
+        "name": "z4005_4035",
+        "bus_a": 4005,
+        "bus_b": 4035,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 414
+      },
+      {
+        "name": "z4006_4009",
+        "bus_a": 4006,
+        "bus_b": 4009,
+        "reactance": 0.01181,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 415
+      },
+      {
+        "name": "z4006_4009_2",
+        "bus_a": 4006,
+        "bus_b": 4009,
+        "reactance": 0.00735,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 416
+      },
+      {
+        "name": "z4007_4010",
+        "bus_a": 4007,
+        "bus_b": 4010,
+        "reactance": 0.00221,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 417
+      },
+      {
+        "name": "z4009_4039",
+        "bus_a": 4009,
+        "bus_b": 4039,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 418
+      },
+      {
+        "name": "z4101_4131",
+        "bus_a": 4101,
+        "bus_b": 4131,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 419
+      },
+      {
+        "name": "z4102_4132",
+        "bus_a": 4102,
+        "bus_b": 4132,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 420
+      },
+      {
+        "name": "z4103_4104",
+        "bus_a": 4103,
+        "bus_b": 4104,
+        "reactance": 0.01,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 421
+      },
+      {
+        "name": "z4201_4231",
+        "bus_a": 4201,
+        "bus_b": 4231,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 422
+      },
+      {
+        "name": "z4202_4232",
+        "bus_a": 4202,
+        "bus_b": 4232,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 423
+      },
+      {
+        "name": "z5001_5031",
+        "bus_a": 5001,
+        "bus_b": 5031,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 424
+      },
+      {
+        "name": "z5002_5003",
+        "bus_a": 5002,
+        "bus_b": 5003,
+        "reactance": 0.01,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 425
+      },
+      {
+        "name": "z5002_5032",
+        "bus_a": 5002,
+        "bus_b": 5032,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 426
+      },
+      {
+        "name": "z6101_6102",
+        "bus_a": 6101,
+        "bus_b": 6102,
+        "reactance": 0.0072,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 427
+      },
+      {
+        "name": "z6102_6132",
+        "bus_a": 6102,
+        "bus_b": 6132,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 428
+      },
+      {
+        "name": "z6201_6203",
+        "bus_a": 6201,
+        "bus_b": 6203,
+        "reactance": 0.0181,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 429
+      },
+      {
+        "name": "z6201_6231",
+        "bus_a": 6201,
+        "bus_b": 6231,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 430
+      },
+      {
+        "name": "z6202_6204",
+        "bus_a": 6202,
+        "bus_b": 6204,
+        "reactance": 0.0181,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 431
+      },
+      {
+        "name": "z6205_6235",
+        "bus_a": 6205,
+        "bus_b": 6235,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 432
+      },
+      {
+        "name": "z6301_6303",
+        "bus_a": 6301,
+        "bus_b": 6303,
+        "reactance": 0.0181,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 433
+      },
+      {
+        "name": "z6303_6333",
+        "bus_a": 6303,
+        "bus_b": 6333,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 434
+      },
+      {
+        "name": "z6305_6335",
+        "bus_a": 6305,
+        "bus_b": 6335,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 435
+      },
+      {
+        "name": "z6401_6402",
+        "bus_a": 6401,
+        "bus_b": 6402,
+        "reactance": 0.0299,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 436
+      },
+      {
+        "name": "z6401_6402_2",
+        "bus_a": 6401,
+        "bus_b": 6402,
+        "reactance": 0.0299,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 437
+      },
+      {
+        "name": "z6403_6433",
+        "bus_a": 6403,
+        "bus_b": 6433,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 438
+      },
+      {
+        "name": "z6501_6510",
+        "bus_a": 6501,
+        "bus_b": 6510,
+        "reactance": 0.0181,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 439
+      },
+      {
+        "name": "z6501_6510_2",
+        "bus_a": 6501,
+        "bus_b": 6510,
+        "reactance": 0.0181,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 440
+      },
+      {
+        "name": "z6503_6533",
+        "bus_a": 6503,
+        "bus_b": 6533,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 441
+      },
+      {
+        "name": "z7001_7031",
+        "bus_a": 7001,
+        "bus_b": 7031,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 442
+      },
+      {
+        "name": "z7002_7032",
+        "bus_a": 7002,
+        "bus_b": 7032,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 443
+      },
+      {
+        "name": "z8001_8003",
+        "bus_a": 8001,
+        "bus_b": 8003,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 444
+      },
+      {
+        "name": "z8002_8005",
+        "bus_a": 8002,
+        "bus_b": 8005,
+        "reactance": 0.0174,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 445
+      },
+      {
+        "name": "z8003_8033",
+        "bus_a": 8003,
+        "bus_b": 8033,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 446
+      },
+      {
+        "name": "z8004_8034",
+        "bus_a": 8004,
+        "bus_b": 8034,
+        "reactance": 0.0005,
+        "tmax_ab": 9999,
+        "tmax_ba": 9999,
+        "uid": 447
+      }
+    ]
+  }
+}

@@ -6,7 +6,7 @@
 
 Cases of the Australian National Electricity Market (NEM) built from the
 **2026 Integrated System Plan (ISP)** PLEXOS model published by the
-**Australian Energy Market Operator (AEMO)**.
+**[Australian Energy Market Operator (AEMO)](https://www.aemo.com.au)**.
 
 | Application | Folder | Source | Converter |
 |---|---|---|---|
@@ -55,3 +55,7 @@ enter).  Each one solves in a few seconds with HiGHS.
   [`../THIRD_PARTY_DATA.md`](../THIRD_PARTY_DATA.md).
 * Converter, gtopt revision and file hashes:
   [`catalog.json`](../catalog.json).
+
+<sub>**Terms.**
+**PLEXOS**, **PSR SDDP / NCP**, **PSS®E**, **MATPOWER**: the commercial or open tools whose models the cases were converted from.
+**ISP**: AEMO's Integrated System Plan.</sub>

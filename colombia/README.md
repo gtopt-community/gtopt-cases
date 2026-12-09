@@ -33,3 +33,6 @@ The UPME states no licence or reuse terms for its SDDP databases.  Only
 the derived gtopt case inputs are published here, with attribution, and
 will be removed on request of the rights holder.  No PSR SDDP results
 are redistributed.
+
+<sub>**Terms.**
+**SDDP**: Stochastic Dual Dynamic Programming, the method that plans the use of reservoirs over months or years under uncertain inflows and computes the value of water.</sub>

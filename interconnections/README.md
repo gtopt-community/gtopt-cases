@@ -12,8 +12,8 @@ terms) plus the link parameters below, whose public basis is stated.
 
 | Pair | Folder | Systems (data from) | Status |
 |---|---|---|---|
-| Chile – Peru | [chile_peru/](chile_peru/README.md) | SEN (CEN PLP) + SEIN (COES SDDP) | inputs published (S0, HVDC 1500 MW); B2B 200 MW and HVDC 1000 MW planned, not yet built |
-| Chile – Bolivia | [chile_bolivia/](chile_bolivia/README.md) | SEN (CEN PLP) + SIN (CNDC public statistics) | inputs published (S0, A2 150 MW) |
+| <img src="https://flagcdn.com/w40/cl.png" width="20" align="absmiddle" alt="🇨🇱"> <img src="https://flagcdn.com/w40/pe.png" width="20" align="absmiddle" alt="🇵🇪"> Chile – Peru | [chile_peru/](chile_peru/README.md) | SEN (CEN PLP) + SEIN (COES SDDP) | inputs published (S0, HVDC 1500 MW); B2B 200 MW and HVDC 1000 MW planned, not yet built |
+| <img src="https://flagcdn.com/w40/cl.png" width="20" align="absmiddle" alt="🇨🇱"> <img src="https://flagcdn.com/w40/bo.png" width="20" align="absmiddle" alt="🇧🇴"> Chile – Bolivia | [chile_bolivia/](chile_bolivia/README.md) | SEN (CEN PLP) + SIN (CNDC public statistics) | inputs published (S0, A2 150 MW) |
 
 The single-system parts are already here:
 [`chile/medium_long_term/`](../chile/medium_long_term/README.md),
@@ -37,3 +37,8 @@ reactance and Kirchhoff); Peru runs at 60 Hz, so a Chile–Peru link is DC
 (no reactance, a controllable flow).  The link capacity is a scenario
 parameter of every interconnection case: the published studies give a
 size class, not a decided project.  No link costs are given here.
+
+<sub>**Terms.**
+**SDDP**: Stochastic Dual Dynamic Programming, the method that plans the use of reservoirs over months or years under uncertain inflows and computes the value of water.
+**HVDC**: high-voltage direct current.
+**PLP**: the CEN's long-term hydrothermal programme.</sub>

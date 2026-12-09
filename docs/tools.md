@@ -14,6 +14,8 @@ pip install -e <gtopt checkout>/scripts      # plexos2gtopt, plp2gtopt, ...
 | `tools/get_case.py plp <date>` | CEN PLP bundle in force on a date: download, compress into `source/`, convert with `plp2gtopt` |
 | `tools/get_case.py rebuild <case>` | reconvert a catalogued case from its `source/` (`--out` to write elsewhere) |
 | `tools/get_case.py fetch <case>` | case whose data are not kept here (`"redistributed": false`, e.g. `sem_2025w03`, `pcp_2024-09-01`): download the archives from the publisher into `$GTOPT_CASES_CACHE`, check their sha256, extract the members it uses and convert (`--out` to write elsewhere); on a PCP day with its bundle in `source/` (e.g. `pcp_2026-05-10`), check its sha256 and run `pcp`.  Prints the gtopt command to run the case |
+| `tools/stage_make_case.py <recipe>` | called by `rebuild` for the RTS-GMLC and MATPOWER builders of a gtopt checkout (`cases/ac_check_rts_gmlc`, `cases/sced_rts_gmlc`, `cases/ac_check_matpower`): stages the `source/` files under the names those builders expect and runs them |
+| `tools/build_wecc240.py {opf,week}` | called by `rebuild` for the WECC 240-bus cases: reads the PYPOWER case as data (Python `ast`, never executed), writes a MATPOWER file and runs `pp2gtopt` (with `--profiles` for the week) |
 
 `get_case.py` uses the Python standard library only and calls the gtopt
 console scripts `cen2gtopt-pcp-archive`, `plexos2gtopt`, `plp2gtopt`,

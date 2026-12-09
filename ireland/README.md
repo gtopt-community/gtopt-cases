@@ -6,7 +6,8 @@
 
 Cases of the all-island Single Electricity Market (Ireland and Northern
 Ireland) built from the public **SEM PLEXOS Forecast Model 2024-2032**
-published by the **SEM Committee** (CRU and Utility Regulator).
+published by the **[SEM Committee](https://www.semcommittee.com)** (CRU and Utility Regulator).
+The system is operated by [EirGrid](https://www.eirgrid.ie) and SONI.
 
 ## The system
 
@@ -76,3 +77,8 @@ the SEM Committee site, checks their sha256 and converts them locally
   [`../THIRD_PARTY_DATA.md`](../THIRD_PARTY_DATA.md).
 * Archive URLs, sha256, converter flags and gtopt revision:
   [`catalog.json`](../catalog.json).
+
+<sub>**Terms.**
+**UC**: unit commitment, deciding which plants are on in each hour, with start-up costs, minimum output and minimum up/down times (a mixed-integer problem).
+**HVDC**: high-voltage direct current.
+**PLEXOS**, **PSR SDDP / NCP**, **PSS®E**, **MATPOWER**: the commercial or open tools whose models the cases were converted from.</sub>

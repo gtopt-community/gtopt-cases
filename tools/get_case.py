@@ -62,6 +62,7 @@ DROP = {
     "logs",
     "plexos2gtopt_state.json",
     "plp2gtopt_state.json",
+    "pp2gtopt_state.json",
     "gtopt_case.cred.json",
     "boundary_cuts.csv.manifest.json",
     "SHA256SUMS",
@@ -177,7 +178,9 @@ def postprocess(
             continue
         copy = shutil.copytree if item.is_dir() else shutil.copy2
         copy(item, dest / item.name)
-    (dest / name).write_text(
+    # ``<case>.json.zst`` in catalog.json: written plain, compressed below
+    plain = name[: -len(".zst")] if name.endswith(".zst") else name
+    (dest / plain).write_text(
         json.dumps(case, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
     for prm in (dest / "solvers").glob("*"):
@@ -189,6 +192,8 @@ def postprocess(
         new = re.sub(r'"/(?:home|tmp)/[^"]*/([^"/]+)"', r'"\1"', text)
         if new != text:
             rep.write_text(new, encoding="utf-8")
+    if plain != name:  # large case JSON kept as .json.zst (zstd -19)
+        run("zstd", "-q", "-19", "--rm", "-f", "-o", dest / name, dest / plain)
     return dest / name
 
 
@@ -324,14 +329,18 @@ def convert(entry: dict[str, Any], args: argparse.Namespace) -> Path:
             subst = {
                 "input": str(inp),
                 "out_dir": str(raw),
-                "out_json": str(raw / case_json.name),
+                # converters write plain JSON; postprocess compresses it
+                "out_json": str(raw / case_json.name.removesuffix(".zst")),
                 "gtopt_src": os.environ.get("GTOPT_SRC", "<set GTOPT_SRC>"),
+                "repo": str(REPO),
+                "python": sys.executable,
             }
             argv = [a.format(**subst) for a in conv["argv"]]
             if any("<set GTOPT_SRC>" in a for a in argv):
                 sys.exit("set GTOPT_SRC to a gtopt checkout (see the case README)")
             run(*argv, *getattr(args, "extra", []), cwd=Path(tmp))
-            sub = raw / case_json.stem  # time series next to the JSON instead
+            # time series next to the JSON instead
+            sub = raw / Path(case_json.name.removesuffix(".zst")).stem
             if conv.get("flatten") and sub.is_dir():
                 for item in sub.iterdir():
                     shutil.move(item, raw / item.name)

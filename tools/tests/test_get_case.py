@@ -13,6 +13,9 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import lzma
+import shutil
+import subprocess
 from pathlib import Path
 from typing import Any
 
@@ -175,3 +178,43 @@ def test_real_catalog_entries_classify(monkeypatch: pytest.MonkeyPatch) -> None:
                 assert len(f["sha256"]) == 64
         gc.fetch_files(entry)
     assert all(len(s) == 64 for s in calls)
+
+
+@pytest.mark.skipif(shutil.which("zstd") is None, reason="needs the zstd command")
+def test_postprocess_json_zst(tmp_path: Path) -> None:
+    """A case_json named ``*.json.zst`` is written zstd-compressed, no plain copy."""
+    mod = load_get_case()
+    raw, dest = tmp_path / "raw", tmp_path / "case"
+    raw.mkdir()
+    (raw / "big.json").write_text(json.dumps({"system": {"name": "big"}}))
+    out = mod.postprocess(raw, dest, "big.json.zst", None, [])
+    assert out == dest / "big.json.zst"
+    assert not (dest / "big.json").exists()
+    plain = subprocess.run(
+        ["zstd", "-dc", str(out)], check=True, capture_output=True
+    ).stdout
+    assert json.loads(plain) == {"system": {"name": "big"}}
+
+
+def test_stage_make_case_stages_rts_and_matpower(tmp_path: Path) -> None:
+    """stage_make_case fills the builder cache from source/ (.zst / .xz /
+    plain) and writes the unused RTS tables empty."""
+    spec = importlib.util.spec_from_file_location(
+        "stage_make_case", TOOLS / "stage_make_case.py"
+    )
+    assert spec is not None and spec.loader is not None
+    smc = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(smc)
+    src = tmp_path / "source"
+    load = src / smc.RTS_FILES["load.csv"]
+    load.parent.mkdir(parents=True)
+    load.write_text("Year,Month,Day,Period,1\n")
+    (src / "case_X.m.xz").write_bytes(lzma.compress(b"mpc"))
+    cache = tmp_path / "cache"
+    smc.stage_rts(src, cache, smc.RTS_FILES, only={"load.csv"})
+    assert (cache / "load.csv").read_text().startswith("Year")
+    assert (cache / "bus.csv").read_text() == ""
+    assert smc.stage_file(src, "case_X.m", tmp_path / "case_X.m")
+    assert (tmp_path / "case_X.m").read_bytes() == b"mpc"
+    with pytest.raises(SystemExit, match="not found"):
+        smc.stage_file(src, "missing.csv", tmp_path / "m.csv")

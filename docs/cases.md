@@ -222,13 +222,13 @@ See [chile/transmission_planning/plp_pet27/README.md](../chile/transmission_plan
 Chile's second system: the Aysén medium-size system rebuilt from public
 SEC, CNE and Ministerio de Energía data with `gridrecon2gtopt`.  The
 backbone runs in DC, every medium-voltage feeder in LinDistFlow, and a
-Newton AC power flow checks the dispatch.  The case ships with gtopt
-1.3.0 (`cases/aysen_sea`); three files give the same system under three
+Newton AC power flow checks the dispatch.  It needs gtopt
+1.3.0 or later; three files give the same system under three
 network models.
 
 | Case | Source | Case | Buses | LP rows | Resources |
 |---|---|---|---:|---:|---|
-| [aysen_sea](../chile/distribution/README.md) (mixed) | SEC transformer layer, CNE Sistemas Medianos, Energía Abierta, OSM | 2024, 22 representative blocks | 2,891 | about 950,000 | medium |
+| [aysen_sea](../chile/distribution/aysen_sea/README.md) (mixed) | SEC transformer layer, CNE Sistemas Medianos, Energía Abierta, OSM | 2024, 22 representative blocks | 2,891 | about 950,000 | medium |
 | aysen_sea `ldf` (all LinDistFlow) | same | same | 2,891 | about 950,000 | medium |
 | aysen_sea `dc_equiv` (DC, feeder equivalents) | same | same | 23 | small | small |
 
@@ -326,6 +326,16 @@ sources are kept with their case, the others are recipes that
 | [usa/pglib_opf_case5_pjm](../usa/dc_opf/pglib_opf_case5_pjm) | dc_opf | 5 | 1 | 7 | source + case |
 | [ieee/pglib_opf_case73_ieee_rts](../benchmarks/ieee/pglib_opf_case73_ieee_rts) | dc_opf | 73 | 1 | 121 | source + case |
 | [usa/nrel118_2024w01](../usa/production_cost/nrel118_2024w01) | production_cost | 118 | 168 | 54,096 | recipe only |
+| [usa/activsg2000](../usa/dc_opf/activsg2000) | dc_opf | 2,000 | 1 | 5,206 | source + case |
+| [usa/activsg10k](../usa/dc_opf/activsg10k) | dc_opf | 10,000 | 1 | 22,706 | source + case |
+| [usa/wecc240_2018](../usa/dc_opf/wecc240_2018) | dc_opf | 243 | 1 | 690 | source + case |
+| [usa/wecc240_2018w30](../usa/production_cost/wecc240_2018w30) | production_cost | 243 | 168 | 16,560 | source + case |
+| [usa/wecc179](../usa/dc_opf/wecc179) | dc_opf | 179 | 1 | 442 | recipe only |
+| [usa/rts_gmlc_w01](../usa/production_cost/rts_gmlc_w01) | production_cost | 73 | 168 | 112,392 | source + case |
+| [usa/rts_gmlc_uc_d195](../usa/unit_commitment/rts_gmlc_uc_d195) | unit_commitment | 73 | 24 | 8,975 | source + case |
+| [usa/pjm2017_example1_fixed](../usa/unit_commitment/pjm2017_example1_fixed) | unit_commitment | 3 | 1 | 157 | recipe only |
+| [usa/pjm2017_example1_fast_start](../usa/unit_commitment/pjm2017_example1_fast_start) | unit_commitment | 3 | 1 | 157 | recipe only |
+| [ieee/ieee24_tep_corridors](../benchmarks/ieee/ieee24_tep_corridors) | transmission_planning | 24 | 1 | 56 | recipe only |
 | [papers/morales_espana_2019_cuc/ieee118](../benchmarks/papers/morales_espana_2019_cuc/ieee118) | unit_commitment | 118 | 24 | — | recipe only |
 | [papers/morales_espana_2019_cuc/ieee39](../benchmarks/papers/morales_espana_2019_cuc/ieee39) | unit_commitment | 30 | 24 | — | recipe only |
 | [papers/munoz_delgado_2021_itdep/itdep36](../benchmarks/papers/munoz_delgado_2021_itdep/itdep36) | expansion | 36 | 420 | 187,530 | source + case |

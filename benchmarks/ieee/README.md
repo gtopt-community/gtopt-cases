@@ -24,6 +24,7 @@ for each file.  The Polish system `case3375wp` is in
 | [pglib_opf_case57_ieee](../../usa/dc_opf/pglib_opf_case57_ieee/README.md) (**moved to** `usa/dc_opf/pglib_opf_case57_ieee`) | IEEE 57-bus test case (PGLib-OPF v23.07) | 57 buses | dc_opf | source + case |
 | [pglib_opf_case5_pjm](../../usa/dc_opf/pglib_opf_case5_pjm/README.md) (**moved to** `usa/dc_opf/pglib_opf_case5_pjm`) | PJM 5-bus system (PGLib-OPF v23.07) | 5 buses | dc_opf | source + case |
 | [pglib_opf_case73_ieee_rts](pglib_opf_case73_ieee_rts/README.md) | IEEE Reliability Test System 1996 (73 buses, three areas) (PGLib-OPF v23.07) | 73 buses | dc_opf | source + case |
+| [ieee24_tep_corridors](ieee24_tep_corridors/README.md) | IEEE RTS-79 transmission expansion with seven new corridors (gtopt hand-built case, MIP) | 24 buses, 45 lines | transmission_planning | recipe only |
 
 Cases that represent a US region or real (historical) system moved to the
 [USA section](../../usa/README.md) (December 2026); their rows point there.

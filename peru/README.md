@@ -31,3 +31,6 @@ All input data are derived from public COES publications.  The COES keeps
 the rights on the original data; check its terms of use before
 redistributing them, and cite the COES as the source.  Only model inputs
 are published here; PSR results are not redistributed.
+
+<sub>**Terms.**
+**SDDP**: Stochastic Dual Dynamic Programming, the method that plans the use of reservoirs over months or years under uncertain inflows and computes the value of water.</sub>

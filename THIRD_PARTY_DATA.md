@@ -48,6 +48,12 @@ rewrite the git history and ask GitHub Support to purge cached views; see
 | COES — MRFO 2026-2029 Anexo D (via `coes_mrfo_2026-2029`) + COES *Evaluación Anual* 2016-2025 (31-December useful volumes) | `peru/medium_long_term/coes_mrfo_interconnect_base` | COES, Peru | As above | gtopt case only (sources = `coes_mrfo_2026-2029/source`) |
 | MATPOWER `case3375wp` (Polish system, winter 2007-08 evening peak) | `poland/dc_opf/case3375wp` | Roman Korab, Silesian University of Technology; distributed by MATPOWER (PSERC / R. D. Zimmerman, C. E. Murillo-Sánchez) | **No explicit licence**: MATPOWER's BSD-3-Clause licence explicitly does **not** cover its case files; distributed with MATPOWER *"with the permission of Roman Korab"*; MATPOWER asks users of its data files to cite the MATPOWER paper | `.m` file unchanged (xz) + gtopt case |
 | PGLib-OPF v23.07 (IEEE PES Power Grid Library) | `benchmarks/ieee/pglib_opf_*` (RTS-79, RTS-96, IEEE 300) and `usa/dc_opf/pglib_opf_*` (IEEE 14, 30, 57, 118, New England 39, PJM 5-bus) | Authors named in each file: R. D. Christie, University of Washington (IEEE 14, 30, 57, 118, 300); IEEE (RTS-79, RTS-96, New England 39, PJM 5-bus); distributed by PGLib-OPF | **CC BY 4.0** (data licence of PGLib-OPF, repeated in each file header) | `.m` files unchanged (xz) + gtopt cases |
+| Aysén medium-size system reconstruction (gtopt `cases/aysen_sea`) | `chile/distribution/aysen_sea` | The gtopt authors, from public data of the SEC, CNE, Ministerio de Energía / SMA and OpenStreetMap (© OpenStreetMap contributors) | **ODbL 1.0** for the case (feeder routes derived from OpenStreetMap); the Chilean public data are used with attribution | gridrecon2gtopt config and derived inputs + gtopt cases (three variants); no solver outputs |
+| Texas A&M ACTIVSg synthetic grids (`case_ACTIVSg2000`, `case_ACTIVSg10k`, MATPOWER 8.1) | `usa/dc_opf/activsg2000`, `usa/dc_opf/activsg10k` | A. B. Birchfield, T. Xu, K. M. Gegner, K. S. Shetye and T. J. Overbye, Texas A&M University; distributed by MATPOWER | **CC BY 4.0**, stated in each file header (MATPOWER's own licence does not cover its case files) | `.m` files unchanged (xz) + gtopt cases |
+| RTS-GMLC v0.2.3 (GridMod) | `usa/production_cost/rts_gmlc_w01`, `usa/unit_commitment/rts_gmlc_uc_d195` | NREL, operated by Alliance for Sustainable Energy, LLC, for the U.S. DOE; GridMod consortium | **NREL data use disclaimer agreement**: use, copy and distribute for any purpose, provided the entire notice appears in all copies; credit DOE/NREL/ALLIANCE (`LICENSES/LicenseRef-NREL-RTS-GMLC-data-use.txt`) | CSVs used by the cases unchanged (zstd) + upstream README + gtopt cases; full notice in each `NOTICE.md` |
+| eudoxys/wecc240 (WECC 240-bus reduced model, 2018 case, and hourly bus loads) | `usa/dc_opf/wecc240_2018`, `usa/production_cost/wecc240_2018w30` | Eudoxys Sciences LLC; Alliance for Sustainable Energy, LLC | **MIT** (`LICENSE` and `COPYRIGHT.md` of the repository, copied into each `source/`) | PYPOWER case file unchanged + one-week extract of the bus loads (zstd) + gtopt cases |
+| ANDES `wecc.raw` (WECC 179-bus, modified) | `usa/dc_opf/wecc179` | Original data: EPRI TR-104586 (1994) via the IEEE PES test cases library; ANDES copy by CURENT | ANDES is GPL-3.0; the 179-bus data have **no stated licence** | **Nothing redistributed**: README and catalog entry only; `tools/get_case.py fetch` downloads the pinned file and runs `psse2gtopt` |
+| gtopt repository hand-built cases (`uc_pricing_lit_pjm1_*`, `ieee_24b_tep`) | `usa/unit_commitment/pjm2017_example1_*` (2), `benchmarks/ieee/ieee24_tep_corridors` | The gtopt authors (case files, AGPL-3.0-or-later OR LicenseRef-gtopt-commercial); data from PJM's 2017 price-formation paper and the IEEE RTS-79 | gtopt licence for the files; the PJM example values are cited from PJM's public paper | **Nothing redistributed**: `tools/get_case.py fetch` downloads the file from a pinned gtopt commit |
 | UnitCommitment.jl test fixtures | `benchmarks/unitcommitment_jl/*` (3) | UChicago Argonne, LLC (Argonne National Laboratory) | **BSD-3-Clause** (UnitCommitment.jl `LICENSE.md`, reproduced in each `source/NOTICE.md`) | fixtures unchanged (gzip) + gtopt cases |
 | Sienna PowerSystemsTestData (`118-Bus/`; `5-Bus/` and `psy_data/`) | `usa/production_cost/nrel118_2024w01`, `benchmarks/sienna/*` (7) | NREL / Alliance for Sustainable Energy, LLC; NREL-118 data by I. Peña, C. B. Martinez-Anido and B.-M. Hodge | **No licence** (no licence file in the repository) | **Nothing redistributed**: README, sha256 manifest and catalog entry only; `tools/get_case.py fetch` downloads the pinned commit and converts locally |
 | CUC-data (Morales-España and Tejada-Arango, 2019) | `benchmarks/papers/morales_espana_2019_cuc/*` (2) | G. Morales-España and D. A. Tejada-Arango | **No licence** (no licence file in the repository) | **Nothing redistributed**: README and catalog entry only; `tools/get_case.py fetch` downloads the pinned workbook and converts it with `cucdata2gtopt` |
@@ -256,6 +262,56 @@ rewrite the git history and ask GitHub Support to purge cached views; see
   holder>; CC BY 4.0); converted to gtopt by the gtopt authors."*  (exact
   text per case in `catalog.json`, `terms.attribution`).
 - See [`benchmarks/ieee/README.md`](benchmarks/ieee/README.md).
+
+### Aysén reconstruction (chile/distribution/aysen_sea)
+
+- Built by the gtopt authors with `gridrecon2gtopt` from public data:
+  SEC / Ministerio de Energía distribution layers, CNE Sistemas Medianos
+  tariff studies and statistics, CNE Energía Abierta, Ministerio de
+  Energía / SMA layers and OpenStreetMap.  The feeder routes derive from
+  OpenStreetMap (© OpenStreetMap contributors), so the case is a derived
+  database under the **ODbL 1.0** ([`LICENSES/ODbL-1.0.txt`](LICENSES/ODbL-1.0.txt)):
+  attribute OpenStreetMap and the Chilean sources, and share databases
+  derived from it under the ODbL.  URLs in the case README.
+
+### Texas A&M ACTIVSg (usa/dc_opf/activsg2000, activsg10k)
+
+- Files `case_ACTIVSg2000.m` and `case_ACTIVSg10k.m` of MATPOWER 8.1
+  (commit `1a828c7af590714499284e36ee9c81273388c594`); each header says
+  "Licensed under the Creative Commons Attribution 4.0 International
+  license" (**CC BY 4.0**, [`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt)).
+- Cite A. B. Birchfield et al., IEEE TPWRS 32(4), 2017,
+  doi:10.1109/TPWRS.2016.2616385.  Changes: xz compression; DC
+  conversion by `pp2gtopt`.
+
+### RTS-GMLC (usa/production_cost/rts_gmlc_w01, usa/unit_commitment/rts_gmlc_uc_d195)
+
+- GridMod/RTS-GMLC v0.2.3 (commit `3ece0d3725c844056132393ee252b3083dd4eab4`).
+  The NREL data use disclaimer agreement allows use, copying and
+  distribution for any purpose "provided that this entire notice
+  appears in all copies"; the entire notice is in
+  [`LICENSES/LicenseRef-NREL-RTS-GMLC-data-use.txt`](LICENSES/LicenseRef-NREL-RTS-GMLC-data-use.txt)
+  and in every `source/NOTICE.md` and `case/NOTICE.md` of these cases.
+- Cite C. Barrows et al., IEEE TPWRS 35(1), 2020,
+  doi:10.1109/TPWRS.2019.2925557, and credit DOE/NREL/ALLIANCE.
+
+### WECC 240-bus (usa/dc_opf/wecc240_2018, usa/production_cost/wecc240_2018w30)
+
+- eudoxys/wecc240 (commit `193dd98fc6012c15e070cf8fad07af1d2017f144`),
+  **MIT**: © Eudoxys Sciences LLC and Alliance for Sustainable Energy,
+  LLC; `LICENSE` and `COPYRIGHT.md` copied into each `source/`
+  ([`LICENSES/MIT.txt`](LICENSES/MIT.txt)).
+- Cite H. Yuan et al., IEEE PES T&D 2020, doi:10.1109/TD39804.2020.9299666.
+
+### WECC 179-bus and gtopt-repository recipes
+
+- `usa/dc_opf/wecc179`: ANDES `wecc.raw` (commit
+  `9341e6270cec68ebf118e67e612d28c85bc000b8`); the data have no stated
+  licence, so nothing is redistributed.
+- `usa/unit_commitment/pjm2017_example1_*` and
+  `benchmarks/ieee/ieee24_tep_corridors`: case files of the gtopt
+  repository (AGPL-3.0-or-later OR LicenseRef-gtopt-commercial),
+  downloaded from a pinned commit, not redistributed.
 
 ### UnitCommitment.jl (benchmarks/unitcommitment_jl)
 

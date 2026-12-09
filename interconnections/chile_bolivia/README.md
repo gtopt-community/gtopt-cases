@@ -1,4 +1,4 @@
-# Chile – Bolivia (SEN + SIN)
+# <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> <img src="https://flagcdn.com/w40/bo.png" width="28" align="absmiddle" alt="🇧🇴"> Chile – Bolivia (SEN + SIN)
 
 > [!WARNING]
 > Provided **AS IS**; the data publishers (CEN, CNDC) keep all rights.

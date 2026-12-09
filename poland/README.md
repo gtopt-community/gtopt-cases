@@ -36,3 +36,9 @@ one-week or one-year case from the same network (see the case README,
   attribution.
 * Converter, gtopt revision and file hashes:
   [`catalog.json`](../catalog.json).
+
+<sub>**Terms.**
+**UC**: unit commitment, deciding which plants are on in each hour, with start-up costs, minimum output and minimum up/down times (a mixed-integer problem).
+**OPF**: optimal power flow, the least-cost dispatch that respects the network.
+**DC OPF** uses the linear (DC) approximation of the network, active power only.
+**PLEXOS**, **PSR SDDP / NCP**, **PSS®E**, **MATPOWER**: the commercial or open tools whose models the cases were converted from.</sub>

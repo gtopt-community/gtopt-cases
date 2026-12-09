@@ -220,6 +220,81 @@ SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
 # other benchmarks/papers folders: recipes only, no
 # third-party data in the repository)
 
+# ---- Chile: Aysén reconstruction (ODbL, feeder routes from OpenStreetMap)
+[[annotations]]
+path = ["chile/distribution/aysen_sea/source/**", "chile/distribution/aysen_sea/case/**"]
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "OpenStreetMap contributors",
+  "2026 The gtopt authors (reconstruction from public SEC, CNE, Ministerio de Energía and SMA data)",
+]
+SPDX-License-Identifier = "ODbL-1.0"
+
+# ---- USA: PGLib-OPF systems moved from benchmarks/ieee (CC BY 4.0)
+[[annotations]]
+path = "usa/dc_opf/pglib_opf_*/source/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "1999 Richard D. Christie, University of Washington Electrical Engineering (IEEE 14, 30, 57, 118)",
+  "The Institute of Electrical and Electronics Engineers (IEEE) (New England 39, PJM 5-bus)",
+  "Distributed by PGLib-OPF (https://github.com/power-grid-lib/pglib-opf)",
+]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "usa/dc_opf/pglib_opf_*/case/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "1999 Richard D. Christie, University of Washington Electrical Engineering (IEEE 14, 30, 57, 118)",
+  "The Institute of Electrical and Electronics Engineers (IEEE) (New England 39, PJM 5-bus)",
+  "2026 The gtopt authors (conversion layer only)",
+]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+# ---- USA: Texas A&M synthetic grids ACTIVSg (CC BY 4.0, MATPOWER file headers)
+[[annotations]]
+path = "usa/dc_opf/activsg*/source/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2017-2018 A.B. Birchfield, T. Xu, K.M. Gegner, K.S. Shetye, and T.J. Overbye"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "usa/dc_opf/activsg*/case/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2017-2018 A.B. Birchfield, T. Xu, K.M. Gegner, K.S. Shetye, and T.J. Overbye",
+  "2026 The gtopt authors (conversion layer only)",
+]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+# ---- USA: RTS-GMLC (NREL data use disclaimer agreement; redistribution with the notice)
+[[annotations]]
+path = ["usa/**/rts_gmlc_*/source/**", "usa/**/rts_gmlc_*/case/**"]
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "National Renewable Energy Laboratory (NREL), operated by Alliance for Sustainable Energy, LLC, for the U.S. Department of Energy (GridMod RTS-GMLC)",
+  "2026 The gtopt authors (conversion layer only)",
+]
+SPDX-License-Identifier = "LicenseRef-NREL-RTS-GMLC-data-use AND CC0-1.0"
+
+# ---- USA: WECC 240-bus (eudoxys/wecc240, MIT)
+[[annotations]]
+path = ["usa/**/wecc240_*/source/**", "usa/**/wecc240_*/case/**"]
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2025-2026 Eudoxys Sciences LLC",
+  "2026 Alliance for Sustainable Energy, LLC",
+  "2026 The gtopt authors (conversion layer only)",
+]
+SPDX-License-Identifier = "MIT AND CC0-1.0"
+
+# ---- USA and benchmarks recipes (wecc179, PJM 2017 example, ieee24 TEP,
+# NREL-118): no third-party data in the repository.
+[[annotations]]
+path = ["usa/**/.gitignore", "usa/**/upstream.sha256"]
+SPDX-FileCopyrightText = "2026 The gtopt authors"
+SPDX-License-Identifier = "CC0-1.0"
+
 # NOTICE.md files inside source/ and case/ are written by the gtopt authors.
 [[annotations]]
 path = ["**/source/NOTICE.md", "**/case/NOTICE.md"]

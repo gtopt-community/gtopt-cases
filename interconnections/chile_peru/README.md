@@ -1,4 +1,4 @@
-# Chile – Peru (SEN + SEIN)
+# <img src="https://flagcdn.com/w40/cl.png" width="28" align="absmiddle" alt="🇨🇱"> <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> Chile – Peru (SEN + SEIN)
 
 > [!WARNING]
 > Provided **AS IS**; the data publishers (CEN, COES) keep all rights.

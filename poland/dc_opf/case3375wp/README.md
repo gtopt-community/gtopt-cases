@@ -144,7 +144,9 @@ multi-block case:
 
 ```bash
 # profiles.csv: one row per hour; columns e.g. load@all (system MW),
-# load@bus:<n> (MW at MATPOWER bus n), gen:<name> (MW or p.u.)
+# load@bus:<n> (MW at MATPOWER bus number n), gen:<i> / sgen:<i> (MW or p.u.;
+# <i> is the pandapower element index, NOT the MATPOWER gen row: MATPOWER
+# units have no names)
 pp2gtopt --matpower source/case3375wp.m --profiles profiles.csv \
     --hours 0:168 --stage-hours 24 -o case3375wp_week.json   # one week
 pp2gtopt --matpower source/case3375wp.m --profiles profiles.csv \

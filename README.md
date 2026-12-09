@@ -17,7 +17,7 @@ and research groups, plus standard benchmark systems.  Needs gtopt
 > official operation, planning or financial analysis.  All rights to the
 > source data remain with their publishers (AEMO, CNDC, CEN, AMM, EOR,
 > COES, UPME, the SEM Committee, R. Korab / MATPOWER, and the authors of
-> the benchmark data); no licence over that data is granted here beyond the open
+> the US test-system and benchmark data); no licence over that data is granted here beyond the open
 > licences under which some benchmark data are published.  Read the [disclaimer](DISCLAIMER.md) and
 > [licensing](LICENSING.md) before using any case.
 
@@ -100,6 +100,7 @@ redistributed here.
 | <img src="https://flagcdn.com/w40/ie.png" width="28" align="absmiddle" alt="🇮🇪"> [Ireland](ireland/README.md) | 1 week (hourly) | 3 | 2–3 | 116 | 3 | — | 23–25 |
 | <img src="https://flagcdn.com/w40/pe.png" width="28" align="absmiddle" alt="🇵🇪"> [Peru](peru/README.md) | 1 year | 270 | 312–394 | 157–163 | 133–135 | 60 | — |
 | <img src="https://flagcdn.com/w40/pl.png" width="28" align="absmiddle" alt="🇵🇱"> [Poland](poland/README.md) | 1 hour | 3,374 | 4,161 | 489 | 2,414 | — | — |
+| <img src="https://flagcdn.com/w40/us.png" width="28" align="absmiddle" alt="🇺🇸"> [United States](usa/README.md) | 1 hour · 1 day (hourly) · 1 week (hourly) | 3–10,000 | 3–12,706 | 4–1,937 | 2–4,170 | — | — |
 | [Interconnections](interconnections/README.md): Chile – Bolivia | 1 year (monthly SDDP) | 344 | 478–479 | 1,924 | 204 | 16 | 68 |
 | [Interconnections](interconnections/README.md): Chile – Peru | 1 year (monthly SDDP) | 511 | 657–658 | 2,037 | 272 | 70 | 68 |
 

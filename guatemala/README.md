@@ -5,8 +5,8 @@
 > rights over the data.  See the [disclaimer](../DISCLAIMER.md).
 
 Cases of the Guatemalan power system built from models and data published
-by the **AMM** (*Administrador del Mercado Mayorista*, the system and market
-operator) and the **EOR** (*Ente Operador Regional*, the Central American
+by the **[AMM](https://www.amm.org.gt)** (*Administrador del Mercado Mayorista*, the system and market
+operator) and the **[EOR](https://www.enteoperador.org)** (*Ente Operador Regional*, the Central American
 regional operator).  They were converted with `sddp2gtopt` and
 `psse2gtopt` from gtopt; rebuild with gtopt master `16d307666` or later
 (`sddp2gtopt`, hydro cascade fix) or of November 2026 or later
@@ -53,3 +53,7 @@ The data derive from public publications of the AMM and the EOR, which keep
 the rights on the original data; check their terms of use before
 redistributing them.  Only model inputs are published here; operator
 results (prices, dispatches, studies) are not redistributed.
+
+<sub>**Terms.**
+**SDDP**: Stochastic Dual Dynamic Programming, the method that plans the use of reservoirs over months or years under uncertain inflows and computes the value of water.
+**PLEXOS**, **PSR SDDP / NCP**, **PSS®E**, **MATPOWER**: the commercial or open tools whose models the cases were converted from.</sub>

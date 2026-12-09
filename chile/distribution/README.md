@@ -6,7 +6,7 @@
 
 | Case | System | Network | Needs |
 |---|---|---|---|
-| `aysen_sea` | Sistema Mediano de Aysén (Edelaysén), 2024, 22 representative blocks | 33 / 23 kV backbone, every plant, 12 medium-voltage feeders (2,891 buses) | gtopt **1.3.0** or later |
+| [`aysen_sea`](aysen_sea/README.md) | Sistema Mediano de Aysén (Edelaysén), 2024, 22 representative blocks | 33 / 23 kV backbone, every plant, 12 medium-voltage feeders (2,891 buses) | gtopt **1.3.0** or later |
 
 The Aysén medium-size system is Chile's second system in gtopt, next to
 the national SEN of the [other folders](../README.md).  It is a **hybrid
@@ -20,29 +20,31 @@ mix, losses).
 
 ## Where the case is
 
-The case ships with gtopt itself, in
-[`cases/aysen_sea`](https://github.com/gtopt-community/gtopt/tree/v1.3.0/cases/aysen_sea)
-of the gtopt repository (from release 1.3.0).  Its README lists every
-source, every assumption, the validation table and the known
+In [`aysen_sea/`](aysen_sea/README.md): `source/` holds the
+`gridrecon2gtopt` configuration and inputs, `case/` the three network
+variants.  Its README lists every source, every assumption, the
+validation against the published 2024 figures and the known
 limitations.
 
 ## How to run
 
 ```bash
-git clone --depth 1 --branch v1.3.0 https://github.com/gtopt-community/gtopt.git
-cd gtopt/cases/aysen_sea
-gtopt dc_equiv/aysen_sea_dc.json         # DC equivalent, 23 buses, < 1 s
-gtopt aysen_sea.json                     # mixed DC + LinDistFlow, 2,891 buses
-gtopt ldf/aysen_sea_ldf.json             # all LinDistFlow
+ulimit -c unlimited
+REPO=$(git rev-parse --show-toplevel)      # this checkout
+C=$REPO/chile/distribution/aysen_sea/case
+mkdir -p ~/gtopt-cases-out/aysen_sea && cd ~/gtopt-cases-out/aysen_sea
+gtopt "$C/dc_equiv/aysen_sea_dc.json" --set input_directory="$C/dc_equiv" -d dc   # 23 buses, < 1 s
+gtopt "$C/aysen_sea.json" --set input_directory="$C" -d mixed                     # DC + LinDistFlow, 2,891 buses
+gtopt "$C/ldf/aysen_sea_ldf.json" --set input_directory="$C/ldf" -d ldf            # all LinDistFlow
 ```
 
 The three files are the same system under three network models:
 
 | File | Transmission | Feeders |
 |---|---|---|
-| `aysen_sea.json` (main) | DC | LinDistFlow, one area per substation behind its HV/MV transformer |
-| `ldf/aysen_sea_ldf.json` | LinDistFlow | LinDistFlow |
-| `dc_equiv/aysen_sea_dc.json` | DC with losses, AC check on every block | one equivalent load per substation |
+| `case/aysen_sea.json` (main) | DC | LinDistFlow, one area per substation behind its HV/MV transformer |
+| `case/ldf/aysen_sea_ldf.json` | LinDistFlow | LinDistFlow |
+| `case/dc_equiv/aysen_sea_dc.json` | DC with losses, AC check on every block | one equivalent load per substation |
 
 ## Sources
 
@@ -59,3 +61,7 @@ The three files are the same system under three network models:
 
 The URLs, and the ODbL attribution and share-alike terms of the
 OSM-derived routes, are in the case README.
+
+<sub>**Terms.**
+**AC check**: an AC power-flow run on the dispatch to verify voltages, reactive power and losses.
+**LinDistFlow**: a linear power-flow model for radial distribution feeders.</sub>
