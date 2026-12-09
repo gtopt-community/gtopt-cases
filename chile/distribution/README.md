@@ -34,16 +34,16 @@ REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/chile/distribution/aysen_sea/case
 mkdir -p ~/gtopt-cases-out/aysen_sea && cd ~/gtopt-cases-out/aysen_sea
 gtopt "$C/dc_equiv/aysen_sea_dc.json" --set input_directory="$C/dc_equiv" -d dc   # 23 buses, < 1 s
-gtopt "$C/aysen_sea.json" --set input_directory="$C" -d mixed                     # DC + LinDistFlow, 2,891 buses
-gtopt "$C/ldf/aysen_sea_ldf.json" --set input_directory="$C/ldf" -d ldf            # all LinDistFlow
+gtopt "$C/aysen_sea.json.zst" --set input_directory="$C" -d mixed                     # DC + LinDistFlow, 2,891 buses
+gtopt "$C/ldf/aysen_sea_ldf.json.zst" --set input_directory="$C/ldf" -d ldf            # all LinDistFlow
 ```
 
 The three files are the same system under three network models:
 
 | File | Transmission | Feeders |
 |---|---|---|
-| `case/aysen_sea.json` (main) | DC | LinDistFlow, one area per substation behind its HV/MV transformer |
-| `case/ldf/aysen_sea_ldf.json` | LinDistFlow | LinDistFlow |
+| `case/aysen_sea.json.zst` (main) | DC | LinDistFlow, one area per substation behind its HV/MV transformer |
+| `case/ldf/aysen_sea_ldf.json.zst` | LinDistFlow | LinDistFlow |
 | `case/dc_equiv/aysen_sea_dc.json` | DC with losses, AC check on every block | one equivalent load per substation |
 
 ## Sources

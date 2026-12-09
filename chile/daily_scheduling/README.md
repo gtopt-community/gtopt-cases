@@ -113,7 +113,7 @@ REPO=$(git rev-parse --show-toplevel)
 D=chile/daily_scheduling/pcp_2025-10-19          # any of the 14 cases
 OUT=~/gtopt-cases-out/$D
 mkdir -p "$OUT/output" && cd "$OUT/output"
-gtopt "$REPO/$D/case/pcp_2025-10-19.json" "$REPO/profiles/daily_scheduling.json" \
+gtopt "$REPO/$D/case/pcp_2025-10-19.json.zst" "$REPO/profiles/daily_scheduling.json" \
     --set input_directory="$REPO/$D/case" -d . --set solver_options.threads=8
 ```
 

@@ -28,7 +28,7 @@ REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/guatemala/daily_scheduling/ncp_week_2026-06-21/case
 OUT=~/gtopt-cases-out/guatemala/daily_scheduling/ncp_week_2026-06-21
 mkdir -p "$OUT/output" && cd "$OUT/output"
-gtopt "$C/sddp_ncp_week.json" \
+gtopt "$C/sddp_ncp_week.json.zst" \
     --set input_directory="$C" -d .
 ```
 

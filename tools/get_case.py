@@ -105,11 +105,13 @@ def new_entry(application: str, stem: str, date: str) -> dict[str, Any]:
     if "lifts" in d:
         conv["lifts"] = {"mode": d["lifts"]["mode"], "file": d["lifts"]["file"]}
     folder = f"chile/{application}/{stem}_{date}"
+    # PCP planning JSONs are ~8 MB: kept as .json.zst like the catalogued days
+    ext = ".json.zst" if stem == "pcp" else ".json"
     return {
         "id": folder,
         "path": folder,
         "date": date,
-        "case_json": f"case/{stem}_{date}.json",
+        "case_json": f"case/{stem}_{date}{ext}",
         "profile": f"profiles/{application}.json",
         "converter": conv,
     }

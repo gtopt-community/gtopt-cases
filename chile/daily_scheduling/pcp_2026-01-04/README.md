@@ -44,7 +44,7 @@ REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/chile/daily_scheduling/pcp_2026-01-04/case
 OUT=~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-04
 mkdir -p "$OUT/output" && cd "$OUT/output"
-gtopt "$C/pcp_2026-01-04.json" "$REPO/profiles/daily_scheduling.json" \
+gtopt "$C/pcp_2026-01-04.json.zst" "$REPO/profiles/daily_scheduling.json" \
     --set input_directory="$C" -d . --set solver_options.threads=8
 ```
 

@@ -35,7 +35,7 @@ contingencies as soft line-outage (LODF) constraints.
 
 - `source/case118-initcond.json.gz` — `test/fixtures/case118-initcond.json.gz` exactly as published in
   UnitCommitment.jl (gzip, as upstream).
-- `case/case118_initcond.json` — the gtopt case (single self-contained JSON).
+- `case/case118_initcond.json.zst` — the gtopt case (single self-contained JSON).
 
 ## Source and licence
 
@@ -72,7 +72,7 @@ REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/benchmarks/unitcommitment_jl/case118_initcond/case
 OUT=~/gtopt-cases-out/benchmarks/unitcommitment_jl/case118_initcond
 mkdir -p "$OUT/output" && cd "$OUT/output"
-gtopt "$REPO/benchmarks/unitcommitment_jl/case118_initcond/case/case118_initcond.json" --set input_directory="$C" -d . --solver highs
+gtopt "$REPO/benchmarks/unitcommitment_jl/case118_initcond/case/case118_initcond.json.zst" --set input_directory="$C" -d . --solver highs
 ```
 
 - Self-contained case: no profile.
@@ -86,6 +86,7 @@ GTOPT_SRC=<gtopt checkout> tools/get_case.py rebuild case118_initcond --out /tmp
 # or by hand:
 gunzip -k source/case118-initcond.json.gz
 python3 <gtopt checkout>/tools/ucjl2gtopt.py source/case118-initcond.json --mip -o case/case118_initcond.json
+zstd -19 --rm case/case118_initcond.json   # kept as .json.zst (gtopt reads it directly)
 ```
 
 Without `--mip` the converter writes the LP relaxation of the commitment.

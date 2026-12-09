@@ -62,6 +62,10 @@ It rejects:
 - a CSV that breaks the compressed-CSV rule (next section);
 - a tracked tree larger than 410 MB.
 
+A generated case JSON larger than 1 MB is committed as `<name>.json.zst`
+(zstd -19; gtopt reads it directly), with `catalog.json` `case_json` and
+the README run commands naming the `.json.zst` file.
+
 ## Compressed CSV files
 
 Committed CSV files follow the same size rule as the gtopt repository

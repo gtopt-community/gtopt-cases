@@ -26,6 +26,14 @@ Each release states the minimum gtopt version its cases need.
   only uncompressed (`tools/csv_uncompressed_allow.txt`).
   `tools/check_committed_csv.py`, run by `tools/check_repo.sh`, guards the
   rule (CONTRIBUTING.md, "Compressed CSV files").
+- **Case JSONs over 1 MB are `.json.zst`** (zstd -19): the 14 Chilean
+  PCP days, the two Australian ISP expansion cases, `case3375wp`,
+  `case118_initcond`, the two Guatemala NCP cases and the two Aysén
+  distribution cases (132.6 MB -> 5.4 MB).  gtopt reads `.json.zst`
+  directly (and falls back from `x.json` to `x.json.zst`); run commands,
+  `catalog.json` and the READMEs name the new files.  The git history was
+  rewritten so the uncompressed copies are gone from every commit
+  (2026-12-09; re-clone, or `git fetch && git reset --hard origin/main`).
 
 ### Added
 

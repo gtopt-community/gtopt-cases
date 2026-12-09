@@ -918,7 +918,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2025-10-05.json",
+      "case_json": "case/pcp_2025-10-05.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -979,7 +979,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-05/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-05/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-10-05/case/pcp_2025-10-05.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-10-05/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-05/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-05/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-10-05/case/pcp_2025-10-05.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-10-05/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2025-10-05",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-05",
         "resources": {
@@ -1014,7 +1014,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2025-10-19.json",
+      "case_json": "case/pcp_2025-10-19.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1075,7 +1075,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-19/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-19/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-10-19/case/pcp_2025-10-19.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-10-19/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-19/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-19/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-10-19/case/pcp_2025-10-19.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-10-19/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2025-10-19",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-10-19",
         "resources": {
@@ -1110,7 +1110,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2025-11-09.json",
+      "case_json": "case/pcp_2025-11-09.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1171,7 +1171,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-09/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-09/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-11-09/case/pcp_2025-11-09.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-11-09/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-09/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-09/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-11-09/case/pcp_2025-11-09.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-11-09/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2025-11-09",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-09",
         "resources": {
@@ -1206,7 +1206,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2025-11-23.json",
+      "case_json": "case/pcp_2025-11-23.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1267,7 +1267,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-23/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-23/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-11-23/case/pcp_2025-11-23.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-11-23/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-23/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-23/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-11-23/case/pcp_2025-11-23.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-11-23/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2025-11-23",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-11-23",
         "resources": {
@@ -1302,7 +1302,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2025-12-07.json",
+      "case_json": "case/pcp_2025-12-07.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1363,7 +1363,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-07/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-07/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-12-07/case/pcp_2025-12-07.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-12-07/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-07/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-07/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-12-07/case/pcp_2025-12-07.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-12-07/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2025-12-07",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-07",
         "resources": {
@@ -1398,7 +1398,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2025-12-21.json",
+      "case_json": "case/pcp_2025-12-21.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1459,7 +1459,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-21/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-21/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-12-21/case/pcp_2025-12-21.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-12-21/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-21/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-21/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2025-12-21/case/pcp_2025-12-21.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2025-12-21/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2025-12-21",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2025-12-21",
         "resources": {
@@ -1494,7 +1494,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-01-04.json",
+      "case_json": "case/pcp_2026-01-04.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1555,7 +1555,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-04/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-04/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-01-04/case/pcp_2026-01-04.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-01-04/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-04/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-04/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-01-04/case/pcp_2026-01-04.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-01-04/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-01-04",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-04",
         "resources": {
@@ -1590,7 +1590,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-01-18.json",
+      "case_json": "case/pcp_2026-01-18.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1651,7 +1651,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-18/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-18/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-01-18/case/pcp_2026-01-18.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-01-18/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-18/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-18/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-01-18/case/pcp_2026-01-18.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-01-18/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-01-18",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-01-18",
         "resources": {
@@ -1686,7 +1686,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-02-15.json",
+      "case_json": "case/pcp_2026-02-15.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1747,7 +1747,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-02-15/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-02-15/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-02-15/case/pcp_2026-02-15.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-02-15/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-02-15/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-02-15/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-02-15/case/pcp_2026-02-15.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-02-15/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-02-15",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-02-15",
         "resources": {
@@ -1782,7 +1782,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-03-15.json",
+      "case_json": "case/pcp_2026-03-15.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1843,7 +1843,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-03-15/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-03-15/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-03-15/case/pcp_2026-03-15.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-03-15/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-03-15/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-03-15/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-03-15/case/pcp_2026-03-15.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-03-15/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-03-15",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-03-15",
         "resources": {
@@ -1878,7 +1878,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-04-07.json",
+      "case_json": "case/pcp_2026-04-07.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -1939,7 +1939,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-07/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-07/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-04-07/case/pcp_2026-04-07.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-04-07/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-07/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-07/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-04-07/case/pcp_2026-04-07.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-04-07/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-04-07",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-07",
         "resources": {
@@ -1974,7 +1974,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-04-12.json",
+      "case_json": "case/pcp_2026-04-12.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -2035,7 +2035,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-12/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-12/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-04-12/case/pcp_2026-04-12.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-04-12/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-12/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-12/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-04-12/case/pcp_2026-04-12.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-04-12/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-04-12",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-12",
         "resources": {
@@ -2072,7 +2072,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-04-22.json",
+      "case_json": "case/pcp_2026-04-22.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -2133,7 +2133,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-22/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-22/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-04-22/case/pcp_2026-04-22.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-04-22/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-22/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-22/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-04-22/case/pcp_2026-04-22.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-04-22/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-04-22",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-04-22",
         "resources": {
@@ -2245,7 +2245,7 @@
       "country": "chile",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/pcp_2026-05-17.json",
+      "case_json": "case/pcp_2026-05-17.json.zst",
       "profile": "profiles/daily_scheduling.json",
       "size": {
         "lp": {
@@ -2306,7 +2306,7 @@
         "flavor": "cen-trad0 + per-case lifts"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-05-17/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-05-17/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-05-17/case/pcp_2026-05-17.json\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-05-17/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-05-17/output && cd ~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-05-17/output && gtopt \"$REPO/chile/daily_scheduling/pcp_2026-05-17/case/pcp_2026-05-17.json.zst\" \"$REPO/profiles/daily_scheduling.json\" --set input_directory=\"$REPO/chile/daily_scheduling/pcp_2026-05-17/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only pcp_2026-05-17",
         "output": "~/gtopt-cases-out/chile/daily_scheduling/pcp_2026-05-17",
         "resources": {
@@ -5213,7 +5213,7 @@
       "country": "guatemala",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/ncp_pdd_22jun.json",
+      "case_json": "case/ncp_pdd_22jun.json.zst",
       "profile": null,
       "size": {
         "buses": 830,
@@ -5347,7 +5347,7 @@
         "note": "converted with sddp2gtopt from gtopt commit 5a4fd2ef8 (no-offer import rule); no --import-limit: the source sets no aggregate import limit"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_pdd_2026-06-22/output && cd ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_pdd_2026-06-22/output && gtopt \"$REPO/guatemala/daily_scheduling/ncp_pdd_2026-06-22/case/ncp_pdd_22jun.json\" --set input_directory=\"$REPO/guatemala/daily_scheduling/ncp_pdd_2026-06-22/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_pdd_2026-06-22/output && cd ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_pdd_2026-06-22/output && gtopt \"$REPO/guatemala/daily_scheduling/ncp_pdd_2026-06-22/case/ncp_pdd_22jun.json.zst\" --set input_directory=\"$REPO/guatemala/daily_scheduling/ncp_pdd_2026-06-22/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only ncp_pdd_2026-06-22",
         "output": "~/gtopt-cases-out/guatemala/daily_scheduling/ncp_pdd_2026-06-22",
         "resources": {
@@ -5393,7 +5393,7 @@
       "country": "guatemala",
       "application": "daily_scheduling",
       "method": "monolithic",
-      "case_json": "case/sddp_ncp_week.json",
+      "case_json": "case/sddp_ncp_week.json.zst",
       "profile": null,
       "size": {
         "buses": 830,
@@ -5472,7 +5472,7 @@
         "note": "converted with sddp2gtopt from gtopt commit 5a4fd2ef8 (no-offer import rule); no --import-limit"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_week_2026-06-21/output && cd ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_week_2026-06-21/output && gtopt \"$REPO/guatemala/daily_scheduling/ncp_week_2026-06-21/case/sddp_ncp_week.json\" --set input_directory=\"$REPO/guatemala/daily_scheduling/ncp_week_2026-06-21/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_week_2026-06-21/output && cd ~/gtopt-cases-out/guatemala/daily_scheduling/ncp_week_2026-06-21/output && gtopt \"$REPO/guatemala/daily_scheduling/ncp_week_2026-06-21/case/sddp_ncp_week.json.zst\" --set input_directory=\"$REPO/guatemala/daily_scheduling/ncp_week_2026-06-21/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only ncp_week_2026-06-21",
         "output": "~/gtopt-cases-out/guatemala/daily_scheduling/ncp_week_2026-06-21",
         "resources": {
@@ -8547,7 +8547,7 @@
       "country": "poland",
       "application": "dc_opf",
       "method": "monolithic",
-      "case_json": "case/case3375wp.json",
+      "case_json": "case/case3375wp.json.zst",
       "profile": null,
       "size": {
         "lp": {
@@ -8590,14 +8590,14 @@
         "note": "pp2gtopt with the MATPOWER-fidelity fixes (in-service filter, sgens, negative-x and impedance branches, x = sqrt(vk^2 - vkr^2), PST sign, per-unit reactance), in gtopt master of November 2026 or later; needs the matpower extra (pip install -e \"scripts[matpower]\")"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/poland/dc_opf/case3375wp/output && cd ~/gtopt-cases-out/poland/dc_opf/case3375wp/output && gtopt \"$REPO/poland/dc_opf/case3375wp/case/case3375wp.json\" --set input_directory=\"$REPO/poland/dc_opf/case3375wp/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/poland/dc_opf/case3375wp/output && cd ~/gtopt-cases-out/poland/dc_opf/case3375wp/output && gtopt \"$REPO/poland/dc_opf/case3375wp/case/case3375wp.json.zst\" --set input_directory=\"$REPO/poland/dc_opf/case3375wp/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only case3375wp",
         "output": "~/gtopt-cases-out/poland/dc_opf/case3375wp",
         "resources": {
           "class": "small",
           "guide": "~4k-row LP; seconds, < 1 GB RAM"
         },
-        "rebuild": "xz -dk source/case3375wp.m.xz && pp2gtopt -f source/case3375wp.m -o case/case3375wp.json --solver monolithic --no-check"
+        "rebuild": "xz -dk source/case3375wp.m.xz && pp2gtopt -f source/case3375wp.m -o case/case3375wp.json --solver monolithic --no-check && zstd -19 --rm case/case3375wp.json"
       },
       "rights_holders": [
         {
@@ -9030,7 +9030,7 @@
       "country": "australia",
       "application": "expansion",
       "method": "monolithic",
-      "case_json": "case/isp2026_sc_exp_fy28_3y.json",
+      "case_json": "case/isp2026_sc_exp_fy28_3y.json.zst",
       "profile": null,
       "size": {
         "lp": {
@@ -9078,7 +9078,7 @@
         "note": "python -m plexos2gtopt.aemo_isp_expansion with its default flags (first FY 2028, 3 reported FYs + 1 fill FY, one representative day per month, no phases, hydro and ISP constraints on, purchasers off); reads the scenario XML and the AEMO trace archives (not kept here, see source/NOT_KEPT.txt)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_3y/output && cd ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_3y/output && gtopt \"$REPO/australia/expansion/isp2026_sc_exp_fy28_3y/case/isp2026_sc_exp_fy28_3y.json\" --set input_directory=\"$REPO/australia/expansion/isp2026_sc_exp_fy28_3y/case\" -d . --solver highs",
+        "command": "mkdir -p ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_3y/output && cd ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_3y/output && gtopt \"$REPO/australia/expansion/isp2026_sc_exp_fy28_3y/case/isp2026_sc_exp_fy28_3y.json.zst\" --set input_directory=\"$REPO/australia/expansion/isp2026_sc_exp_fy28_3y/case\" -d . --solver highs",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only isp2026_sc_exp_fy28_3y",
         "output": "~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_3y",
         "resources": {
@@ -9120,7 +9120,7 @@
       "country": "australia",
       "application": "expansion",
       "method": "monolithic",
-      "case_json": "case/isp2026_sc_exp_fy28_cheby64.json",
+      "case_json": "case/isp2026_sc_exp_fy28_cheby64.json.zst",
       "profile": null,
       "size": {
         "lp": {
@@ -9191,7 +9191,7 @@
         "note": "python -m plexos2gtopt.aemo_isp_expansion with --first-fy 2028 --years 1 --fill-years 0 --capacity-penalty 1e7 --week-sampler chebyshev:64 (one typical week per month, Wednesday 12:00 window with the month's net-load peak, 64 Chebyshev-Gauss-Lobatto nodes, storage rule cc = converter default on point stages); reads the scenario XML and the AEMO trace archives (not kept here, see source/NOT_KEPT.txt)"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_cheby64/output && cd ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_cheby64/output && gtopt \"$REPO/australia/expansion/isp2026_sc_exp_fy28_cheby64/case/isp2026_sc_exp_fy28_cheby64.json\" --set input_directory=\"$REPO/australia/expansion/isp2026_sc_exp_fy28_cheby64/case\" -d . --solver highs",
+        "command": "mkdir -p ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_cheby64/output && cd ~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_cheby64/output && gtopt \"$REPO/australia/expansion/isp2026_sc_exp_fy28_cheby64/case/isp2026_sc_exp_fy28_cheby64.json.zst\" --set input_directory=\"$REPO/australia/expansion/isp2026_sc_exp_fy28_cheby64/case\" -d . --solver highs",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only isp2026_sc_exp_fy28_cheby64",
         "output": "~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_cheby64",
         "resources": {
@@ -10736,7 +10736,7 @@
       "country": null,
       "application": "unit_commitment",
       "method": "monolithic",
-      "case_json": "case/case118_initcond.json",
+      "case_json": "case/case118_initcond.json.zst",
       "profile": null,
       "source": {
         "files": [
@@ -10769,7 +10769,7 @@
         "note": "tools/ucjl2gtopt.py of a gtopt checkout (set GTOPT_SRC); --mip keeps the commitment binary"
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/unitcommitment_jl/case118_initcond/output && cd ~/gtopt-cases-out/benchmarks/unitcommitment_jl/case118_initcond/output && gtopt \"$REPO/benchmarks/unitcommitment_jl/case118_initcond/case/case118_initcond.json\" --set input_directory=\"$REPO/benchmarks/unitcommitment_jl/case118_initcond/case\" -d . --solver highs",
+        "command": "mkdir -p ~/gtopt-cases-out/benchmarks/unitcommitment_jl/case118_initcond/output && cd ~/gtopt-cases-out/benchmarks/unitcommitment_jl/case118_initcond/output && gtopt \"$REPO/benchmarks/unitcommitment_jl/case118_initcond/case/case118_initcond.json.zst\" --set input_directory=\"$REPO/benchmarks/unitcommitment_jl/case118_initcond/case\" -d . --solver highs",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only case118_initcond",
         "output": "~/gtopt-cases-out/benchmarks/unitcommitment_jl/case118_initcond",
         "resources": {
@@ -13904,7 +13904,7 @@
       "country": "chile",
       "application": "distribution",
       "method": "monolithic",
-      "case_json": "case/aysen_sea.json",
+      "case_json": "case/aysen_sea.json.zst",
       "profile": null,
       "size": {
         "buses": 2891,
@@ -13966,7 +13966,7 @@
         "note": "Copied from gtopt cases/aysen_sea (inputs only; the solver outputs of that folder are not copied). Rebuilding needs the public layers listed in the README under <data>. derived/segments.csv and transformers.csv are zstd-compressed here."
       },
       "run": {
-        "command": "mkdir -p ~/gtopt-cases-out/chile/distribution/aysen_sea/output && cd ~/gtopt-cases-out/chile/distribution/aysen_sea/output && gtopt \"$REPO/chile/distribution/aysen_sea/case/aysen_sea.json\" --set input_directory=\"$REPO/chile/distribution/aysen_sea/case\" -d .",
+        "command": "mkdir -p ~/gtopt-cases-out/chile/distribution/aysen_sea/output && cd ~/gtopt-cases-out/chile/distribution/aysen_sea/output && gtopt \"$REPO/chile/distribution/aysen_sea/case/aysen_sea.json.zst\" --set input_directory=\"$REPO/chile/distribution/aysen_sea/case\" -d .",
         "tool": "gtopt_check_cases --repo \"$REPO\" --only aysen_sea",
         "output": "~/gtopt-cases-out/chile/distribution/aysen_sea",
         "resources": {

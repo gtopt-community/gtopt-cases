@@ -33,7 +33,7 @@ the source.  A good large-network, small-LP case.
 
 - `source/case3375wp.m.xz` — the MATPOWER case file `data/case3375wp.m`
   exactly as distributed with MATPOWER 8.1, xz-compressed.
-- `case/case3375wp.json` — the gtopt case (single self-contained JSON).
+- `case/case3375wp.json.zst` — the gtopt case (single self-contained JSON).
 - `case/case3375wp.provenance.json` — source URL, commit, hashes, converter
   revision and command.
 
@@ -93,7 +93,7 @@ REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/poland/dc_opf/case3375wp/case
 OUT=~/gtopt-cases-out/poland/dc_opf/case3375wp
 mkdir -p "$OUT/output" && cd "$OUT/output"
-gtopt "$C/case3375wp.json" --set input_directory="$C" -d .
+gtopt "$C/case3375wp.json.zst" --set input_directory="$C" -d .
 ```
 
 - Self-contained case: no profile, no external input files.
@@ -108,6 +108,7 @@ gtopt "$C/case3375wp.json" --set input_directory="$C" -d .
 xz -dk source/case3375wp.m.xz
 pp2gtopt -f source/case3375wp.m -o case/case3375wp.json \
     --solver monolithic --no-check
+zstd -19 --rm case/case3375wp.json   # kept as .json.zst (gtopt reads it directly)
 ```
 
 `pp2gtopt` reads MATPOWER `.m` files through pandapower; install the

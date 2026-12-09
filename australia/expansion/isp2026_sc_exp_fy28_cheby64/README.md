@@ -94,7 +94,7 @@ ramps on a real 168-hour week.
 
 ## Files
 
-- `case/isp2026_sc_exp_fy28_cheby64.json`: the gtopt planning.
+- `case/isp2026_sc_exp_fy28_cheby64.json.zst`: the gtopt planning.
 - `case/Battery/{emin,emax}.parquet`,
   `case/Demand/lmax.parquet`, `case/Flow/discharge.parquet`,
   `case/Generator/{pmax,gcost}.parquet`,
@@ -163,7 +163,7 @@ REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/australia/expansion/isp2026_sc_exp_fy28_cheby64/case
 OUT=~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_cheby64
 mkdir -p "$OUT/output" && cd "$OUT/output"
-gtopt "$C/isp2026_sc_exp_fy28_cheby64.json" --set input_directory="$C" -d . \
+gtopt "$C/isp2026_sc_exp_fy28_cheby64.json.zst" --set input_directory="$C" -d . \
   --solver highs
 ```
 

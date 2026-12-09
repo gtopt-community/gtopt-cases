@@ -52,8 +52,8 @@ three network models compare on the same system.
 
 | File | Variant | Transmission | Feeders | Size |
 |------|---------|--------------|---------|------|
-| `case/aysen_sea.json` | **mixed** (main) | DC (`Bus.network_model = "dc"`, `ldf_voltage_max = 23`) | LinDistFlow, one area per feeding substation behind its boundary transformer `hd_<sub>` | 2 891 buses |
-| `case/ldf/aysen_sea_ldf.json` | all LinDistFlow | LinDistFlow | LinDistFlow | 2 891 buses |
+| `case/aysen_sea.json.zst` | **mixed** (main) | DC (`Bus.network_model = "dc"`, `ldf_voltage_max = 23`) | LinDistFlow, one area per feeding substation behind its boundary transformer `hd_<sub>` | 2 891 buses |
+| `case/ldf/aysen_sea_ldf.json.zst` | all LinDistFlow | LinDistFlow | LinDistFlow | 2 891 buses |
 | `case/dc_equiv/aysen_sea_dc.json` | DC equivalent | DC with losses, `ac_check = "report"` on every block | one equivalent load per feeding substation | 23 buses |
 
 **The mixed model.**  Every bus is at the 23 kV case base (33 kV
@@ -97,9 +97,9 @@ mkdir -p "$OUT"/{mixed,ldf,dc} && cd "$OUT"
 # DC equivalent, 23 buses (under a second)
 (cd dc && gtopt "$C/dc_equiv/aysen_sea_dc.json" --set input_directory="$C/dc_equiv" -d . --write-out all)
 # mixed DC + LinDistFlow, 2,891 buses (minutes)
-(cd mixed && gtopt "$C/aysen_sea.json" --set input_directory="$C" -d . --write-out all)
+(cd mixed && gtopt "$C/aysen_sea.json.zst" --set input_directory="$C" -d . --write-out all)
 # all LinDistFlow (minutes)
-(cd ldf && gtopt "$C/ldf/aysen_sea_ldf.json" --set input_directory="$C/ldf" -d . --write-out all)
+(cd ldf && gtopt "$C/ldf/aysen_sea_ldf.json.zst" --set input_directory="$C/ldf" -d . --write-out all)
 gridrecon2gtopt validate --case-dir "$C" --results mixed --energy \
     --substations Tehuelche Divisadero Baguales Aysen Chacabuco
 ```

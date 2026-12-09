@@ -21,7 +21,9 @@
     }
   },
   "output": {
-    "file": "case/case3375wp.json",
-    "sha256": "81495666c47ecaff40991e6a2259005d453cc185154a216fbdb89336bb5ef2f7"
+    "file": "case/case3375wp.json.zst",
+    "compression": "zstd -19",
+    "sha256": "81495666c47ecaff40991e6a2259005d453cc185154a216fbdb89336bb5ef2f7",
+    "sha256_of": "decompressed case3375wp.json"
   }
 }

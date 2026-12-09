@@ -60,7 +60,7 @@ database).
 
 ## Files
 
-- `case/isp2026_sc_exp_fy28_3y.json`: the gtopt planning.
+- `case/isp2026_sc_exp_fy28_3y.json.zst`: the gtopt planning.
 - `case/Battery/{emin,emax}.parquet`,
   `case/Demand/lmax.parquet`, `case/Flow/discharge.parquet`,
   `case/Generator/{pmax,gcost}.parquet`,
@@ -127,7 +127,7 @@ REPO=$(git rev-parse --show-toplevel)      # this checkout
 C=$REPO/australia/expansion/isp2026_sc_exp_fy28_3y/case
 OUT=~/gtopt-cases-out/australia/expansion/isp2026_sc_exp_fy28_3y
 mkdir -p "$OUT/output" && cd "$OUT/output"
-gtopt "$C/isp2026_sc_exp_fy28_3y.json" --set input_directory="$C" -d . \
+gtopt "$C/isp2026_sc_exp_fy28_3y.json.zst" --set input_directory="$C" -d . \
   --solver highs
 ```
 
