@@ -17,6 +17,24 @@ Each release states the minimum gtopt version its cases need.
 
 ### Changed
 
+- **`demand_fail_cost` now carries the PLP falla cost (VOLL); was 0.**
+  The plp2gtopt-derived and cascade cases wrote
+  `model_options.demand_fail_cost: 0` and priced every demand with its
+  own `fcost`.  `demand_fail_cost` is now the cheapest falla / deficit
+  cost of the case (owner decision: the minimum when it varies):
+  492.4 USD/MWh (plp_2y), 467.2 USD/MWh (plp_5y, sen_2026, both
+  interconnection families), 850 USD/MWh (plp_23y, plp_pet27), 1000
+  USD/MWh (Bolivia sin_2026), 6000 USD/MWh (Peru sein_2026).  The
+  per-demand `fcost` equal to it is removed (redundant).  It is kept
+  only where a bus prices curtailment differently: the Bolivian
+  (1000 USD/MWh) and Peruvian (6000 USD/MWh) demands of the
+  `interconnections/chile_bolivia` and `interconnections/chile_peru`
+  cases.  Every demand already had a curtailment column at that cost,
+  so demand curtailment is unchanged; what changes is the price of the
+  SDDP elastic slacks (and of `loss_overflow_cost` / calibrated AC
+  reserves where used), which fell back to the built-in 1000 USD/MWh
+  when `demand_fail_cost` was 0.  44 case JSONs.
+
 - **No violated-constraint cost in the cases**: the cases no longer use
   the removed inputs `model_options.state_violation_cost`, the
   per-element `scost` of storages or `model_options.elastic_energy_value`.

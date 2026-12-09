@@ -9,7 +9,7 @@
     "model_options": {
       "use_single_bus": false,
       "use_kirchhoff": true,
-      "demand_fail_cost": 0.0,
+      "demand_fail_cost": 850.0,
       "strict_storage_emin": false,
       "auto_scale": true,
       "scale_objective": 1.0,
@@ -17315,1037 +17315,889 @@
         "uid": 122,
         "name": "AguaSanta110",
         "bus": 122,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 139,
         "name": "Almendros110",
         "bus": 139,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 159,
         "name": "AltoJahuel110",
         "bus": 159,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 158,
         "name": "AltoJahuel154",
         "bus": 158,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 154,
         "name": "AltoMelipilla220",
         "bus": 154,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 200,
         "name": "Ancoa220",
         "bus": 200,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 52,
         "name": "Antofagasta110_2",
         "bus": 52,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 2,
         "name": "Arica110",
         "bus": 2,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 33,
         "name": "Atacama220",
         "bus": 33,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 153,
         "name": "BajosMena110",
         "bus": 153,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 161,
         "name": "Buin110",
         "bus": 161,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 30,
         "name": "Calama220",
         "bus": 30,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 162,
         "name": "Candelaria220",
         "bus": 162,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 43,
         "name": "Capricornio110",
         "bus": 43,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 86,
         "name": "Cardones220",
         "bus": 86,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 84,
         "name": "CarreraPinto220",
         "bus": 84,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 203,
         "name": "Cauquenes066",
         "bus": 203,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 106,
         "name": "Centella220",
         "bus": 106,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 31,
         "name": "Centinela220",
         "bus": 31,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 137,
         "name": "CerroNavia110",
         "bus": 137,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 135,
         "name": "CerroNavia220",
         "bus": 135,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 32,
         "name": "Chacaya220",
         "bus": 32,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 233,
         "name": "Charrua154",
         "bus": 233,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 231,
         "name": "Charrua220",
         "bus": 231,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 147,
         "name": "Chena110",
         "bus": 147,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 281,
         "name": "Chiloe220",
         "bus": 281,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 70,
         "name": "Chimborazo220",
         "bus": 70,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 234,
         "name": "Cholguan220",
         "bus": 234,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 26,
         "name": "Chuquicamata220",
         "bus": 26,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 258,
         "name": "Ciruelos220",
         "bus": 258,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 201,
         "name": "Colbun220",
         "bus": 201,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 15,
         "name": "Collahuasi220",
         "bus": 15,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 60,
         "name": "Coloso220",
         "bus": 60,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 217,
         "name": "Concepcion154",
         "bus": 217,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 216,
         "name": "Concepcion220",
         "bus": 216,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 4,
         "name": "Condores220",
         "bus": 4,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 189,
         "name": "Constitucion066",
         "bus": 189,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 22,
         "name": "Crucero220",
         "bus": 22,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 83,
         "name": "DAlmagro220",
         "bus": 83,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 45,
         "name": "Desalant110",
         "bus": 45,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 72,
         "name": "Domeyko220",
         "bus": 72,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 243,
         "name": "Duqueco220",
         "bus": 243,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 41,
         "name": "ElCobre220",
         "bus": 41,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 277,
         "name": "ElEmpalme110",
         "bus": 277,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 261,
         "name": "ElLaurel220",
         "bus": 261,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 125,
         "name": "ElLlano220",
         "bus": 125,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 61,
         "name": "ElNegro110",
         "bus": 61,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 133,
         "name": "ElSalto110",
         "bus": 133,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 23,
         "name": "Encuentro220",
         "bus": 23,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 244,
         "name": "Epuleufu220",
         "bus": 244,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 74,
         "name": "Escondida220",
         "bus": 74,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 56,
         "name": "Esmeralda110",
         "bus": 56,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 64,
         "name": "Farellon220",
         "bus": 64,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 150,
         "name": "Florida110",
         "bus": 150,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 282,
         "name": "Gamboa220",
         "bus": 282,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 47,
         "name": "Guardiamarina110",
         "bus": 47,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 219,
         "name": "Guindo220",
         "bus": 219,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 181,
         "name": "Hualane066",
         "bus": 181,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 215,
         "name": "Hualpen154",
         "bus": 215,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 225,
         "name": "Hualqui220",
         "bus": 225,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 187,
         "name": "Itahue066",
         "bus": 187,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 186,
         "name": "Itahue154",
         "bus": 186,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 36,
         "name": "Kapatur220",
         "bus": 36,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 25,
         "name": "Kimal220",
         "bus": 25,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 168,
         "name": "LaEstrella110",
         "bus": 168,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 124,
         "name": "LaPolvora110",
         "bus": 124,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 44,
         "name": "LaPortada110",
         "bus": 44,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 101,
         "name": "LaRuca110",
         "bus": 101,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 40,
         "name": "Laberinto220",
         "bus": 40,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 12,
         "name": "Lagunas220",
         "bus": 12,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 222,
         "name": "Lagunillas154",
         "bus": 222,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 220,
         "name": "Lagunillas220",
         "bus": 220,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 130,
         "name": "Lampa220",
         "bus": 130,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 129,
         "name": "LasDichas220",
         "bus": 129,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 113,
         "name": "LasVegas110",
         "bus": 113,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 257,
         "name": "Lastarria220",
         "bus": 257,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 63,
         "name": "Liqcau110",
         "bus": 63,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 273,
         "name": "Llanquihue220",
         "bus": 273,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 141,
         "name": "LoAguirre220",
         "bus": 141,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 145,
         "name": "LoEspejo110",
         "bus": 145,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 38,
         "name": "LosChangos220",
         "bus": 38,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 114,
         "name": "LosMaquis220",
         "bus": 114,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 188,
         "name": "LosMaquisCGE066",
         "bus": 188,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 252,
         "name": "LosPeumos220",
         "bus": 252,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 240,
         "name": "LosVarones220",
         "bus": 240,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 107,
         "name": "LosVilos220",
         "bus": 107,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 160,
         "name": "Maipo220",
         "bus": 160,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 90,
         "name": "Maitencillo220",
         "bus": 90,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 39,
         "name": "MantosBlancos220",
         "bus": 39,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 239,
         "name": "MariaDolores220",
         "bus": 239,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 193,
         "name": "Maule154",
         "bus": 193,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 35,
         "name": "Mejillones110",
         "bus": 35,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 275,
         "name": "Melipulli110",
         "bus": 275,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 274,
         "name": "Melipulli220",
         "bus": 274,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 120,
         "name": "Miraflores110",
         "bus": 120,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 29,
         "name": "Miraje220",
         "bus": 29,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 247,
         "name": "Mulchen220",
         "bus": 247,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 241,
         "name": "Nacimiento220",
         "bus": 241,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 196,
         "name": "Nirivilo066",
         "bus": 196,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 14,
         "name": "NuevaVictoria220",
         "bus": 14,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 75,
         "name": "OGP1220",
         "bus": 75,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 142,
         "name": "Ochagavia110",
         "bus": 142,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 57,
         "name": "Oeste220",
         "bus": 57,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 97,
         "name": "PAzucar110",
         "bus": 97,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 96,
         "name": "PAzucar220",
         "bus": 96,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 249,
         "name": "PacificoCMPC220",
         "bus": 249,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 65,
         "name": "Palestina220",
         "bus": 65,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 77,
         "name": "Paposo220",
         "bus": 77,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 279,
         "name": "Pargua220",
         "bus": 279,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 1,
         "name": "Parinacota220",
         "bus": 1,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 205,
         "name": "Parral066",
         "bus": 205,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 204,
         "name": "Parral154",
         "bus": 204,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 183,
         "name": "Parronal066",
         "bus": 183,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 263,
         "name": "Pichirropulli220",
         "bus": 263,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 126,
         "name": "Polpaico220",
         "bus": 126,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 175,
         "name": "Portezuelo066",
         "bus": 175,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 6,
         "name": "PozoAlmonte110",
         "bus": 6,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 276,
         "name": "PuertoMontt220",
         "bus": 276,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 8,
         "name": "PuertoPatache220",
         "bus": 8,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 95,
         "name": "PuntaColorada220",
         "bus": 95,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 172,
         "name": "PuntaCortes154",
         "bus": 172,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 67,
         "name": "Puri220",
         "bus": 67,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 166,
         "name": "Quelentaro110",
         "bus": 166,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 119,
         "name": "Quillota110",
         "bus": 119,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 267,
         "name": "Rahue220",
         "bus": 267,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 170,
         "name": "Rancagua066",
         "bus": 170,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 169,
         "name": "Rancagua154",
         "bus": 169,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 163,
         "name": "Rapel220",
         "bus": 163,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 134,
         "name": "Renca110",
         "bus": 134,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 112,
         "name": "RioAconcagua220",
         "bus": 112,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 256,
         "name": "RioTolten220",
         "bus": 256,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 28,
         "name": "Salar220",
         "bus": 28,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 197,
         "name": "SanJavier066",
         "bus": 197,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 117,
         "name": "SanLuis220",
         "bus": 117,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 116,
         "name": "SanPedro110",
         "bus": 116,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 73,
         "name": "Sulfuros220",
         "bus": 73,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 190,
         "name": "Talca066",
         "bus": 190,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 11,
         "name": "Tarapaca220",
         "bus": 11,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 253,
         "name": "Temuco220",
         "bus": 253,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 179,
         "name": "Tinguiririca154",
         "bus": 179,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 212,
         "name": "Tome066",
         "bus": 212,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 115,
         "name": "Torquemada110",
         "bus": 115,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 177,
         "name": "Totihue066",
         "bus": 177,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 48,
         "name": "Uribe110",
         "bus": 48,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 260,
         "name": "Valdivia220",
         "bus": 260,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 111,
         "name": "Ventanas110",
         "bus": 111,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 151,
         "name": "Vizcachas110",
         "bus": 151,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       },
       {
         "uid": 69,
         "name": "Zaldivar220",
         "bus": 69,
-        "lmax": "lmax",
-        "fcost": 850.0
+        "lmax": "lmax"
       }
     ],
     "capacity_profile_array": [

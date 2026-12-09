@@ -8,7 +8,7 @@
   "model_options": {
    "use_single_bus": false,
    "use_kirchhoff": false,
-   "demand_fail_cost": 0.0,
+   "demand_fail_cost": 6000.0,
    "strict_storage_emin": true,
    "auto_scale": true,
    "scale_objective": 1000.0,
@@ -2631,932 +2631,799 @@
     "uid": 100428,
     "name": "PE_d_BALNEARIO60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100429,
     "name": "PE_d_CARHUAMAY138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100430,
     "name": "PE_d_CARHUAMAYO50",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100431,
     "name": "PE_d_CARHUAQUE220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100432,
     "name": "PE_d_CARIPA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100433,
     "name": "PE_d_CHAVARRIA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100434,
     "name": "PE_d_CHICLAYO220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100435,
     "name": "PE_d_EXCELSIOR50",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100436,
     "name": "PE_d_GUADALUPE220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100437,
     "name": "PE_d_HUACHIPA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100438,
     "name": "PE_d_HUACHO220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100439,
     "name": "PE_d_HUACAVELI220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100440,
     "name": "PE_d_HUANUCO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100441,
     "name": "PE_d_HUAYUCACH220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100442,
     "name": "PE_d_ICA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100443,
     "name": "PE_d_INDEPENDE220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100444,
     "name": "PE_d_MANTARO220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100445,
     "name": "PE_d_MARCONA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100446,
     "name": "PE_d_MOYOPAMPA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100447,
     "name": "PE_d_NANA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100448,
     "name": "PE_d_OROYA50",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100449,
     "name": "PE_d_PARAGSHA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100450,
     "name": "PE_d_PARAGSHA50",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100451,
     "name": "PE_d_PARAMONUE220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100452,
     "name": "PE_d_PIURA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100453,
     "name": "PE_d_POMACOCHA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100454,
     "name": "PE_d_PUENTE60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100455,
     "name": "PE_d_PZINC50",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100456,
     "name": "PE_d_RZINC220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100457,
     "name": "PE_d_SALAMANCA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100458,
     "name": "PE_d_SANTAROSA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100459,
     "name": "PE_d_TALARA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100460,
     "name": "PE_d_T_MARIA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100461,
     "name": "PE_d_TRUJILLO220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100462,
     "name": "PE_d_VIZCARRA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100463,
     "name": "PE_d_YUNCAN138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100464,
     "name": "PE_d_ZAPALLAL220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100465,
     "name": "PE_d_AGUAYTIA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100466,
     "name": "PE_d_HUALLANCA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100467,
     "name": "PE_d_CHIMBOTE138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100468,
     "name": "PE_d_PUCALLPA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100469,
     "name": "PE_d_ZORRITOS220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100470,
     "name": "PE_d_CONDORCC138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100471,
     "name": "PE_d_CHILCA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100472,
     "name": "PE_d_SEPAEX_138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100473,
     "name": "PE_d_CANTERA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100474,
     "name": "PE_d_COTARUSE220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100475,
     "name": "PE_d_DESIERTO220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100476,
     "name": "PE_d_INDUSTRIALES",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100477,
     "name": "PE_d_CERROCORO220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100478,
     "name": "PE_d_CAJAMARCA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100479,
     "name": "PE_d_KIM_AYLLU220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100480,
     "name": "PE_d_AAREQUIPA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100481,
     "name": "PE_d_CUTERVO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100482,
     "name": "PE_d_AUCAYACU138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100483,
     "name": "PE_d_TOCACHE138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100484,
     "name": "PE_d_BELLAVIST138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100485,
     "name": "PE_d_TARAPOTO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100486,
     "name": "PE_d_MOYOBAMBA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100487,
     "name": "PE_d_ABANCAY138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100488,
     "name": "PE_d_ARICOTA66",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100489,
     "name": "PE_d_AYAVIRI138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100490,
     "name": "PE_d_AZANGARO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100491,
     "name": "PE_d_BOTIFLACA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100492,
     "name": "PE_d_C._ILO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100493,
     "name": "PE_d_CACHIMAYO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100494,
     "name": "PE_d_CALLALI138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100495,
     "name": "PE_d_CERROVERD138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100496,
     "name": "PE_d_COMBAPATA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100497,
     "name": "PE_d_DOLORESPA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100498,
     "name": "PE_d_CERROVERD220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100499,
     "name": "PE_d_JULIACA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100500,
     "name": "PE_d_MACCHUPIC138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100501,
     "name": "PE_d_MOLLENDO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100502,
     "name": "PE_d_MOQUEGUA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100503,
     "name": "PE_d_MOQUEGUA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100504,
     "name": "PE_d_PUNO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100505,
     "name": "PE_d_QUENCORO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100506,
     "name": "PE_d_SANTUARI138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100507,
     "name": "PE_d_SOCABAYA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100508,
     "name": "PE_d_SPCC138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100509,
     "name": "PE_d_TACNA66",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100510,
     "name": "PE_d_TINTAYA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100511,
     "name": "PE_d_TOMASIRI66",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100512,
     "name": "PE_d_TOQUEPALA138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100513,
     "name": "PE_d_REPARTICI138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100514,
     "name": "PE_d_SAN_GABAN138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100515,
     "name": "PE_d_MAZUCO_138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100516,
     "name": "PE_d_PTO_MALDO138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100517,
     "name": "PE_d_SANRAFAEL138",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100518,
     "name": "PE_d_TINTAYA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100519,
     "name": "PE_d_LANINA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100520,
     "name": "PE_d_CACLIC220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100521,
     "name": "PE_d_FRANCOIS_220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100522,
     "name": "PE_d_ORCOTUNA_220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100523,
     "name": "PE_d_SHAHUINDO220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100524,
     "name": "PE_d_SAN_ROMAN220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100525,
     "name": "PE_d_FELAM_220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100526,
     "name": "PE_d_PARINAS_220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100527,
     "name": "PE_d_CHAVARRIA_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100528,
     "name": "PE_d_NARANJAL_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100529,
     "name": "PE_d_VENTANILLA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100530,
     "name": "PE_d_OQUENDO_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100531,
     "name": "PE_d_ZAPALLAL_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100532,
     "name": "PE_d_PTE_PIEDRA60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100533,
     "name": "PE_d_HUARANGAL_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100534,
     "name": "PE_d_LOMERA_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100535,
     "name": "PE_d_BUJAMA_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100536,
     "name": "PE_d_S_BARTOLO_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100537,
     "name": "PE_d_APRADERAS_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100538,
     "name": "PE_d_CHILCA_REP60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100539,
     "name": "PE_d_INDEPENDE_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100540,
     "name": "PE_d_PUEBLO_NUE60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100541,
     "name": "PE_d_N_NAZCA_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100542,
     "name": "PE_d_MARCONA_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100543,
     "name": "PE_d_MIRADOR_220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100544,
     "name": "PE_d_MIRADOR_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100545,
     "name": "PE_d_MOLLEPATA_69",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100546,
     "name": "PE_d_HUANTA_69",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100547,
     "name": "PE_d_MACHAHUAY_69",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100548,
     "name": "PE_d_COBRIZA_69",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100549,
     "name": "PE_d_N_TUMBES220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100550,
     "name": "PE_d_CHIRA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100551,
     "name": "PE_d_MANCHAY220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100552,
     "name": "PE_d_MANCHAY60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100553,
     "name": "PE_d_PLANICIE60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100554,
     "name": "PE_d_SANMIGUEL60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100555,
     "name": "PE_d_POROMA220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100556,
     "name": "PE_d_SJUAN60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100557,
     "name": "PE_d_JAEN_60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100558,
     "name": "PE_d_SAN_JOSE_220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100559,
     "name": "PE_d_STROSA_LDS60",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    },
    {
     "uid": 100560,
     "name": "PE_d_CHILOTA_220",
     "bus": "PE_AGUAYTIA220",
-    "lmax": "pe_lmax",
-    "fcost": 6000.0
+    "lmax": "pe_lmax"
    }
   ],
   "capacity_profile_array": [],

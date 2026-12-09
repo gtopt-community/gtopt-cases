@@ -8,7 +8,7 @@
   "model_options": {
    "use_single_bus": false,
    "use_kirchhoff": true,
-   "demand_fail_cost": 0.0,
+   "demand_fail_cost": 1000.0,
    "strict_storage_emin": true,
    "auto_scale": true,
    "scale_objective": 1000.0,
@@ -3730,456 +3730,391 @@
     "uid": 300001,
     "name": "BO_D_ARB115",
     "bus": "BO_ARB115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300002,
     "name": "BO_D_ARB230",
     "bus": "BO_ARB230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300003,
     "name": "BO_D_ARJ069",
     "bus": "BO_ARJ069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300004,
     "name": "BO_D_ARO115",
     "bus": "BO_ARO115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300005,
     "name": "BO_D_BEL230",
     "bus": "BO_BEL230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300006,
     "name": "BO_D_BRE069",
     "bus": "BO_BRE069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300007,
     "name": "BO_D_BRE115",
     "bus": "BO_BRE115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300008,
     "name": "BO_D_CAR230",
     "bus": "BO_CAR230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300009,
     "name": "BO_D_CAT069",
     "bus": "BO_CAT069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300010,
     "name": "BO_D_CAT115",
     "bus": "BO_CAT115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300011,
     "name": "BO_D_CHI230",
     "bus": "BO_CHI230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300012,
     "name": "BO_D_CHL069",
     "bus": "BO_CHL069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300013,
     "name": "BO_D_CHS115",
     "bus": "BO_CHS115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300014,
     "name": "BO_D_CRN115",
     "bus": "BO_CRN115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300015,
     "name": "BO_D_CUM115",
     "bus": "BO_CUM115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300016,
     "name": "BO_D_DDI069",
     "bus": "BO_DDI069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300017,
     "name": "BO_D_EPO115",
     "bus": "BO_EPO115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300018,
     "name": "BO_D_GCH069",
     "bus": "BO_GCH069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300019,
     "name": "BO_D_GUA230",
     "bus": "BO_GUA230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300020,
     "name": "BO_D_IRP115",
     "bus": "BO_IRP115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300021,
     "name": "BO_D_JER115",
     "bus": "BO_JER115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300022,
     "name": "BO_D_KAR069",
     "bus": "BO_KAR069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300023,
     "name": "BO_D_KEN115",
     "bus": "BO_KEN115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300024,
     "name": "BO_D_LCA230",
     "bus": "BO_LCA230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300025,
     "name": "BO_D_LIT115",
     "bus": "BO_LIT115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300026,
     "name": "BO_D_LIT230",
     "bus": "BO_LIT230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300027,
     "name": "BO_D_LUC115",
     "bus": "BO_LUC115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300028,
     "name": "BO_D_MAZ230",
     "bus": "BO_MAZ230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300029,
     "name": "BO_D_MOX115",
     "bus": "BO_MOX115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300030,
     "name": "BO_D_OCU115",
     "bus": "BO_OCU115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300031,
     "name": "BO_D_PAG115",
     "bus": "BO_PAG115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300032,
     "name": "BO_D_PAY115",
     "bus": "BO_PAY115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300033,
     "name": "BO_D_PCA115",
     "bus": "BO_PCA115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300034,
     "name": "BO_D_PLA115",
     "bus": "BO_PLA115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300035,
     "name": "BO_D_POR069",
     "bus": "BO_POR069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300036,
     "name": "BO_D_POT069",
     "bus": "BO_POT069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300037,
     "name": "BO_D_POT115",
     "bus": "BO_POT115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300038,
     "name": "BO_D_PRA115",
     "bus": "BO_PRA115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300039,
     "name": "BO_D_PUN069",
     "bus": "BO_PUN069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300040,
     "name": "BO_D_QOL115",
     "bus": "BO_QOL115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300041,
     "name": "BO_D_SAC115",
     "bus": "BO_SAC115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300042,
     "name": "BO_D_SAL115",
     "bus": "BO_SAL115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300043,
     "name": "BO_D_SAN115",
     "bus": "BO_SAN115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300044,
     "name": "BO_D_SBO115",
     "bus": "BO_SBO115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300045,
     "name": "BO_D_SBU115",
     "bus": "BO_SBU115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300046,
     "name": "BO_D_SJO115",
     "bus": "BO_SJO115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300047,
     "name": "BO_D_SJU115",
     "bus": "BO_SJU115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300048,
     "name": "BO_D_SUC069",
     "bus": "BO_SUC069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300049,
     "name": "BO_D_SUC115",
     "bus": "BO_SUC115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300050,
     "name": "BO_D_TAJ115",
     "bus": "BO_TAJ115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300051,
     "name": "BO_D_TEL069",
     "bus": "BO_TEL069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300052,
     "name": "BO_D_THU069",
     "bus": "BO_THU069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300053,
     "name": "BO_D_TRI115",
     "bus": "BO_TRI115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300054,
     "name": "BO_D_TRN115",
     "bus": "BO_TRN115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300055,
     "name": "BO_D_URU069",
     "bus": "BO_URU069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300056,
     "name": "BO_D_URU115",
     "bus": "BO_URU115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300057,
     "name": "BO_D_UYU230",
     "bus": "BO_UYU230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300058,
     "name": "BO_D_VHE115",
     "bus": "BO_VHE115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300059,
     "name": "BO_D_VIN069",
     "bus": "BO_VIN069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300060,
     "name": "BO_D_VIN115",
     "bus": "BO_VIN115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300061,
     "name": "BO_D_VTU230",
     "bus": "BO_VTU230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300062,
     "name": "BO_D_WAR115",
     "bus": "BO_WAR115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300063,
     "name": "BO_D_YAG069",
     "bus": "BO_YAG069",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300064,
     "name": "BO_D_YAP230",
     "bus": "BO_YAP230",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    },
    {
     "uid": 300065,
     "name": "BO_D_YUC115",
     "bus": "BO_YUC115",
-    "lmax": "bo_lmax",
-    "fcost": 1000.0
+    "lmax": "bo_lmax"
    }
   ],
   "capacity_profile_array": [],

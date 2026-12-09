@@ -6990,7 +6990,6 @@
     "name": "PE_d_BALNEARIO60",
     "bus": "PE_BALNEARIO60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -6998,7 +6997,6 @@
     "name": "PE_d_CARHUAMAY138",
     "bus": "PE_CARHUAMAY138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7006,7 +7004,6 @@
     "name": "PE_d_CARHUAMAYO50",
     "bus": "PE_CARHUAMAYO50",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7014,7 +7011,6 @@
     "name": "PE_d_CARHUAQUE220",
     "bus": "PE_CARHUAQUE220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7022,7 +7018,6 @@
     "name": "PE_d_CARIPA138",
     "bus": "PE_CARIPA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7030,7 +7025,6 @@
     "name": "PE_d_CHAVARRIA220",
     "bus": "PE_CHAVARRIA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7038,7 +7032,6 @@
     "name": "PE_d_CHICLAYO220",
     "bus": "PE_CHICLAYO220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7046,7 +7039,6 @@
     "name": "PE_d_EXCELSIOR50",
     "bus": "PE_EXCELSIOR50",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7054,7 +7046,6 @@
     "name": "PE_d_GUADALUPE220",
     "bus": "PE_GUADALUPE220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7062,7 +7053,6 @@
     "name": "PE_d_HUACHIPA60",
     "bus": "PE_HUACHIPA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7070,7 +7060,6 @@
     "name": "PE_d_HUACHO220",
     "bus": "PE_HUACHO220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7078,7 +7067,6 @@
     "name": "PE_d_HUACAVELI220",
     "bus": "PE_HUACAVELI220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7086,7 +7074,6 @@
     "name": "PE_d_HUANUCO138",
     "bus": "PE_HUANUCO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7094,7 +7081,6 @@
     "name": "PE_d_HUAYUCACH220",
     "bus": "PE_HUAYUCACH220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7102,7 +7088,6 @@
     "name": "PE_d_ICA220",
     "bus": "PE_ICA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7110,7 +7095,6 @@
     "name": "PE_d_INDEPENDE220",
     "bus": "PE_INDEPENDE220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7118,7 +7102,6 @@
     "name": "PE_d_MANTARO220",
     "bus": "PE_MANTARO220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7126,7 +7109,6 @@
     "name": "PE_d_MARCONA220",
     "bus": "PE_MARCONA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7134,7 +7116,6 @@
     "name": "PE_d_MOYOPAMPA60",
     "bus": "PE_MOYOPAMPA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7142,7 +7123,6 @@
     "name": "PE_d_NANA60",
     "bus": "PE_NANA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7150,7 +7130,6 @@
     "name": "PE_d_OROYA50",
     "bus": "PE_OROYA50",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7158,7 +7137,6 @@
     "name": "PE_d_PARAGSHA138",
     "bus": "PE_PARAGSHA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7166,7 +7144,6 @@
     "name": "PE_d_PARAGSHA50",
     "bus": "PE_PARAGSHA50",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7174,7 +7151,6 @@
     "name": "PE_d_PARAMONUE220",
     "bus": "PE_PARAMONUE220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7182,7 +7158,6 @@
     "name": "PE_d_PIURA220",
     "bus": "PE_PIURA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7190,7 +7165,6 @@
     "name": "PE_d_POMACOCHA220",
     "bus": "PE_POMACOCHA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7198,7 +7172,6 @@
     "name": "PE_d_PUENTE60",
     "bus": "PE_PUENTE60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7206,7 +7179,6 @@
     "name": "PE_d_PZINC50",
     "bus": "PE_PZINC50",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7214,7 +7186,6 @@
     "name": "PE_d_RZINC220",
     "bus": "PE_RZINC220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7222,7 +7193,6 @@
     "name": "PE_d_SALAMANCA60",
     "bus": "PE_SALAMANCA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7230,7 +7200,6 @@
     "name": "PE_d_SANTAROSA60",
     "bus": "PE_SANTAROSA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7238,7 +7207,6 @@
     "name": "PE_d_TALARA220",
     "bus": "PE_TALARA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7246,7 +7214,6 @@
     "name": "PE_d_T_MARIA138",
     "bus": "PE_T_MARIA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7254,7 +7221,6 @@
     "name": "PE_d_TRUJILLO220",
     "bus": "PE_TRUJILLO220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7262,7 +7228,6 @@
     "name": "PE_d_VIZCARRA220",
     "bus": "PE_VIZCARRA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7270,7 +7235,6 @@
     "name": "PE_d_YUNCAN138",
     "bus": "PE_YUNCAN138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7278,7 +7242,6 @@
     "name": "PE_d_ZAPALLAL220",
     "bus": "PE_ZAPALLAL220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7286,7 +7249,6 @@
     "name": "PE_d_AGUAYTIA138",
     "bus": "PE_AGUAYTIA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7294,7 +7256,6 @@
     "name": "PE_d_HUALLANCA138",
     "bus": "PE_HUALLANCA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7302,7 +7263,6 @@
     "name": "PE_d_CHIMBOTE138",
     "bus": "PE_CHIMBOTE138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7310,7 +7270,6 @@
     "name": "PE_d_PUCALLPA60",
     "bus": "PE_PUCALLPA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7318,7 +7277,6 @@
     "name": "PE_d_ZORRITOS220",
     "bus": "PE_ZORRITOS220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7326,7 +7284,6 @@
     "name": "PE_d_CONDORCC138",
     "bus": "PE_CONDORCC138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7334,7 +7291,6 @@
     "name": "PE_d_CHILCA220",
     "bus": "PE_CHILCA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7342,7 +7298,6 @@
     "name": "PE_d_SEPAEX_138",
     "bus": "PE_SEPAEX_138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7350,7 +7305,6 @@
     "name": "PE_d_CANTERA220",
     "bus": "PE_CANTERA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7358,7 +7312,6 @@
     "name": "PE_d_COTARUSE220",
     "bus": "PE_COTARUSE220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7366,7 +7319,6 @@
     "name": "PE_d_DESIERTO220",
     "bus": "PE_DESIERTO220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7374,7 +7326,6 @@
     "name": "PE_d_INDUSTRIALES",
     "bus": "PE_INDUSTRIALES",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7382,7 +7333,6 @@
     "name": "PE_d_CERROCORO220",
     "bus": "PE_CERROCORO220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7390,7 +7340,6 @@
     "name": "PE_d_CAJAMARCA220",
     "bus": "PE_CAJAMARCA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7398,7 +7347,6 @@
     "name": "PE_d_KIM_AYLLU220",
     "bus": "PE_KIM_AYLLU220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7406,7 +7354,6 @@
     "name": "PE_d_AAREQUIPA220",
     "bus": "PE_AAREQUIPA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7414,7 +7361,6 @@
     "name": "PE_d_CUTERVO138",
     "bus": "PE_CUTERVO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7422,7 +7368,6 @@
     "name": "PE_d_AUCAYACU138",
     "bus": "PE_AUCAYACU138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7430,7 +7375,6 @@
     "name": "PE_d_TOCACHE138",
     "bus": "PE_TOCACHE138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7438,7 +7382,6 @@
     "name": "PE_d_BELLAVIST138",
     "bus": "PE_BELLAVIST138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7446,7 +7389,6 @@
     "name": "PE_d_TARAPOTO138",
     "bus": "PE_TARAPOTO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7454,7 +7396,6 @@
     "name": "PE_d_MOYOBAMBA138",
     "bus": "PE_MOYOBAMBA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7462,7 +7403,6 @@
     "name": "PE_d_ABANCAY138",
     "bus": "PE_ABANCAY138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7470,7 +7410,6 @@
     "name": "PE_d_ARICOTA66",
     "bus": "PE_ARICOTA66",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7478,7 +7417,6 @@
     "name": "PE_d_AYAVIRI138",
     "bus": "PE_AYAVIRI138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7486,7 +7424,6 @@
     "name": "PE_d_AZANGARO138",
     "bus": "PE_AZANGARO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7494,7 +7431,6 @@
     "name": "PE_d_BOTIFLACA138",
     "bus": "PE_BOTIFLACA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7502,7 +7438,6 @@
     "name": "PE_d_C._ILO138",
     "bus": "PE_C._ILO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7510,7 +7445,6 @@
     "name": "PE_d_CACHIMAYO138",
     "bus": "PE_CACHIMAYO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7518,7 +7452,6 @@
     "name": "PE_d_CALLALI138",
     "bus": "PE_CALLALI138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7526,7 +7459,6 @@
     "name": "PE_d_CERROVERD138",
     "bus": "PE_CERROVERD138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7534,7 +7466,6 @@
     "name": "PE_d_COMBAPATA138",
     "bus": "PE_COMBAPATA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7542,7 +7473,6 @@
     "name": "PE_d_DOLORESPA138",
     "bus": "PE_DOLORESPA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7550,7 +7480,6 @@
     "name": "PE_d_CERROVERD220",
     "bus": "PE_CERROVERD220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7558,7 +7487,6 @@
     "name": "PE_d_JULIACA138",
     "bus": "PE_JULIACA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7566,7 +7494,6 @@
     "name": "PE_d_MACCHUPIC138",
     "bus": "PE_MACCHUPIC138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7574,7 +7501,6 @@
     "name": "PE_d_MOLLENDO138",
     "bus": "PE_MOLLENDO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7582,7 +7508,6 @@
     "name": "PE_d_MOQUEGUA138",
     "bus": "PE_MOQUEGUA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7590,7 +7515,6 @@
     "name": "PE_d_MOQUEGUA220",
     "bus": "PE_MOQUEGUA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7598,7 +7522,6 @@
     "name": "PE_d_PUNO138",
     "bus": "PE_PUNO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7606,7 +7529,6 @@
     "name": "PE_d_QUENCORO138",
     "bus": "PE_QUENCORO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7614,7 +7536,6 @@
     "name": "PE_d_SANTUARI138",
     "bus": "PE_SANTUARI138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7622,7 +7543,6 @@
     "name": "PE_d_SOCABAYA138",
     "bus": "PE_SOCABAYA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7630,7 +7550,6 @@
     "name": "PE_d_SPCC138",
     "bus": "PE_SPCC138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7638,7 +7557,6 @@
     "name": "PE_d_TACNA66",
     "bus": "PE_TACNA66",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7646,7 +7564,6 @@
     "name": "PE_d_TINTAYA138",
     "bus": "PE_TINTAYA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7654,7 +7571,6 @@
     "name": "PE_d_TOMASIRI66",
     "bus": "PE_TOMASIRI66",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7662,7 +7578,6 @@
     "name": "PE_d_TOQUEPALA138",
     "bus": "PE_TOQUEPALA138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7670,7 +7585,6 @@
     "name": "PE_d_REPARTICI138",
     "bus": "PE_REPARTICI138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7678,7 +7592,6 @@
     "name": "PE_d_SAN_GABAN138",
     "bus": "PE_SAN_GABAN138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7686,7 +7599,6 @@
     "name": "PE_d_MAZUCO_138",
     "bus": "PE_MAZUCO_138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7694,7 +7606,6 @@
     "name": "PE_d_PTO_MALDO138",
     "bus": "PE_PTO_MALDO138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7702,7 +7613,6 @@
     "name": "PE_d_SANRAFAEL138",
     "bus": "PE_SANRAFAEL138",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7710,7 +7620,6 @@
     "name": "PE_d_TINTAYA220",
     "bus": "PE_TINTAYA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7718,7 +7627,6 @@
     "name": "PE_d_LANINA220",
     "bus": "PE_LANINA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7726,7 +7634,6 @@
     "name": "PE_d_CACLIC220",
     "bus": "PE_CACLIC220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7734,7 +7641,6 @@
     "name": "PE_d_FRANCOIS_220",
     "bus": "PE_FRANCOIS_220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7742,7 +7648,6 @@
     "name": "PE_d_ORCOTUNA_220",
     "bus": "PE_ORCOTUNA_220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7750,7 +7655,6 @@
     "name": "PE_d_SHAHUINDO220",
     "bus": "PE_SHAHUINDO220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7758,7 +7662,6 @@
     "name": "PE_d_SAN_ROMAN220",
     "bus": "PE_SAN_ROMAN220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7766,7 +7669,6 @@
     "name": "PE_d_FELAM_220",
     "bus": "PE_FELAM_220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7774,7 +7676,6 @@
     "name": "PE_d_PARINAS_220",
     "bus": "PE_PARINAS_220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7782,7 +7683,6 @@
     "name": "PE_d_CHAVARRIA_60",
     "bus": "PE_CHAVARRIA_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7790,7 +7690,6 @@
     "name": "PE_d_NARANJAL_60",
     "bus": "PE_NARANJAL_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7798,7 +7697,6 @@
     "name": "PE_d_VENTANILLA60",
     "bus": "PE_VENTANILLA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7806,7 +7704,6 @@
     "name": "PE_d_OQUENDO_60",
     "bus": "PE_OQUENDO_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7814,7 +7711,6 @@
     "name": "PE_d_ZAPALLAL_60",
     "bus": "PE_ZAPALLAL_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7822,7 +7718,6 @@
     "name": "PE_d_PTE_PIEDRA60",
     "bus": "PE_PTE_PIEDRA60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7830,7 +7725,6 @@
     "name": "PE_d_HUARANGAL_60",
     "bus": "PE_HUARANGAL_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7838,7 +7732,6 @@
     "name": "PE_d_LOMERA_60",
     "bus": "PE_LOMERA_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7846,7 +7739,6 @@
     "name": "PE_d_BUJAMA_60",
     "bus": "PE_BUJAMA_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7854,7 +7746,6 @@
     "name": "PE_d_S_BARTOLO_60",
     "bus": "PE_S_BARTOLO_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7862,7 +7753,6 @@
     "name": "PE_d_APRADERAS_60",
     "bus": "PE_APRADERAS_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7870,7 +7760,6 @@
     "name": "PE_d_CHILCA_REP60",
     "bus": "PE_CHILCA_REP60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7878,7 +7767,6 @@
     "name": "PE_d_INDEPENDE_60",
     "bus": "PE_INDEPENDE_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7886,7 +7774,6 @@
     "name": "PE_d_PUEBLO_NUE60",
     "bus": "PE_PUEBLO_NUE60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7894,7 +7781,6 @@
     "name": "PE_d_N_NAZCA_60",
     "bus": "PE_N_NAZCA_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7902,7 +7788,6 @@
     "name": "PE_d_MARCONA_60",
     "bus": "PE_MARCONA_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7910,7 +7795,6 @@
     "name": "PE_d_MIRADOR_220",
     "bus": "PE_MIRADOR_220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7918,7 +7802,6 @@
     "name": "PE_d_MIRADOR_60",
     "bus": "PE_MIRADOR_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7926,7 +7809,6 @@
     "name": "PE_d_MOLLEPATA_69",
     "bus": "PE_MOLLEPATA_69",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7934,7 +7816,6 @@
     "name": "PE_d_HUANTA_69",
     "bus": "PE_HUANTA_69",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7942,7 +7823,6 @@
     "name": "PE_d_MACHAHUAY_69",
     "bus": "PE_MACHAHUAY_69",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7950,7 +7830,6 @@
     "name": "PE_d_COBRIZA_69",
     "bus": "PE_COBRIZA_69",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7958,7 +7837,6 @@
     "name": "PE_d_N_TUMBES220",
     "bus": "PE_N_TUMBES220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7966,7 +7844,6 @@
     "name": "PE_d_CHIRA220",
     "bus": "PE_CHIRA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7974,7 +7851,6 @@
     "name": "PE_d_MANCHAY220",
     "bus": "PE_MANCHAY220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7982,7 +7858,6 @@
     "name": "PE_d_MANCHAY60",
     "bus": "PE_MANCHAY60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7990,7 +7865,6 @@
     "name": "PE_d_PLANICIE60",
     "bus": "PE_PLANICIE60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -7998,7 +7872,6 @@
     "name": "PE_d_SANMIGUEL60",
     "bus": "PE_SANMIGUEL60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -8006,7 +7879,6 @@
     "name": "PE_d_POROMA220",
     "bus": "PE_POROMA220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -8014,7 +7886,6 @@
     "name": "PE_d_SJUAN60",
     "bus": "PE_SJUAN60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -8022,7 +7893,6 @@
     "name": "PE_d_JAEN_60",
     "bus": "PE_JAEN_60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -8030,7 +7900,6 @@
     "name": "PE_d_SAN_JOSE_220",
     "bus": "PE_SAN_JOSE_220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -8038,7 +7907,6 @@
     "name": "PE_d_STROSA_LDS60",
     "bus": "PE_STROSA_LDS60",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    },
    {
@@ -8046,7 +7914,6 @@
     "name": "PE_d_CHILOTA_220",
     "bus": "PE_CHILOTA_220",
     "lmax": "pe_lmax",
-    "fcost": 6000.0,
     "lossfactor": 0.01
    }
   ],

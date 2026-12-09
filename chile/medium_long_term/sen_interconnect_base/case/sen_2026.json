@@ -8,7 +8,7 @@
   "model_options": {
    "use_single_bus": false,
    "use_kirchhoff": true,
-   "demand_fail_cost": 0.0,
+   "demand_fail_cost": 467.2,
    "strict_storage_emin": true,
    "auto_scale": true,
    "scale_objective": 1000.0,
@@ -26434,974 +26434,835 @@
     "uid": 124,
     "name": "CL_Coronel066",
     "bus": 124,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 19,
     "name": "CL_Condores220",
     "bus": 19,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 85,
     "name": "CL_AJahuel110",
     "bus": 85,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 97,
     "name": "CL_Apoquindo110",
     "bus": 97,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 28,
     "name": "CL_Domeyko220",
     "bus": 28,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 6,
     "name": "CL_Arica066",
     "bus": 6,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 174,
     "name": "CL_Rahue220",
     "bus": 174,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 176,
     "name": "CL_Rancagua154",
     "bus": 176,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 177,
     "name": "CL_Rapel220",
     "bus": 177,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 98,
     "name": "CL_ASanta110",
     "bus": 98,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 52,
     "name": "CL_Maitencillo110",
     "bus": 52,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 178,
     "name": "CL_Renca110",
     "bus": 178,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 166,
     "name": "CL_PMontt220",
     "bus": 166,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 1,
     "name": "CL_AltoNorte110",
     "bus": 1,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 93,
     "name": "CL_Ancoa220",
     "bus": 93,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 111,
     "name": "CL_Chiloe110",
     "bus": 111,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 35,
     "name": "CL_ElPenon110",
     "bus": 35,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 121,
     "name": "CL_Concepcion066",
     "bus": 121,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 90,
     "name": "CL_Almendros110",
     "bus": 90,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 4,
     "name": "CL_Angamos220",
     "bus": 4,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 105,
     "name": "CL_Charrua154",
     "bus": 105,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 5,
     "name": "CL_Antofagasta110",
     "bus": 5,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 82,
     "name": "CL_TO_Enlace220",
     "bus": 82,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 70,
     "name": "CL_Paposo220",
     "bus": 70,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 7,
     "name": "CL_Atacama220_BP1",
     "bus": 7,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 8,
     "name": "CL_Barriles220",
     "bus": 8,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 170,
     "name": "CL_PPeuco110",
     "bus": 170,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 108,
     "name": "CL_Chena110",
     "bus": 108,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 92,
     "name": "CL_AMelipilla220",
     "bus": 92,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 66,
     "name": "CL_Ohiggins220_BP1",
     "bus": 66,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 200,
     "name": "CL_Torquemada110",
     "bus": 200,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 104,
     "name": "CL_Charrua066",
     "bus": 104,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 100,
     "name": "CL_Buin110",
     "bus": 100,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 191,
     "name": "CL_SVicente154",
     "bus": 191,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 20,
     "name": "CL_CPinto220",
     "bus": 20,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 51,
     "name": "CL_LVilos220",
     "bus": 51,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 160,
     "name": "CL_PCortes154",
     "bus": 160,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 217,
     "name": "CL_Calama220",
     "bus": 217,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 149,
     "name": "CL_Molinos110",
     "bus": 149,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 11,
     "name": "CL_Cardones110",
     "bus": 11,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 155,
     "name": "CL_Pachacama110",
     "bus": 155,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 144,
     "name": "CL_LVegas110",
     "bus": 144,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 133,
     "name": "CL_Horcones066",
     "bus": 133,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 12,
     "name": "CL_Cardones220",
     "bus": 12,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 171,
     "name": "CL_Quillota110",
     "bus": 171,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 165,
     "name": "CL_Pid-Pid110",
     "bus": 165,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 159,
     "name": "CL_Parral154",
     "bus": 159,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 26,
     "name": "CL_DArica066",
     "bus": 26,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 68,
     "name": "CL_PAlmonte110",
     "bus": 68,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 36,
     "name": "CL_Esmeralda110",
     "bus": 36,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 187,
     "name": "CL_SCristobal110",
     "bus": 187,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 140,
     "name": "CL_Linares154",
     "bus": 140,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 13,
     "name": "CL_Chacaya220",
     "bus": 13,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 168,
     "name": "CL_Polpaico220",
     "bus": 168,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 128,
     "name": "CL_ElSalto110",
     "bus": 128,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 122,
     "name": "CL_Concepcion154",
     "bus": 122,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 110,
     "name": "CL_Chillan154",
     "bus": 110,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 199,
     "name": "CL_Tinguiririca154",
     "bus": 199,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 232,
     "name": "CL_Farellon220",
     "bus": 232,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 193,
     "name": "CL_Temuco066",
     "bus": 193,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 113,
     "name": "CL_Cholguan220",
     "bus": 113,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 112,
     "name": "CL_Cholguan066",
     "bus": 112,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 204,
     "name": "CL_Valdivia220",
     "bus": 204,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 14,
     "name": "CL_Chuquicamata100",
     "bus": 14,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 15,
     "name": "CL_Chuquicamata220",
     "bus": 15,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 115,
     "name": "CL_Cipreses154",
     "bus": 115,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 116,
     "name": "CL_Ciruelos220",
     "bus": 116,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 154,
     "name": "CL_Ochagavia110",
     "bus": 154,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 120,
     "name": "CL_Colbun220",
     "bus": 120,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 17,
     "name": "CL_Collahuasi220",
     "bus": 17,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 123,
     "name": "CL_Constitucion066",
     "bus": 123,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 131,
     "name": "CL_Florida110",
     "bus": 131,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 179,
     "name": "CL_RioTolten220",
     "bus": 179,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 127,
     "name": "CL_Duqueco220",
     "bus": 127,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 141,
     "name": "CL_LoAguirre220",
     "bus": 141,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 136,
     "name": "CL_Itahue154",
     "bus": 136,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 24,
     "name": "CL_DAlmagro110",
     "bus": 24,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 126,
     "name": "CL_Degan110",
     "bus": 126,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 27,
     "name": "CL_Desalant110",
     "bus": 27,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 162,
     "name": "CL_Petroquim154",
     "bus": 162,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 56,
     "name": "CL_Mejillones110",
     "bus": 56,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 34,
     "name": "CL_ElNegro110",
     "bus": 34,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 18,
     "name": "CL_Conchi220",
     "bus": 18,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 32,
     "name": "CL_ElCobre220",
     "bus": 32,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 146,
     "name": "CL_Malloa154",
     "bus": 146,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 221,
     "name": "CL_Encuentro220",
     "bus": 221,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 205,
     "name": "CL_Ventanas110",
     "bus": 205,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 229,
     "name": "CL_Escondida220",
     "bus": 229,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 203,
     "name": "CL_Tuniche154_II",
     "bus": 203,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 132,
     "name": "CL_Fopaco154",
     "bus": 132,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 71,
     "name": "CL_PAzucar110",
     "bus": 71,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 156,
     "name": "CL_Paine154",
     "bus": 156,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 39,
     "name": "CL_Huasco110",
     "bus": 39,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 45,
     "name": "CL_LaNegra110",
     "bus": 45,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 40,
     "name": "CL_Kapatur220_BP1",
     "bus": 40,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 91,
     "name": "CL_Almendros220",
     "bus": 91,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 164,
     "name": "CL_Pichirropulli220",
     "bus": 164,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 143,
     "name": "CL_LoEspejo110",
     "bus": 143,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 190,
     "name": "CL_StaRosa110",
     "bus": 190,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 41,
     "name": "CL_Laberinto220",
     "bus": 41,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 43,
     "name": "CL_LaCruz220",
     "bus": 43,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 44,
     "name": "CL_Lagunas220",
     "bus": 44,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 138,
     "name": "CL_Lagunillas220",
     "bus": 138,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 106,
     "name": "CL_Charrua220",
     "bus": 106,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 189,
     "name": "CL_SJavier066",
     "bus": 189,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 139,
     "name": "CL_Lautaro066",
     "bus": 139,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 117,
     "name": "CL_CNavia110",
     "bus": 117,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 33,
     "name": "CL_ElLoa220",
     "bus": 33,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 54,
     "name": "CL_Mantos220",
     "bus": 54,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 53,
     "name": "CL_Maitencillo220",
     "bus": 53,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 148,
     "name": "CL_Miraflores110",
     "bus": 148,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 147,
     "name": "CL_Maule154",
     "bus": 147,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 101,
     "name": "CL_Candelaria220",
     "bus": 101,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 118,
     "name": "CL_CNavia220",
     "bus": 118,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 65,
     "name": "CL_Oeste220",
     "bus": 65,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 227,
     "name": "CL_OGP1220",
     "bus": 227,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 67,
     "name": "CL_Palestina220",
     "bus": 67,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 87,
     "name": "CL_AJahuel220",
     "bus": 87,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 158,
     "name": "CL_Pangue220",
     "bus": 158,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 210,
     "name": "CL_Chiloe220",
     "bus": 210,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 134,
     "name": "CL_Hualpen154",
     "bus": 134,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 150,
     "name": "CL_Mulchen220",
     "bus": 150,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 192,
     "name": "CL_Talca066",
     "bus": 192,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 231,
     "name": "CL_Puri220",
     "bus": 231,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 196,
     "name": "CL_Tilcoco154",
     "bus": 196,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 172,
     "name": "CL_Quillota220",
     "bus": 172,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 173,
     "name": "CL_Quintero220",
     "bus": 173,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 21,
     "name": "CL_Crucero220",
     "bus": 21,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 188,
     "name": "CL_SFcoMost066",
     "bus": 188,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 77,
     "name": "CL_Salar220",
     "bus": 77,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 184,
     "name": "CL_Sauzal110_BP1",
     "bus": 184,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 228,
     "name": "CL_Sulfuros220",
     "bus": 228,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 72,
     "name": "CL_PAzucar220",
     "bus": 72,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 73,
     "name": "CL_PColorada220",
     "bus": 73,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 81,
     "name": "CL_Tarapaca220",
     "bus": 81,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 195,
     "name": "CL_Teno154",
     "bus": 195,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 225,
     "name": "CL_NuevaCentinela220",
     "bus": 225,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 84,
     "name": "CL_Tocopilla220_BP1",
     "bus": 84,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    },
    {
     "uid": 230,
     "name": "CL_Jadresic220",
     "bus": 230,
-    "lmax": "cl_lmax",
-    "fcost": 467.2
+    "lmax": "cl_lmax"
    }
   ],
   "capacity_profile_array": [],

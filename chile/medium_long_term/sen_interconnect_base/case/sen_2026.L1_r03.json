@@ -8,7 +8,7 @@
   "model_options": {
    "use_single_bus": false,
    "use_kirchhoff": false,
-   "demand_fail_cost": 0.0,
+   "demand_fail_cost": 467.2,
    "strict_storage_emin": true,
    "auto_scale": true,
    "scale_objective": 1000.0,
@@ -22203,7 +22203,6 @@
     "name": "CL_Coronel066",
     "bus": 124,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22211,7 +22210,6 @@
     "name": "CL_Condores220",
     "bus": 19,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22219,7 +22217,6 @@
     "name": "CL_AJahuel110",
     "bus": 85,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22227,7 +22224,6 @@
     "name": "CL_Apoquindo110",
     "bus": 85,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22235,7 +22231,6 @@
     "name": "CL_Domeyko220",
     "bus": 2,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22243,7 +22238,6 @@
     "name": "CL_Arica066",
     "bus": 6,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22251,7 +22245,6 @@
     "name": "CL_Rahue220",
     "bus": 174,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22259,7 +22252,6 @@
     "name": "CL_Rancagua154",
     "bus": 160,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22267,7 +22259,6 @@
     "name": "CL_Rapel220",
     "bus": 177,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22275,7 +22266,6 @@
     "name": "CL_ASanta110",
     "bus": 98,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22283,7 +22273,6 @@
     "name": "CL_Maitencillo110",
     "bus": 52,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22291,7 +22280,6 @@
     "name": "CL_Renca110",
     "bus": 178,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22299,7 +22287,6 @@
     "name": "CL_PMontt220",
     "bus": 166,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22307,7 +22294,6 @@
     "name": "CL_AltoNorte110",
     "bus": 1,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22315,7 +22301,6 @@
     "name": "CL_Ancoa220",
     "bus": 93,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22323,7 +22308,6 @@
     "name": "CL_Chiloe110",
     "bus": 111,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22331,7 +22315,6 @@
     "name": "CL_ElPenon110",
     "bus": 35,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22339,7 +22322,6 @@
     "name": "CL_Concepcion066",
     "bus": 121,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22347,7 +22329,6 @@
     "name": "CL_Almendros110",
     "bus": 85,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22355,7 +22336,6 @@
     "name": "CL_Angamos220",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22363,7 +22343,6 @@
     "name": "CL_Charrua154",
     "bus": 105,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22371,7 +22350,6 @@
     "name": "CL_Antofagasta110",
     "bus": 5,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22379,7 +22357,6 @@
     "name": "CL_TO_Enlace220",
     "bus": 55,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22387,7 +22364,6 @@
     "name": "CL_Paposo220",
     "bus": 70,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22395,7 +22371,6 @@
     "name": "CL_Atacama220_BP1",
     "bus": 7,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22403,7 +22378,6 @@
     "name": "CL_Barriles220",
     "bus": 8,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22411,7 +22385,6 @@
     "name": "CL_PPeuco110",
     "bus": 170,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22419,7 +22392,6 @@
     "name": "CL_Chena110",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22427,7 +22399,6 @@
     "name": "CL_AMelipilla220",
     "bus": 92,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22435,7 +22406,6 @@
     "name": "CL_Ohiggins220_BP1",
     "bus": 7,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22443,7 +22413,6 @@
     "name": "CL_Torquemada110",
     "bus": 98,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22451,7 +22420,6 @@
     "name": "CL_Charrua066",
     "bus": 104,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22459,7 +22427,6 @@
     "name": "CL_Buin110",
     "bus": 100,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22467,7 +22434,6 @@
     "name": "CL_SVicente154",
     "bus": 122,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22475,7 +22441,6 @@
     "name": "CL_CPinto220",
     "bus": 20,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22483,7 +22448,6 @@
     "name": "CL_LVilos220",
     "bus": 42,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22491,7 +22455,6 @@
     "name": "CL_PCortes154",
     "bus": 160,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22499,7 +22462,6 @@
     "name": "CL_Calama220",
     "bus": 55,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22507,7 +22469,6 @@
     "name": "CL_Molinos110",
     "bus": 149,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22515,7 +22476,6 @@
     "name": "CL_Cardones110",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22523,7 +22483,6 @@
     "name": "CL_Pachacama110",
     "bus": 144,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22531,7 +22490,6 @@
     "name": "CL_LVegas110",
     "bus": 144,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22539,7 +22497,6 @@
     "name": "CL_Horcones066",
     "bus": 133,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22547,7 +22504,6 @@
     "name": "CL_Cardones220",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22555,7 +22511,6 @@
     "name": "CL_Quillota110",
     "bus": 144,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22563,7 +22518,6 @@
     "name": "CL_Pid-Pid110",
     "bus": 165,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22571,7 +22525,6 @@
     "name": "CL_Parral154",
     "bus": 159,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22579,7 +22532,6 @@
     "name": "CL_DArica066",
     "bus": 26,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22587,7 +22539,6 @@
     "name": "CL_PAlmonte110",
     "bus": 68,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22595,7 +22546,6 @@
     "name": "CL_Esmeralda110",
     "bus": 36,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22603,7 +22553,6 @@
     "name": "CL_SCristobal110",
     "bus": 85,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22611,7 +22560,6 @@
     "name": "CL_Linares154",
     "bus": 140,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22619,7 +22567,6 @@
     "name": "CL_Chacaya220",
     "bus": 13,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22627,7 +22574,6 @@
     "name": "CL_Polpaico220",
     "bus": 168,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22635,7 +22581,6 @@
     "name": "CL_ElSalto110",
     "bus": 85,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22643,7 +22588,6 @@
     "name": "CL_Concepcion154",
     "bus": 122,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22651,7 +22595,6 @@
     "name": "CL_Chillan154",
     "bus": 110,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22659,7 +22602,6 @@
     "name": "CL_Tinguiririca154",
     "bus": 199,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22667,7 +22609,6 @@
     "name": "CL_Farellon220",
     "bus": 7,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22675,7 +22616,6 @@
     "name": "CL_Temuco066",
     "bus": 193,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22683,7 +22623,6 @@
     "name": "CL_Cholguan220",
     "bus": 113,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22691,7 +22630,6 @@
     "name": "CL_Cholguan066",
     "bus": 112,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22699,7 +22637,6 @@
     "name": "CL_Valdivia220",
     "bus": 204,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22707,7 +22644,6 @@
     "name": "CL_Chuquicamata100",
     "bus": 14,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22715,7 +22651,6 @@
     "name": "CL_Chuquicamata220",
     "bus": 55,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22723,7 +22658,6 @@
     "name": "CL_Cipreses154",
     "bus": 115,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22731,7 +22665,6 @@
     "name": "CL_Ciruelos220",
     "bus": 163,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22739,7 +22672,6 @@
     "name": "CL_Ochagavia110",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22747,7 +22679,6 @@
     "name": "CL_Colbun220",
     "bus": 120,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22755,7 +22686,6 @@
     "name": "CL_Collahuasi220",
     "bus": 17,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22763,7 +22693,6 @@
     "name": "CL_Constitucion066",
     "bus": 123,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22771,7 +22700,6 @@
     "name": "CL_Florida110",
     "bus": 131,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22779,7 +22707,6 @@
     "name": "CL_RioTolten220",
     "bus": 179,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22787,7 +22714,6 @@
     "name": "CL_Duqueco220",
     "bus": 95,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22795,7 +22721,6 @@
     "name": "CL_LoAguirre220",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22803,7 +22728,6 @@
     "name": "CL_Itahue154",
     "bus": 136,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22811,7 +22735,6 @@
     "name": "CL_DAlmagro110",
     "bus": 24,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22819,7 +22742,6 @@
     "name": "CL_Degan110",
     "bus": 111,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22827,7 +22749,6 @@
     "name": "CL_Desalant110",
     "bus": 27,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22835,7 +22756,6 @@
     "name": "CL_Petroquim154",
     "bus": 122,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22843,7 +22763,6 @@
     "name": "CL_Mejillones110",
     "bus": 56,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22851,7 +22770,6 @@
     "name": "CL_ElNegro110",
     "bus": 1,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22859,7 +22777,6 @@
     "name": "CL_Conchi220",
     "bus": 18,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22867,7 +22784,6 @@
     "name": "CL_ElCobre220",
     "bus": 32,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22875,7 +22791,6 @@
     "name": "CL_Malloa154",
     "bus": 160,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22883,7 +22798,6 @@
     "name": "CL_Encuentro220",
     "bus": 221,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22891,7 +22805,6 @@
     "name": "CL_Ventanas110",
     "bus": 98,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22899,7 +22812,6 @@
     "name": "CL_Escondida220",
     "bus": 2,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22907,7 +22819,6 @@
     "name": "CL_Tuniche154_II",
     "bus": 160,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22915,7 +22826,6 @@
     "name": "CL_Fopaco154",
     "bus": 122,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22923,7 +22833,6 @@
     "name": "CL_PAzucar110",
     "bus": 71,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22931,7 +22840,6 @@
     "name": "CL_Paine154",
     "bus": 86,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22939,7 +22847,6 @@
     "name": "CL_Huasco110",
     "bus": 52,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22947,7 +22854,6 @@
     "name": "CL_LaNegra110",
     "bus": 1,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22955,7 +22861,6 @@
     "name": "CL_Kapatur220_BP1",
     "bus": 40,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22963,7 +22868,6 @@
     "name": "CL_Almendros220",
     "bus": 91,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22971,7 +22875,6 @@
     "name": "CL_Pichirropulli220",
     "bus": 163,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22979,7 +22882,6 @@
     "name": "CL_LoEspejo110",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22987,7 +22889,6 @@
     "name": "CL_StaRosa110",
     "bus": 85,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -22995,7 +22896,6 @@
     "name": "CL_Laberinto220",
     "bus": 32,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23003,7 +22903,6 @@
     "name": "CL_LaCruz220",
     "bus": 55,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23011,7 +22910,6 @@
     "name": "CL_Lagunas220",
     "bus": 17,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23019,7 +22917,6 @@
     "name": "CL_Lagunillas220",
     "bus": 122,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23027,7 +22924,6 @@
     "name": "CL_Charrua220",
     "bus": 106,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23035,7 +22931,6 @@
     "name": "CL_SJavier066",
     "bus": 189,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23043,7 +22938,6 @@
     "name": "CL_Lautaro066",
     "bus": 139,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23051,7 +22945,6 @@
     "name": "CL_CNavia110",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23059,7 +22952,6 @@
     "name": "CL_ElLoa220",
     "bus": 55,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23067,7 +22959,6 @@
     "name": "CL_Mantos220",
     "bus": 13,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23075,7 +22966,6 @@
     "name": "CL_Maitencillo220",
     "bus": 53,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23083,7 +22973,6 @@
     "name": "CL_Miraflores110",
     "bus": 98,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23091,7 +22980,6 @@
     "name": "CL_Maule154",
     "bus": 147,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23099,7 +22987,6 @@
     "name": "CL_Candelaria220",
     "bus": 101,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23107,7 +22994,6 @@
     "name": "CL_CNavia220",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23115,7 +23001,6 @@
     "name": "CL_Oeste220",
     "bus": 65,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23123,7 +23008,6 @@
     "name": "CL_OGP1220",
     "bus": 2,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23131,7 +23015,6 @@
     "name": "CL_Palestina220",
     "bus": 67,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23139,7 +23022,6 @@
     "name": "CL_AJahuel220",
     "bus": 87,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23147,7 +23029,6 @@
     "name": "CL_Pangue220",
     "bus": 158,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23155,7 +23036,6 @@
     "name": "CL_Chiloe220",
     "bus": 102,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23163,7 +23043,6 @@
     "name": "CL_Hualpen154",
     "bus": 122,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23171,7 +23050,6 @@
     "name": "CL_Mulchen220",
     "bus": 150,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23179,7 +23057,6 @@
     "name": "CL_Talca066",
     "bus": 192,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23187,7 +23064,6 @@
     "name": "CL_Puri220",
     "bus": 2,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23195,7 +23071,6 @@
     "name": "CL_Tilcoco154",
     "bus": 160,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23203,7 +23078,6 @@
     "name": "CL_Quillota220",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23211,7 +23085,6 @@
     "name": "CL_Quintero220",
     "bus": 173,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23219,7 +23092,6 @@
     "name": "CL_Crucero220",
     "bus": 55,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23227,7 +23099,6 @@
     "name": "CL_SFcoMost066",
     "bus": 188,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23235,7 +23106,6 @@
     "name": "CL_Salar220",
     "bus": 55,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23243,7 +23113,6 @@
     "name": "CL_Sauzal110_BP1",
     "bus": 184,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23251,7 +23120,6 @@
     "name": "CL_Sulfuros220",
     "bus": 2,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23259,7 +23127,6 @@
     "name": "CL_PAzucar220",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23267,7 +23134,6 @@
     "name": "CL_PColorada220",
     "bus": 12,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23275,7 +23141,6 @@
     "name": "CL_Tarapaca220",
     "bus": 17,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23283,7 +23148,6 @@
     "name": "CL_Teno154",
     "bus": 195,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23291,7 +23155,6 @@
     "name": "CL_NuevaCentinela220",
     "bus": 32,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23299,7 +23162,6 @@
     "name": "CL_Tocopilla220_BP1",
     "bus": 84,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    },
    {
@@ -23307,7 +23169,6 @@
     "name": "CL_Jadresic220",
     "bus": 230,
     "lmax": "cl_lmax",
-    "fcost": 467.2,
     "lossfactor": 0.01
    }
   ],

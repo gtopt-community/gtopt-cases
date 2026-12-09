@@ -8,7 +8,7 @@
   "model_options": {
    "use_single_bus": false,
    "use_kirchhoff": true,
-   "demand_fail_cost": 0.0,
+   "demand_fail_cost": 1000.0,
    "strict_storage_emin": true,
    "auto_scale": true,
    "scale_objective": 1000.0,
@@ -2198,7 +2198,6 @@
     "name": "BO_D_ARB115",
     "bus": "BO_ARB115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2206,7 +2205,6 @@
     "name": "BO_D_ARB230",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2214,7 +2212,6 @@
     "name": "BO_D_ARJ069",
     "bus": "BO_ARJ069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2222,7 +2219,6 @@
     "name": "BO_D_ARO115",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2230,7 +2226,6 @@
     "name": "BO_D_BEL230",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2238,7 +2233,6 @@
     "name": "BO_D_BRE069",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2246,7 +2240,6 @@
     "name": "BO_D_BRE115",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2254,7 +2247,6 @@
     "name": "BO_D_CAR230",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2262,7 +2254,6 @@
     "name": "BO_D_CAT069",
     "bus": "BO_CAT069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2270,7 +2261,6 @@
     "name": "BO_D_CAT115",
     "bus": "BO_CAT115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2278,7 +2268,6 @@
     "name": "BO_D_CHI230",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2286,7 +2275,6 @@
     "name": "BO_D_CHL069",
     "bus": "BO_CHL069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2294,7 +2282,6 @@
     "name": "BO_D_CHS115",
     "bus": "BO_CHS115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2302,7 +2289,6 @@
     "name": "BO_D_CRN115",
     "bus": "BO_CHS115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2310,7 +2296,6 @@
     "name": "BO_D_CUM115",
     "bus": "BO_CUM115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2318,7 +2303,6 @@
     "name": "BO_D_DDI069",
     "bus": "BO_DDI069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2326,7 +2310,6 @@
     "name": "BO_D_EPO115",
     "bus": "BO_EPO115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2334,7 +2317,6 @@
     "name": "BO_D_GCH069",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2342,7 +2324,6 @@
     "name": "BO_D_GUA230",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2350,7 +2331,6 @@
     "name": "BO_D_IRP115",
     "bus": "BO_SAC115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2358,7 +2338,6 @@
     "name": "BO_D_JER115",
     "bus": "BO_JER115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2366,7 +2345,6 @@
     "name": "BO_D_KAR069",
     "bus": "BO_DDI069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2374,7 +2352,6 @@
     "name": "BO_D_KEN115",
     "bus": "BO_KEN115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2382,7 +2359,6 @@
     "name": "BO_D_LCA230",
     "bus": "BO_TAJ115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2390,7 +2366,6 @@
     "name": "BO_D_LIT115",
     "bus": "BO_LIT230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2398,7 +2373,6 @@
     "name": "BO_D_LIT230",
     "bus": "BO_LIT230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2406,7 +2380,6 @@
     "name": "BO_D_LUC115",
     "bus": "BO_CAT115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2414,7 +2387,6 @@
     "name": "BO_D_MAZ230",
     "bus": "BO_CUM115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2422,7 +2394,6 @@
     "name": "BO_D_MOX115",
     "bus": "BO_MOX115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2430,7 +2401,6 @@
     "name": "BO_D_OCU115",
     "bus": "BO_OCU115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2438,7 +2408,6 @@
     "name": "BO_D_PAG115",
     "bus": "BO_VIN230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2446,7 +2415,6 @@
     "name": "BO_D_PAY115",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2454,7 +2422,6 @@
     "name": "BO_D_PCA115",
     "bus": "BO_CUM115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2462,7 +2429,6 @@
     "name": "BO_D_PLA115",
     "bus": "BO_EPO115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2470,7 +2436,6 @@
     "name": "BO_D_POR069",
     "bus": "BO_TEL069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2478,7 +2443,6 @@
     "name": "BO_D_POT069",
     "bus": "BO_DDI069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2486,7 +2450,6 @@
     "name": "BO_D_POT115",
     "bus": "BO_EPO115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2494,7 +2457,6 @@
     "name": "BO_D_PRA115",
     "bus": "BO_PRA115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2502,7 +2464,6 @@
     "name": "BO_D_PUN069",
     "bus": "BO_PUN069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2510,7 +2471,6 @@
     "name": "BO_D_QOL115",
     "bus": "BO_QOL115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2518,7 +2478,6 @@
     "name": "BO_D_SAC115",
     "bus": "BO_SAC115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2526,7 +2485,6 @@
     "name": "BO_D_SAL115",
     "bus": "BO_SAL115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2534,7 +2492,6 @@
     "name": "BO_D_SAN115",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2542,7 +2499,6 @@
     "name": "BO_D_SBO115",
     "bus": "BO_YUC115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2550,7 +2506,6 @@
     "name": "BO_D_SBU115",
     "bus": "BO_SBU115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2558,7 +2513,6 @@
     "name": "BO_D_SJO115",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2566,7 +2520,6 @@
     "name": "BO_D_SJU115",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2574,7 +2527,6 @@
     "name": "BO_D_SUC069",
     "bus": "BO_ARJ069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2582,7 +2534,6 @@
     "name": "BO_D_SUC115",
     "bus": "BO_SUC230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2590,7 +2541,6 @@
     "name": "BO_D_TAJ115",
     "bus": "BO_TAJ115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2598,7 +2548,6 @@
     "name": "BO_D_TEL069",
     "bus": "BO_TEL069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2606,7 +2555,6 @@
     "name": "BO_D_THU069",
     "bus": "BO_THU069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2614,7 +2562,6 @@
     "name": "BO_D_TRI115",
     "bus": "BO_PRA115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2622,7 +2569,6 @@
     "name": "BO_D_TRN115",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2630,7 +2576,6 @@
     "name": "BO_D_URU069",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2638,7 +2583,6 @@
     "name": "BO_D_URU115",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2646,7 +2590,6 @@
     "name": "BO_D_UYU230",
     "bus": "BO_LIT230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2654,7 +2597,6 @@
     "name": "BO_D_VHE115",
     "bus": "BO_VHE115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2662,7 +2604,6 @@
     "name": "BO_D_VIN069",
     "bus": "BO_VIN069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2670,7 +2611,6 @@
     "name": "BO_D_VIN115",
     "bus": "BO_VIN069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2678,7 +2618,6 @@
     "name": "BO_D_VTU230",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2686,7 +2625,6 @@
     "name": "BO_D_WAR115",
     "bus": "BO_BEL230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2694,7 +2632,6 @@
     "name": "BO_D_YAG069",
     "bus": "BO_YAG069",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2702,7 +2639,6 @@
     "name": "BO_D_YAP230",
     "bus": "BO_MGO230",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    },
    {
@@ -2710,7 +2646,6 @@
     "name": "BO_D_YUC115",
     "bus": "BO_YUC115",
     "lmax": "bo_lmax",
-    "fcost": 1000.0,
     "lossfactor": 0.01
    }
   ],
