@@ -48,6 +48,62 @@ three network models compare on the same system.
   peak and the minimum hour; per block a demand factor and the wind,
   solar and hydro availability.
 
+## How the case is built
+
+`gridrecon2gtopt build --config source/sea.json` turns public layers
+into the gtopt case in these steps (assumptions in
+[Assumptions](#assumptions), sources in [Sources](#sources)):
+
+1. **Backbone.**  Substations, 23 / 33 kV lines and their ratings from
+   the CNE AMEBA model of the 2022-26 SSMM tariff study; impedances
+   from the 2018-22 line table; 33/23 kV transformers at Baguales and
+   Aysén.  The 33 kV lines that carry rural feeders are cut into 10 km
+   sections so each feeder hangs from its nearest tap.
+2. **Plants.**  Every unit of the SEA from the CNE installed-capacity
+   table (technology, MW), placed at its substation or, for the
+   embedded plants, at the nearest feeder bus.  Diesel cost from the
+   CNE 2024 fuel workbook (litres per MWh × 1 USD/l + 12 USD/MWh).
+3. **Distribution transformers.**  The 3 457 Edelaysén transformers of
+   the SEC layer (kVA, pole coordinates, feeder id), kept for the 12
+   feeders of the SEA; customers per transformer from the aggregated
+   `Empalme` layer.  1 743 of them carry load.
+4. **Feeder routes.**  For each feeder, a Steiner tree over the
+   OpenStreetMap road graph joins its transformers to the feeding
+   substation; every tree edge becomes a line, every junction a bus
+   (2 891 buses in all).
+5. **Conductors.**  Each section is sized by the kVA downstream of it
+   (design factor 0.6) from the conductor sizes that dominate the SEC
+   VNR inventory of Edelaysén.
+6. **Loads.**  The 2024 regulated sales of each comuna group (CNE
+   Energía Abierta) are spread over its transformers: low-voltage
+   energy by customers, high-voltage energy by the kVA of dedicated
+   transformers; power factor 0.95.
+7. **Blocks.**  The hourly year 2024 (the AMEBA 2020 hourly demand
+   shape scaled to the CNE daily gross generation; the AMEBA wind and
+   solar shapes scaled to the CNE daily energy; hydro from the CNE
+   daily hydro energy) is grouped by k-means into 20 blocks, plus the
+   peak and the minimum hour as one-hour blocks (`source/sea_blocks.csv`).
+8. **Variants.**  The same network is written as the mixed DC +
+   LinDistFlow case, the all-LinDistFlow case and the 23-bus DC
+   equivalent (see [Network variants](#network-variants)).
+9. **Calibration and validation.**  The loads are scaled so that the
+   model serves the published regulated sales; `gridrecon2gtopt
+   validate` compares energy, peak and losses with the published
+   system totals (`source/sea_published.json`).
+
+![The SEA network](figures/sea_network_map.png)
+
+*The SEA network (backbone and the 12 reconstructed feeders) on
+geographic coordinates.*
+
+![Coyhaique network on OpenStreetMap](figures/coyhaique_network_osm.png)
+
+*Coyhaique: 23 kV and 33 kV backbone, the eight Coyhaique feeders
+(23 kV; transformers sized by kVA, with count and total MVA per feeder)
+and the substations over an OpenStreetMap base map.  The secondary
+voltage 0.4 kV (380/220 V) is the Chilean standard, assumed: the SEC
+layer gives only kVA.*
+
 ## Network variants
 
 | File | Variant | Transmission | Feeders | Size |
@@ -108,6 +164,31 @@ LP sizes: the mixed and all-LinDistFlow variants are one LP of about
 1.42 M columns and 0.95 M rows (minutes with HiGHS on one core); the DC
 equivalent about 11 k columns and 3 k rows.  Any LP solver plugin works
 (`gtopt --solvers`); HiGHS is the open-source reference.
+
+## Operation results (HiGHS)
+
+Made from the gtopt v1.3.0 results of this case solved with HiGHS (open
+source): dispatch and demand of the mixed variant, marginal costs (bus
+duals) of the DC-equivalent variant, which has losses.  The figure
+labels are in Spanish.
+
+![Operation 2024 by block](figures/sea_operation_2024.png)
+
+*Year 2024 in the 22 representative blocks, sorted by demand (block
+width = hours of the year): dispatch by technology and total demand
+[MW], marginal cost at Tehuelche and its range over the 23 backbone
+buses [USD/MWh], and annual energy: generation 170.4 GWh (hydro 55 %,
+diesel 38 %, wind 4 %, solar 3 %), demand 161.4 GWh, losses 9.0 GWh;
+demand-weighted marginal cost at Tehuelche 264 USD/MWh (diesel sets
+the price almost every hour).*
+
+![Typical day by season](figures/sea_typical_day_by_season.png)
+
+*Typical day per season (December–February summer, …), built from the
+same block results: each hour of 2024 takes the result of its block
+(the k-means assignment of the build, same seed), averaged by hour of
+day within each season.  The hourly shape therefore comes from the
+block assignment, not from an hourly solve.*
 
 ## Known limitations
 

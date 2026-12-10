@@ -15,6 +15,14 @@ Each release states the minimum gtopt version its cases need.
 
 ## [Unreleased]
 
+### Added
+
+- **aysen_sea: figures and how the case is built.**  The README gets a
+  step-by-step description of the `gridrecon2gtopt` build, a network map
+  of the SEA, a Coyhaique map on OpenStreetMap with nominal voltages per
+  feeder and transformer, and the 2024 operation (by block and a typical
+  day per season) from the HiGHS results.  `case/` unchanged.
+
 ### Changed
 
 - **`demand_fail_cost` now carries the PLP falla cost (VOLL); was 0.**
