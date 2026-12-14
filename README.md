@@ -6,7 +6,7 @@ OPF to a 23-year hydrothermal SDDP, the transmission planning bases of
 the Chilean system operator and a transmission + distribution model of
 the Aysén medium-size system, built from data published by system operators
 and research groups, plus standard benchmark systems.  Needs gtopt
-**1.1.0 or later**
+**1.4.0 or later** (large case JSONs are `<name>.json.zst`)
 ([releases](https://github.com/gtopt-community/gtopt/releases)).
 
 > [!WARNING]
@@ -159,20 +159,28 @@ cat README.md                             # the exact gtopt command to run it
 ## Releases
 
 The current release is
-[**1.0.0**](https://github.com/gtopt-community/gtopt-cases/releases/tag/v1.0.0)
-(2026-11-20), the first public release.  It brings 41 cases from six
-countries and needs gtopt **1.1.0 or later**:
+[**1.4.0**](https://github.com/gtopt-community/gtopt-cases/releases/tag/v1.4.0)
+(2026-12-14), numbered after the gtopt release it goes with.  It brings
+94 cases (and 14 source-only CEN days) and needs gtopt **1.4.0 or
+later**:
 
-- 🇦🇺 **Australia**: 1 weekly dispatch of the NEM (AEMO ISP 2026, Step Change);
+- 🇦🇺 **Australia**: 4 weekly dispatches of the NEM, one per season of
+  2027, and 2 expansion-planning cases (AEMO ISP 2026, Step Change);
+- 🇧🇴 **Bolivia**: 1 annual production cost with unit commitment and 1
+  SDDP base (CNDC);
 - 🇨🇱 **Chile**: 14 weekly unit commitments from the CEN daily operation
-  programmes, 3 SDDP cases of 2, 5 and 23 years with the Laja and Maule
-  irrigation agreements, and 3 SDDP bases of the PET 2027 transmission
-  planning process;
-- 🇬🇹 **Guatemala**: 2 daily/weekly dispatches, 6 annual SDDP programmes
-  and 6 PSS®E network snapshots;
-- 🇮🇪 **Ireland**: 1 weekly unit commitment of the SEM (recipe only);
-- 🇵🇪 **Peru**: 4 annual SDDP cases of the COES 2026-2029 reserve-margin study;
-- 🇵🇱 **Poland**: 1 DC OPF of 3,374 buses.
+  programmes (plus 14 source-only days), 5 SDDP cases (2, 5 and 23
+  years with the Laja and Maule irrigation agreements, the SEN of 2026),
+  6 SDDP bases of the PET 2027 transmission planning process, and the
+  Aysén medium-size system (transmission + distribution);
+- 🇨🇴 **Colombia**: 1 SDDP of 16 years (UPME);
+- 🇬🇹 **Guatemala**: 2 daily/weekly dispatches and 12 SDDP programmes;
+- 🇮🇪 **Ireland**: 4 weekly unit commitments of the SEM (recipe only);
+- 🇵🇪 **Peru**: 5 SDDP cases (COES);
+- 🇵🇱 **Poland**: 1 DC OPF of 3,374 buses;
+- 🇺🇸 **USA**: 16 cases (IEEE, ACTIVSg, RTS-GMLC, WECC 240, PJM);
+- **Interconnections**: Chile – Bolivia and Chile – Peru;
+- **Benchmarks**: 19 standard test systems and published case studies.
 
 Plus `catalog.json` with provenance and model size for every case, the
 [case index](docs/cases.md) and `tools/get_case.py` to download and

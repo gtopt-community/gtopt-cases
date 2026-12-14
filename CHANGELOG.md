@@ -11,9 +11,19 @@ are numbered with [Semantic Versioning](https://semver.org/):
 - **patch**: documentation, metadata and tooling fixes that leave every
   `case/` unchanged.
 
-Each release states the minimum gtopt version its cases need.
+Each release states the minimum gtopt version its cases need.  From
+1.4.0 on, a release takes the number of the gtopt release it is built
+and checked with (gtopt-cases 1.4.0 = gtopt 1.4.0); a fix between gtopt
+releases is a patch (1.4.1, ...), and the rules above decide whether a
+change waits for the next gtopt minor release.
 
 ## [Unreleased]
+
+## [1.4.0] - 2026-12-14
+
+Needs **gtopt 1.4.0 or later**: large case JSONs are `<name>.json.zst`.
+The version number follows gtopt from this release on (1.1.0 - 1.3.0
+were never released).
 
 ### Added
 
@@ -373,5 +383,6 @@ or later**.
   full horizon.
 - The cases are inputs only; no gtopt results are published.
 
-[Unreleased]: https://github.com/gtopt-community/gtopt-cases/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/gtopt-community/gtopt-cases/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/gtopt-community/gtopt-cases/compare/v1.0.0...v1.4.0
 [1.0.0]: https://github.com/gtopt-community/gtopt-cases/releases/tag/v1.0.0
