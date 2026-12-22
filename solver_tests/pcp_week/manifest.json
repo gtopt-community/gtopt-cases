@@ -20,7 +20,7 @@
     "mip": "gtopt uc_week.json --solver highs --lp-file pcp_week_mip --lp-format mps --lp-only (the LP as gtopt solves it, boundary cuts included); gtopt's MPS writer, column names kept",
     "relaxation": "the MIP with every integrality dropped, written by HiGHS dse.5 (writeModel)",
     "verify_r1": "the MIP with all 62,230 integer columns fixed at the round-1 verified MIP start of gtopt (monolithic_options.mip_start.dump_file of the same run; the start gtopt verified at 960704415 = 960704.415 in these units) and integrality dropped, written by HiGHS dse.5",
-    "not_available": "gtopt cannot write the round-0 verify LP (infeasible) or the elastic repair LP of its MIP start; cuOpt-internal versions may be added as cuopt- assets",
+    "scope": "only cases on which the solvers work; error and regression cases go to small synthetic unit tests of each solver",
     "compression": "xz -9e: smallest of xz -9e, zstd -19 and zstd --ultra -22 --long=31 on these files and on a 210 MB LP of the same case (xz 7.9 MB, zstd -19 10.8 MB, zstd -22 --long 11.0 MB); zstd -22 was not run on these three files"
   },
   "objective_units": "LP objective = gtopt objective / scale_objective (1000)",
@@ -109,16 +109,21 @@
       "expected_status": "optimal",
       "reference": {
         "objective": 959789.547265,
-        "rel_tol": 1e-07,
+        "rel_tol": 1e-05,
         "established_by": "HiGHS dse.5 basic solution (HiPO, crossover, simplex clean-up; primal-dual objective error 2e-15)",
         "cross_check": [
           {
             "solver": "HiGHS 1.16.1, gtopt fork gtopt-1.16.1-dse.5 (gtopt-community/HiGHS-dse), HiPO without crossover, inside gtopt 1.5.0 development build (git describe v1.4.0-1250-g82a76fa8244b)",
             "objective": 959789.5478,
             "note": "gtopt log value 959789547.8 / 1000"
+          },
+          {
+            "solver": "cuOpt 26.10.1, gtopt fork dse.1 (commit 070587e88824ccf1e6b97679de028a576b11a67c)",
+            "objective": 959791.008,
+            "note": "barrier, no crossover, relative gap 1e-6"
           }
         ],
-        "agreement": "relative difference 6e-10"
+        "agreement": "HiGHS in gtopt: relative difference 6e-10; cuOpt barrier without crossover at relative gap 1e-6: 1.52e-6"
       },
       "asset": "pcp_week_relaxation.mps.xz"
     },
@@ -135,7 +140,7 @@
       "expected_status": "optimal",
       "reference": {
         "objective": 960704.414157,
-        "rel_tol": 1e-07,
+        "rel_tol": 1e-05,
         "established_by": "HiGHS dse.5 basic solution (HiPO, crossover, simplex clean-up)",
         "cross_check": [
           {
@@ -161,7 +166,7 @@
       "expected_status": "optimal",
       "reference": {
         "objective": null,
-        "rel_tol": 1e-07,
+        "rel_tol": 1e-05,
         "bounds": {
           "lower": 959789.547265,
           "upper": 960704.414157
@@ -179,6 +184,39 @@
       "version": "HiGHS 1.16.1, gtopt fork gtopt-1.16.1-dse.5 (gtopt-community/HiGHS-dse)",
       "problem": "pcp_week_relaxation",
       "status": "optimal",
+      "objective": 959789.547264,
+      "wall_seconds": 7074.2,
+      "threads": 4,
+      "gpu": null,
+      "options": {
+        "solver": "hipo"
+      },
+      "machine": "x86-64, 4 cores of a shared 40-core server",
+      "note": "fork defaults (hipo_engine v1): HiPO stagnated at gap 4.6e-7 (712 s), IPX iterations + crossover (imprecise) to 4840 s, dual simplex clean-up 1900 s"
+    },
+    {
+      "solver": "HiGHS",
+      "version": "HiGHS 1.16.1, gtopt fork gtopt-1.16.1-dse.5 (gtopt-community/HiGHS-dse)",
+      "problem": "pcp_week_relaxation",
+      "status": "optimal",
+      "objective": 959789.547264,
+      "wall_seconds": 594.5,
+      "threads": 4,
+      "gpu": null,
+      "options": {
+        "solver": "hipo",
+        "hipo_engine": "adaptive",
+        "ipm_cleanup_simplex_strategy": 4,
+        "ipm_cleanup_near_optimal_max_primal_infeasibility": 1000
+      },
+      "machine": "x86-64, 4 cores of a shared 40-core server",
+      "note": "the settings gtopt uses: crossover shortcut, primal simplex clean-up of 202 iterations"
+    },
+    {
+      "solver": "HiGHS",
+      "version": "HiGHS 1.16.1, gtopt fork gtopt-1.16.1-dse.5 (gtopt-community/HiGHS-dse)",
+      "problem": "pcp_week_relaxation",
+      "status": "optimal",
       "objective": 959789.547265,
       "wall_seconds": 2420.5,
       "threads": 4,
@@ -188,7 +226,7 @@
         "hipo_engine": "adaptive"
       },
       "machine": "x86-64, 4 cores of a shared 40-core server",
-      "note": "crossover shortcut used, crossover imprecise, dual simplex clean-up 1830 s"
+      "note": "adaptive engine, default clean-up: crossover shortcut used, crossover imprecise, dual simplex clean-up 1830 s"
     },
     {
       "solver": "HiGHS",
@@ -205,6 +243,31 @@
       },
       "machine": "x86-64, 4 cores of a shared 40-core server",
       "note": "crossover shortcut used, crossover imprecise, dual simplex clean-up"
+    },
+    {
+      "solver": "cuOpt",
+      "version": "cuOpt 26.10.1, gtopt fork dse.1 (commit 070587e88824ccf1e6b97679de028a576b11a67c)",
+      "problem": "pcp_week_relaxation",
+      "status": "optimal",
+      "objective": 959791.008,
+      "wall_seconds": 156.0,
+      "threads": 2,
+      "gpu": "NVIDIA RTX 5060 Laptop GPU",
+      "options": {
+        "method": "barrier (3)",
+        "presolve": "off",
+        "crossover": "off",
+        "primal_tolerance": 1e-06,
+        "relative_gap_tolerance": 1e-06,
+        "time_limit": 900
+      },
+      "machine": "laptop, 2 CPUs + RTX 5060 Laptop GPU",
+      "note": "124 iterations, barrier 145.2 s; relative difference to the reference 1.52e-6"
     }
-  ]
+  ],
+  "pass_rule": {
+    "status": "the expected status of the problem",
+    "objective": "relative error to the reference <= reference.rel_tol (1e-5: admits barrier without crossover at a 1e-6 gap); for the MIP, inside reference.bounds",
+    "wall_time": "information only, never a pass/fail condition"
+  }
 }

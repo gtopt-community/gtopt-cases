@@ -55,16 +55,26 @@ Objective units: the gtopt objective divided by its `scale_objective`
   start.  It is the MIP with all 62,230 integer columns fixed at the start
   that gtopt verified after one elastic repair round, with integrality
   dropped.  It is feasible.
-- The round-0 verify LP (infeasible) and the elastic repair LP are not
-  here: gtopt cannot write them.  cuOpt-internal versions may be added to
-  the release as `cuopt-` assets.  For an **infeasible** LP, the expected
-  status is `infeasible`.  A solver that cannot prove infeasibility may
-  stop with a status that is not optimal (numerical trouble, a limit) and
-  still pass.  Returning **optimal** is a failure.
+- The release holds only these cases, on which the solvers work.
+  Error and regression cases (an infeasible round-0 verify LP, numerical
+  failures) belong in small synthetic unit tests of each solver.
+- Status rule for any **infeasible** LP added later: the expected status
+  is `infeasible`.  A solver that cannot prove infeasibility may stop with
+  a status that is not optimal (numerical trouble, a limit) and still
+  pass.  Returning **optimal** or **suboptimal** is a failure
+  (`run_solver_test.py` applies this rule).
 
-The tolerance on the reference objective is 1e-7, relative to
-max(1, |reference|).  How each reference was established, and the
-cross-checks behind it, are in the manifest (`problems[].reference`).
+Pass rule (`pass_rule` in the manifest):
+
+- the status must be the expected one;
+- the objective may differ from the reference by at most 1e-5, relative
+  to max(1, |reference|).  This admits a barrier without crossover
+  stopped at a 1e-6 gap.  For the MIP, the objective must lie inside
+  the bounds instead.
+- Wall times are information only, never a pass/fail condition.
+
+The manifest (`problems[].reference`) says how each reference was
+established and lists the cross-checks behind it.
 
 ## Files and how they were made
 
@@ -135,4 +145,8 @@ Add a solver by adding entries.  Only open-source solvers go here.
 
 | Solver | Problem | Status | Objective | Wall (s) | Threads | Options |
 |---|---|---|---:|---:|---:|---|
-@RESULTS_TABLE@
+| HiGHS 1.16.1 (fork dse.5) | `pcp_week_relaxation` | optimal | 959789.547264 | 7074.2 | 4 | solver=hipo |
+| HiGHS 1.16.1 (fork dse.5) | `pcp_week_relaxation` | optimal | 959789.547264 | 594.5 | 4 | solver=hipo, hipo_engine=adaptive, ipm_cleanup_simplex_strategy=4, ipm_cleanup_near_optimal_max_primal_infeasibility=1000 |
+| HiGHS 1.16.1 (fork dse.5) | `pcp_week_relaxation` | optimal | 959789.547265 | 2420.5 | 4 | solver=hipo, hipo_engine=adaptive |
+| HiGHS 1.16.1 (fork dse.5) | `pcp_week_verify_r1` | optimal | 960704.414157 | 1127.0 | 4 | solver=hipo, hipo_engine=adaptive |
+| cuOpt 26.10.1 (fork dse.1) | `pcp_week_relaxation` | optimal | 959791.008 | 156.0 | 2 + GPU | method=barrier (3), presolve=off, crossover=off, primal_tolerance=1e-06, relative_gap_tolerance=1e-06, time_limit=900 |

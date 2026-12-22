@@ -130,9 +130,10 @@ def check(problem: dict, status_text: str | None, objective: float | None) -> li
     errors = []
     if expected == "infeasible":
         # A solver that cannot prove infeasibility may stop "not optimal"
-        # (numerical trouble, limits); claiming optimal is the failure.
-        if got == "optimal":
-            errors.append("status optimal on an infeasible LP")
+        # (numerical trouble, limits); claiming optimal (or suboptimal, a
+        # solution) is the failure.
+        if got == "optimal" or "optimal" in (status_text or "").lower():
+            errors.append(f"status {status_text!r} on an infeasible LP")
     elif expected == "optimal":
         if got != "optimal":
             errors.append(f"status {status_text!r}, expected optimal")
