@@ -34,6 +34,11 @@ new one.
   `sin_2026_sddp`, and the four `interconnections/`.  Nothing else in
   these JSON files changes.  The SDDP cases that had
   `stationary_gap_ceiling: 0.4` now stop by gtopt's own stationary rule.
+- **The SDDP cases state their cut sharing.**  `cut_sharing_mode: none`,
+  the mode they already ran with, is now written in the case, so that a
+  new default of gtopt does not change them: Colombia
+  `upme_2015_uninodal`, the six Guatemala `sddp_plp_*` and the four Peru
+  `coes_mrfo_*`.
 - **Hard operating rules say `penalty hard`.**  The reservoir rules
   (`*.pampl`) of `sin_2026_sddp`, `coes_mrfo_interconnect_base` and the
   four `interconnections/` wrote a hard row as a penalty of 0, which

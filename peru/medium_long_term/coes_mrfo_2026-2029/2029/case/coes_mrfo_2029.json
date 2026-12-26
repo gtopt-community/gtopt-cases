@@ -1,6 +1,9 @@
 {
   "options": {
     "method": "sddp",
+    "sddp_options": {
+      "cut_sharing_mode": "none"
+    },
     "input_directory": ".",
     "input_format": "parquet",
     "output_directory": "results",
