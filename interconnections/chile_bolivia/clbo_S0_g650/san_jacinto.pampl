@@ -38,15 +38,11 @@
 #                                (fmax = 1.71 m3/s May-Nov)
 #
 # Units: energy units of the plant, 1 m3/s = 3.6 k MW-eq (k GWh/hm3, the
-# production factor from CNDC 2025, M).  Penalty US$/(m3/s.h) / (3.6 k).
+# production factor from CNDC 2025, M).
 # =============================================================================
 
 param k_sanjacinto = 0.0974582330221;  # @build  GWh/hm3, San Jacinto production factor (M)
 param c_flow_sj = 3.6 * k_sanjacinto;
-
-param pen_irr_sj_usd = 12000;  # irrigation, priority rank 3 (L)
-param h_irr_sj = 1;  # @build  1 = hard (native, hard): 1.71 m3/s is met in all 25 hydrologies with perfect operation
-param pen_irr_sj = (1 - h_irr_sj) * pen_irr_sj_usd / c_flow_sj;
 
 #                     Jan Feb Mar Apr May   Jun   Jul   Aug   Sep   Oct   Nov   Dec
 param irr_sj_m3s = 1.71;   # canal capacity, May-Nov (H/M)
@@ -63,5 +59,5 @@ param irr_sj_mw[month] = [0, 0, 0, 0, irr_sj, irr_sj, irr_sj, irr_sj, irr_sj, ir
 #    hydrologies: San Jacinto stays above 32 hm3 in the driest one);
 #    SOFT 12000 US$/(m3/s.h) in native_v1 / soft.
 # =============================================================================
-constraint sanjacinto_irrigation "San Jacinto irrigation canal 1.71 m3/s May-Nov" penalty pen_irr_sj:
+constraint sanjacinto_irrigation "San Jacinto irrigation canal 1.71 m3/s May-Nov" penalty hard:
   flow_right('BO_FR_SanJacinto_irrigation').flow >= irr_sj_mw;

@@ -23,7 +23,7 @@ Autumn transition; extra lifts on the central 220 kV corridor (Los Vilos–Nogal
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 | Source | [`source/DATOS20260315.zip.xz`](source/DATOS20260315.zip.xz) (sha256 `c2050ffb4cf2e8e0…`) |
 | Converter | `plexos2gtopt` from gtopt; rebuild with gtopt master of November 2026 or later (development revision used: `catalog.json`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0` |
 | Line lifts | `--lifts case`: 42 lines (35 common + 7) |
 
 ## Files

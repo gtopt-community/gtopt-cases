@@ -23,7 +23,7 @@ Late-summer week; extra lifts in the south (Charrúa–Mulchén–Cautín, Temuc
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 | Source | [`source/DATOS20260215.zip.xz`](source/DATOS20260215.zip.xz) (sha256 `c94120aea4e18dd6…`) |
 | Converter | `plexos2gtopt` from gtopt; rebuild with gtopt master of November 2026 or later (development revision used: `catalog.json`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0` |
 | Line lifts | `--lifts case`: 41 lines (35 common + 6) |
 
 ## Files

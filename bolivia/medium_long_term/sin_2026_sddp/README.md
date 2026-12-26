@@ -129,8 +129,8 @@ SDDP setup in the case JSON: the same four-level cascade as
 (`L0_1node` transport 5-60 iterations, `L1_r03` ~30 % of the buses
 transport 3-15, `L2_full_u1` full DC without line losses and 1 % demand
 loss factor 3-8, `L3_full` base model 4-12; 16 stride apertures, multicut
-cuts, `elastic_mode: multi_cut`, `alpha_min: 0`, `stationary_gap_ceiling`
-0.40).  `--set method=sddp` runs one SDDP level on the full network;
+cuts, `elastic_mode: multi_cut`, `alpha_min: 0`).
+`--set method=sddp` runs one SDDP level on the full network;
 `--set sddp_options.max_iterations=1` makes it a smoke run.
 
 Resources: **medium** (16 scenes x 12 phases of a ~100-bus system).

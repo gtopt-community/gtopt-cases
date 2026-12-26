@@ -43,7 +43,7 @@ monthly, multi-country SDDP:
    load-split point of the 138 kV Tingo María-Aucayacu-Tocache-Bellavista-
    Tarapoto-Moyobamba chain, which otherwise closes a ring with the 220 kV
    backbone); 76 lines with placeholder ratings get a loss envelope;
-   `battery_cost_eps` = `loss_cost_eps` = 0.1 USD/MWh.
+   `battery_cost_eps` = `loss_thermal_cost` = 0.1 USD/MWh.
 4. **Small reservoirs**: those with less than 5 hm³ of storage cycle
    within the day (`daily_cycle`); those with a usable band below 1 hm³
    or below 7 days of their own mean inflow are closed per stage
@@ -111,8 +111,8 @@ SDDP setup in the case JSON: the same four-level cascade as
 (`L0_1node` transport 5-60 iterations, `L1_r03` ~30 % of the buses
 transport 3-15, `L2_full_u1` full DC without line losses and 1 % demand
 loss factor 2-4, `L3_full` base model 4-12; 16 stride apertures; multicut
-cuts, `elastic_mode: multi_cut`, `alpha_min: 0`, `stationary_gap_ceiling`
-0.40).  `--set method=sddp` runs one SDDP level on the full network;
+cuts, `elastic_mode: multi_cut`, `alpha_min: 0`).
+`--set method=sddp` runs one SDDP level on the full network;
 `--set sddp_options.max_iterations=1` makes it a smoke run.
 
 Resources: **large** (16 scenes x 12 phases per level; 8+ cores, 16+ GB

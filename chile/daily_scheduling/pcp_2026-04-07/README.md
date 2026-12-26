@@ -23,7 +23,7 @@ Early-autumn week, 111 blocks.
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 | Source | [`source/DATOS20260407.zip.xz`](source/DATOS20260407.zip.xz) (sha256 `bdc740fd3fea5d11…`) |
 | Converter | `plexos2gtopt` from gtopt; rebuild with gtopt master of November 2026 or later (development revision used: `catalog.json`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0` |
 | Line lifts | `--lifts case`: 42 lines (35 common + 7) |
 
 ## Files

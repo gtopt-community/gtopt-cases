@@ -15,7 +15,7 @@
       "scale_objective": 1.0,
       "scale_theta": 1.0,
       "line_losses_mode": "tangent_signed_flow",
-      "loss_cost_eps": 1.0,
+      "loss_thermal_cost": 1.0,
       "kirchhoff_mode": "node_angle",
       "lp_reduction": true
     },

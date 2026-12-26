@@ -5,8 +5,8 @@
 # =============================================================================
 #
 # Hand-written.  The lines marked `# @build` hold the values set when the
-# case was built (plant factor k, the per-rule hard switches of
-# --bo-rules).  Everything else is read as written.
+# case was built (plant factor k, the hard part of the irrigation).
+# Everything else is read as written.
 #
 # ---------------------------------------------------------------------------
 # Legal and institutional context
@@ -135,8 +135,10 @@
 
 # ---- build-time values (set when the case was built) ---------------------
 param k_misicuni = 0.902784101822;  # @build  GWh/hm3, Misicuni production factor (M)
-# --bo-rules (case build option): 1 = HARD row (no slack; an infeasible
-# dry state is cut off by an SDDP feasibility cut), 0 = priced row.
+# --bo-rules (case build option) chooses which rows are HARD (written
+# `penalty hard`: no slack; an infeasible dry state is cut off by an SDDP
+# feasibility cut) and which are priced (`penalty <param>`).  This file is
+# the native build:
 #   native (default)  hard first: every rule that
 #                     perfect operation meets in all 25 hydrologies is
 #                     hard (monthly balance screen, README); irrigation
@@ -148,12 +150,6 @@ param k_misicuni = 0.902784101822;  # @build  GWh/hm3, Misicuni production facto
 #   hard              everything hard, irrigation 0.98 m3/s in full
 #                     (stress test)
 #   The flood guard (row 8) is priced in every mode: exceeded in 2025.
-param h_drink_floor = 1;  # @build  SEMAPA committed minimum 0.50 m3/s
-param h_drink = 1;  # @build  SEMAPA target 0.65 m3/s
-param h_eco = 1;  # @build  licensed ecological flow 0.20 m3/s
-param h_comm_floor = 1;  # @build  Chijllawiri compensation minimum 0.181 m3/s
-param h_comm = 1;  # @build  Chijllawiri full compensation (0.650 Sep-Dec)
-param h_irr = 1;  # @build  hard part of the irrigation target
 param irr_hard_m3s = 0.361;  # @build  m3/s of irrigation that is hard (May-Dec)
 # priced part of the irrigation target (row 5): --infeasible-rules adjust
 # (default) clips the target to the deliverable 0.361 m3/s, so nothing is
@@ -161,32 +157,14 @@ param irr_hard_m3s = 0.361;  # @build  m3/s of irrigation that is hard (May-Dec)
 # the undeliverable remainder; native_v1 / soft price the full target
 param irr_soft_m3s = 0;  # @build  m3/s, row 5 right-hand side
 param pen_irr_usd = 12000;  # @build  US$/(m3/s.h), row 5 penalty
-param h_namino = 1;  # @build  NAMINO 26.66 hm3 (intake)
-param h_drought = 1;  # @build  drought guard 50.54 hm3
 
 param c_flow = 3.6 * k_misicuni;     # MW-eq per m3/s
 
-# ---- penalties, in order of priority (L): drinking > ecological ~
-#      compensation > irrigation > drought guard; US$/(m3/s.h) and US$/hm3
-param pen_drink_floor_usd = 60000;   # below the SEMAPA minimum (soft variant only)
-param pen_drink_usd = 30000;         # between minimum and target
-param pen_eco_usd = 20000;           # ecological flow (soft variant only)
-param pen_comm_usd = 20000;          # Chijllawiri compensation
+# ---- penalties of the priced rows (L) -----------------------------------
 # pen_irr_usd (irrigation) is set at build
-param pen_namino_usd = 9.0e6;        # below NAMINO (soft variant only), US$/hm3
-param pen_drought_usd = 1.0e6;       # below the drought guard, US$/hm3
 param pen_flood_usd = 0.5e6;         # above the flood guard, US$/hm3
 
-# a switch = 1 makes its row hard: penalty 0
-param pen_drink_floor = (1 - h_drink_floor) * pen_drink_floor_usd / c_flow;
-param pen_eco = (1 - h_eco) * pen_eco_usd / c_flow;
-param pen_comm_floor = (1 - h_comm_floor) * pen_comm_usd / c_flow;
-param pen_namino = (1 - h_namino) * pen_namino_usd / k_misicuni;
-param pen_drink = (1 - h_drink) * pen_drink_usd / c_flow;
-param pen_comm = (1 - h_comm) * pen_comm_usd / c_flow;
 param pen_irr = pen_irr_usd / c_flow;
-param pen_irr_min = (1 - h_irr) * 12000 / c_flow;
-param pen_drought = (1 - h_drought) * pen_drought_usd / k_misicuni;
 param pen_flood = pen_flood_usd / k_misicuni;
 
 # ---- data -----------------------------------------------------------------
@@ -252,7 +230,7 @@ param flood[month] = [flood_wet, flood_wet, flood_wet, namo, namo, namo, namo, n
 #    infeasible dry state is cut off by an SDDP feasibility cut) / SOFT
 #    rank 1 in soft (60000 US$/(m3/s.h)).
 # =============================================================================
-constraint misicuni_drinking_floor "SEMAPA drinking-water minimum 0.50 m3/s" penalty pen_drink_floor:
+constraint misicuni_drinking_floor "SEMAPA drinking-water minimum 0.50 m3/s" penalty hard:
   flow_right('BO_FR_Misicuni_drinking').flow >= drink_floor;
 
 # =============================================================================
@@ -263,7 +241,7 @@ constraint misicuni_drinking_floor "SEMAPA drinking-water minimum 0.50 m3/s" pen
 #    HARD in native / hard (met in all hydrologies); SOFT rank 1, 30000
 #    US$/(m3/s.h), in native_v1 / soft.
 # =============================================================================
-constraint misicuni_drinking_target "SEMAPA drinking-water target 0.65 m3/s" penalty pen_drink:
+constraint misicuni_drinking_target "SEMAPA drinking-water target 0.65 m3/s" penalty hard:
   flow_right('BO_FR_Misicuni_drinking').flow >= drink_target;
 
 # =============================================================================
@@ -273,7 +251,7 @@ constraint misicuni_drinking_target "SEMAPA drinking-water target 0.65 m3/s" pen
 #    HARD in native / native_v1 / hard (licensed); SOFT rank 2 in soft
 #    (20000 US$/(m3/s.h)).
 # =============================================================================
-constraint misicuni_ecological "Misicuni ecological flow 0.20 m3/s" penalty pen_eco:
+constraint misicuni_ecological "Misicuni ecological flow 0.20 m3/s" penalty hard:
   flow_right('BO_FR_Misicuni_ecological').flow >= eco;
 
 # =============================================================================
@@ -287,7 +265,7 @@ constraint misicuni_ecological "Misicuni ecological flow 0.20 m3/s" penalty pen_
 #    HARD in native / hard (met in all hydrologies); SOFT rank 2, 20000
 #    US$/(m3/s.h), in native_v1 / soft.
 # =============================================================================
-constraint misicuni_community "Chijllawiri community compensation" penalty pen_comm:
+constraint misicuni_community "Chijllawiri community compensation" penalty hard:
   flow_right('BO_FR_Misicuni_community').flow >= comm;
 
 # 4b. Chijllawiri compensation minimum: the alert value 0.181 m3/s May-Dec,
@@ -295,7 +273,7 @@ constraint misicuni_community "Chijllawiri community compensation" penalty pen_c
 #    reading of the emergency stage, M).  HARD in native / hard, soft
 #    20000 US$/(m3/s.h) in soft.  The full Sep-Dec value above is the
 #    soft target (row 4).
-constraint misicuni_community_min "Chijllawiri compensation minimum 0.181 m3/s" penalty pen_comm_floor:
+constraint misicuni_community_min "Chijllawiri compensation minimum 0.181 m3/s" penalty hard:
   flow_right('BO_FR_Misicuni_community').flow >= comm_min;
 
 # =============================================================================
@@ -323,7 +301,7 @@ constraint misicuni_irrigation "Misicuni irrigation Ramales E/C/O" penalty pen_i
 #    (0.98, the full target: infeasible with perfect operation in
 #    hydrology 22, stress test); 0 (no row content) in native_v1 / soft.
 #    The remainder up to 0.98 stays priced (row 5).
-constraint misicuni_irrigation_min "Misicuni irrigation, deliverable part" penalty pen_irr_min:
+constraint misicuni_irrigation_min "Misicuni irrigation, deliverable part" penalty hard:
   flow_right('BO_FR_Misicuni_irrigation').flow >= irr_hard_mw;
 
 # 5c. Irrigation, storage-linked deliverable part (--bo-dry-fmin linear,
@@ -339,7 +317,7 @@ constraint misicuni_irrigation_dry "Misicuni irrigation, storage-linked minimum"
 #    HARD in native / native_v1 / hard (physical intake); SOFT rank 1 in
 #    soft (9 MUS$/hm3).
 # =============================================================================
-constraint misicuni_namino "Misicuni NAMINO 26.66 hm3" scope stage penalty pen_namino:
+constraint misicuni_namino "Misicuni NAMINO 26.66 hm3" scope stage penalty hard:
   reservoir('BO_R_Misicuni').efin >= namino;
 
 # =============================================================================
@@ -349,7 +327,7 @@ constraint misicuni_namino "Misicuni NAMINO 26.66 hm3" scope stage penalty pen_n
 #    HARD in native / hard (perfect operation keeps >= 92.5 hm3); SOFT
 #    rank 4, 1 MUS$/hm3, in native_v1 / soft.
 # =============================================================================
-constraint misicuni_drought_guard "Misicuni drought guard 50.54 hm3" scope stage penalty pen_drought:
+constraint misicuni_drought_guard "Misicuni drought guard 50.54 hm3" scope stage penalty hard:
   reservoir('BO_R_Misicuni').efin >= drought_guard;
 
 # =============================================================================

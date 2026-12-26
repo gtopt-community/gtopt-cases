@@ -23,7 +23,7 @@ Summer week with the longest extra-lift list (8 lines beyond the common 35), inc
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 | Source | [`source/DATOS20251207.zip.xz`](source/DATOS20251207.zip.xz) (sha256 `d7e3e3a8e5122cc1…`) |
 | Converter | `plexos2gtopt` from gtopt; rebuild with gtopt master of November 2026 or later (development revision used: `catalog.json`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0` |
 | Line lifts | `--lifts case`: 43 lines (35 common + 8) |
 
 ## Files

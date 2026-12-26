@@ -23,7 +23,7 @@ Spring week with 168 hourly blocks (no block aggregation): the largest LP of the
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 | Source | [`source/DATOS20251005.zip.xz`](source/DATOS20251005.zip.xz) (sha256 `9cbe3eef41c8e822…`) |
 | Converter | `plexos2gtopt` from gtopt; rebuild with gtopt master of November 2026 or later (development revision used: `catalog.json`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0` |
 | Line lifts | `--lifts case`: 37 lines (35 common + 2) |
 
 ## Files

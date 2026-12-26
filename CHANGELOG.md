@@ -19,6 +19,31 @@ change waits for the next gtopt minor release.
 
 ## [Unreleased]
 
+Needs **gtopt 1.5.0 or later** (checked with 1.5.1): the cases below do
+not load with it in their 1.4.0 form, and gtopt 1.4.0 does not read the
+new one.
+
+### Fixed
+
+- **Option names of gtopt 1.5.0.**  `loss_cost_eps` is now
+  `loss_thermal_cost` (same values), and the removed
+  `stationary_gap_ceiling` is gone; without this gtopt 1.5 stops with
+  "Could not find member in JSON class".  Cases: `plp_2y`, `plp_5y`,
+  `plp_23y`, the six `plp_pet27`, `sen_2026`, `sen_interconnect_base`,
+  Peru `coes_mrfo_interconnect_base`, Bolivia `cndc_sin_2025` and
+  `sin_2026_sddp`, and the four `interconnections/`.  Nothing else in
+  these JSON files changes.  The SDDP cases that had
+  `stationary_gap_ceiling: 0.4` now stop by gtopt's own stationary rule.
+- **Hard operating rules say `penalty hard`.**  The reservoir rules
+  (`*.pampl`) of `sin_2026_sddp`, `coes_mrfo_interconnect_base` and the
+  four `interconnections/` wrote a hard row as a penalty of 0, which
+  gtopt refuses as ambiguous since 1.4.1.  The rows and their right-hand
+  sides are the same (the LP files gtopt 1.4.0 writes are identical);
+  params that nothing reads any more are dropped.
+- **Converter flags**: `--loss-cost-eps` is `--loss-thermal-cost` in
+  `catalog.json` and the READMEs, as `plexos2gtopt` 1.5 names it, so
+  `tools/get_case.py` works with the gtopt 1.5 Python tools.
+
 ## [1.4.0] - 2026-12-14
 
 Needs **gtopt 1.4.0 or later**: large case JSONs are `<name>.json.zst`.

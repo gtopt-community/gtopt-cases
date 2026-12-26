@@ -48,7 +48,7 @@ SDDP:
    spillway; the other reservoirs keep their PLP downstream spill;
    `Trupan220->Charrua220` is normally open (three parallel 220 kV paths
    between the same substations; opened at the load-split point);
-   `battery_cost_eps` = `loss_cost_eps` = 0.1 USD/MWh.
+   `battery_cost_eps` = `loss_thermal_cost` = 0.1 USD/MWh.
 4. **Calendar 2026**: 12 monthly stages, 9 blocks per month (a block grid
    shared with the other countries of the multi-country cases, so every
    country sees the same hours; `simulation.block_hour_map` maps each hour
@@ -127,7 +127,7 @@ SDDP setup in the case JSON (`options.sddp_options` and
 Common options: `cut_sharing_mode: multicut`, `elastic_mode:
 multi_cut`, warm aperture solves with `full_cross` basis reuse, dual
 simplex in the forward and backward passes, `alpha_min: 0`, Ruiz
-equilibration, `aperture_timeout` 1800 s, `stationary_gap_ceiling` 0.40;
+equilibration, `aperture_timeout` 1800 s;
 the reduced levels pass their optimality cuts on
 (`inherit_optimality_cuts: -1`).  A single-level SDDP on the full
 network is `--set method=sddp`; a one-iteration smoke run is `--set

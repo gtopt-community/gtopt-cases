@@ -30,7 +30,7 @@ in the CEN daily programme.
 | PLEXOS input | `DATOS20241215.zip` inside it (sha256 `59a6a17a216fc2da…`, 5,346,890 bytes); the PLEXOS solution `RES20241215.zip` in the same file is a result and is not published |
 | PLEXOS version | 9.000 (database `DBSEN_PRGDIARIO.xml`) |
 | Converter | `plexos2gtopt` from gtopt master of November 2026 or later (PLEXOS 8.100, 9.000 and 10.000 databases; `--source-version 9.000`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0 --source-version 9.000` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0 --source-version 9.000` |
 | Line lifts | `--lifts common`: the 35 `common` lines of [`line_lifts.json`](../line_lifts.json) (no per-case list for this day) |
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 

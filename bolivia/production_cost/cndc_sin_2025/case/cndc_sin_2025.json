@@ -12,7 +12,7 @@
    "demand_fail_cost": 1000,
    "tiny_reactance_rel_threshold": 0.0,
    "battery_cost_eps": 0.1,
-   "loss_cost_eps": 0.1
+   "loss_thermal_cost": 0.1
   }
  },
  "simulation": {

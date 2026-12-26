@@ -158,6 +158,9 @@ cat README.md                             # the exact gtopt command to run it
 
 ## Releases
 
+The `main` branch needs gtopt **1.5.0 or later**; with gtopt 1.4.0 use the
+1.4.0 release below ([`CHANGELOG.md`](CHANGELOG.md)).
+
 The current release is
 [**1.4.0**](https://github.com/gtopt-community/gtopt-cases/releases/tag/v1.4.0)
 (2026-12-14), numbered after the gtopt release it goes with.  It brings

@@ -19,7 +19,7 @@
         "--no-battery-efin-pin",
         "--line-losses-mode",
         "piecewise",
-        "--loss-cost-eps",
+        "--loss-thermal-cost",
         "0"
       ],
       "lifts": {
@@ -27,17 +27,17 @@
         "fallback": "common",
         "file": "chile/daily_scheduling/line_lifts.json"
       },
-      "flavor": "cen-trad0: PLEXOS/CEN-faithful (--plexos-legacy --no-battery-efin-pin), traditional piecewise losses with loss_cost_eps=0",
+      "flavor": "cen-trad0: PLEXOS/CEN-faithful (--plexos-legacy --no-battery-efin-pin), traditional piecewise losses with loss_thermal_cost=0",
       "variants": {
         "tsf1": {
           "replace": [
             "--line-losses-mode",
             "tangent_signed_flow",
-            "--loss-cost-eps",
+            "--loss-thermal-cost",
             "1.0"
           ],
           "built": false,
-          "note": "tangent_signed_flow losses with loss_cost_eps=1.0 (current converter default); documented, not built"
+          "note": "tangent_signed_flow losses with loss_thermal_cost=1.0 (current converter default); documented, not built"
         }
       }
     },
@@ -92,7 +92,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "8.100"
@@ -178,7 +178,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "8.100"
@@ -264,7 +264,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "9.000"
@@ -350,7 +350,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "9.000"
@@ -436,7 +436,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "9.000"
@@ -522,7 +522,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -608,7 +608,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -694,7 +694,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -780,7 +780,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -866,7 +866,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -967,7 +967,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1063,7 +1063,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1159,7 +1159,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1255,7 +1255,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1351,7 +1351,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1447,7 +1447,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1543,7 +1543,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1639,7 +1639,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1735,7 +1735,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1831,7 +1831,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -1927,7 +1927,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -2023,7 +2023,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -2121,7 +2121,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -2193,7 +2193,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -2294,7 +2294,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0"
         ],
         "lifts": {
@@ -2366,7 +2366,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -2441,7 +2441,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"
@@ -2516,7 +2516,7 @@
           "--no-battery-efin-pin",
           "--line-losses-mode",
           "piecewise",
-          "--loss-cost-eps",
+          "--loss-thermal-cost",
           "0",
           "--source-version",
           "10.000"

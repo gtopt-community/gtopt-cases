@@ -34,7 +34,7 @@ The 2021 bundle comes from an older CEN database (PLEXOS 8.100, about
 | PLEXOS input | `Datos20211017.zip` inside it (sha256 `6f672bd69a8e45cb…`, 2,393,135 bytes); the PLEXOS solution `RES20211017.zip` in the same file is a result and is not published |
 | PLEXOS version | 8.100 (database `DBSEN_PRGDIARIO.xml`) |
 | Converter | `plexos2gtopt` from gtopt master of November 2026 or later (PLEXOS 8.100, 9.000 and 10.000 databases; `--source-version 8.100`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0 --source-version 8.100` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0 --source-version 8.100` |
 | Line lifts | `--lifts common`: the 35 `common` lines of [`line_lifts.json`](../line_lifts.json) (no per-case list for this day) |
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 

@@ -23,7 +23,7 @@ Early-summer week; extra lifts around Nueva Maitencillo, Don Héctor and Nueva Z
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 | Source | [`source/DATOS20251123.zip.xz`](source/DATOS20251123.zip.xz) (sha256 `cbb6795c9f8fa5a9…`) |
 | Converter | `plexos2gtopt` from gtopt; rebuild with gtopt master of November 2026 or later (development revision used: `catalog.json`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0` |
 | Line lifts | `--lifts case`: 41 lines (35 common + 6) |
 
 ## Files

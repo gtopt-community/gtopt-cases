@@ -42,13 +42,13 @@ CEN's user constraints.  gtopt solves it as one monolithic MIP.
 ```
 plexos2gtopt -i <bundle dir with DATOS (+ RES)> -o <out> \
   --no-check --write-out all --plexos-legacy --no-battery-efin-pin \
-  --line-losses-mode piecewise --loss-cost-eps 0 \
+  --line-losses-mode piecewise --loss-thermal-cost 0 \
   --lift-line-caps <per-case list from line_lifts.json>
 ```
 
 - `--plexos-legacy --no-battery-efin-pin` ("cen" flavor): stay as close as
   possible to what PLEXOS/CEN solves, without gtopt's physical corrections.
-- `--line-losses-mode piecewise --loss-cost-eps 0` ("trad0"): traditional
+- `--line-losses-mode piecewise --loss-thermal-cost 0` ("trad0"): traditional
   piecewise losses with no loss cost, like PLEXOS.
 - Block layout: plexos2gtopt reads the variable-length PLEXOS block layout
   from the solution bundle `RES<date>.zip`, so rebuilding a case needs it.
@@ -71,7 +71,7 @@ plexos2gtopt -i <bundle dir with DATOS (+ RES)> -o <out> \
 
 ### Documented variant (not built): `tsf1`
 
-`--line-losses-mode tangent_signed_flow --loss-cost-eps 1.0` (the current
+`--line-losses-mode tangent_signed_flow --loss-thermal-cost 1.0` (the current
 plexos2gtopt default loss model).  It removes most phantom losses under
 negative prices but departs from the PLEXOS loss model; build it with
 `plexos2gtopt` directly (or `tools/get_case.py` after editing the flags in

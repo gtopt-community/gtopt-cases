@@ -92,8 +92,8 @@ SDDP setup in the case JSON (`"method": "cascade"`): `L0_2node` (one
 node per country, transport, 5-60 iterations), `L1_r03` (about 30 % of
 the buses, transport, 3-15), `L2_full_u1` (full DC network without line
 losses, 1 % demand loss factor, 2-4), `L3_full` (full network, Kirchhoff
-`node_angle`, line losses, 4-12); 16 stride apertures, multicut cuts,
-`stationary_gap_ceiling` 0.40; each level inherits the cuts of the
+`node_angle`, line losses, 4-12); 16 stride apertures, multicut cuts;
+each level inherits the cuts of the
 previous one.  `--set method=sddp` runs one SDDP level on the full
 network; `--set sddp_options.max_iterations=1` makes it a smoke run.
 

@@ -28,7 +28,7 @@ gtopt) on the CEN daily programme.
 | Origin | CEN PCP portal, `PLEXOS20261103.zip` (<https://programa.coordinador.cl/operacion/pcp/bases-modelo>) |
 | PLEXOS version | 10.000 (database `DBSEN_PRGDIARIO.xml`) |
 | Converter | `plexos2gtopt` from gtopt master of November 2026 or later (`--source-version 10.000`) |
-| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-cost-eps 0 --source-version 10.000` |
+| Flags | `--no-check --write-out all --plexos-legacy --no-battery-efin-pin --line-losses-mode piecewise --loss-thermal-cost 0 --source-version 10.000` |
 | Line lifts | `--lifts common`: the 35 `common` lines of [`line_lifts.json`](../line_lifts.json) (no per-case list for this day) |
 | Method / profile | monolithic MIP, [`profiles/daily_scheduling.json`](../../../profiles/daily_scheduling.json) |
 
