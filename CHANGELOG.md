@@ -19,6 +19,8 @@ change waits for the next gtopt minor release.
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-28
+
 Needs **gtopt 1.5.0 or later** (checked with 1.5.1): the cases below do
 not load with it in their 1.4.0 form, and gtopt 1.4.0 does not read the
 new one.

@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-gtopt-commercial
+# A pushed version tag becomes a GitHub release (source only), after a
+# check that the tag and the version in the sources agree.
+name: release
+
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: the tag is the version in the sources
+        run: |
+          grep -q "^## \[${TAG#v}\]" CHANGELOG.md
+      - name: release
+        run: |
+          version=${TAG#v}
+          awk -v v="[$version]" '$1 == "##" { f = ($2 == v); next } f' \
+            CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          test -s "$RUNNER_TEMP/notes.md"
+          gh release create "$TAG" -R "$REPO" --verify-tag \
+            --title "gtopt-cases $version" --notes-file "$RUNNER_TEMP/notes.md"

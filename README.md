@@ -6,7 +6,7 @@ OPF to a 23-year hydrothermal SDDP, the transmission planning bases of
 the Chilean system operator and a transmission + distribution model of
 the Aysén medium-size system, built from data published by system operators
 and research groups, plus standard benchmark systems.  Needs gtopt
-**1.4.0 or later** (large case JSONs are `<name>.json.zst`)
+**1.5.0 or later** (large case JSONs are `<name>.json.zst`)
 ([releases](https://github.com/gtopt-community/gtopt/releases)).
 
 > [!WARNING]
@@ -158,14 +158,13 @@ cat README.md                             # the exact gtopt command to run it
 
 ## Releases
 
-The `main` branch needs gtopt **1.5.0 or later**; with gtopt 1.4.0 use the
-1.4.0 release below ([`CHANGELOG.md`](CHANGELOG.md)).
-
 The current release is
-[**1.4.0**](https://github.com/gtopt-community/gtopt-cases/releases/tag/v1.4.0)
-(2026-12-14), numbered after the gtopt release it goes with.  It brings
-94 cases (and 14 source-only CEN days) and needs gtopt **1.4.0 or
-later**:
+[**1.5.1**](https://github.com/gtopt-community/gtopt-cases/releases/tag/v1.5.1)
+(2026-12-28), numbered after the gtopt release its cases were checked
+with; it needs gtopt **1.5.0 or later**.  With gtopt 1.4.0 use
+[1.4.0](https://github.com/gtopt-community/gtopt-cases/releases/tag/v1.4.0)
+([`CHANGELOG.md`](CHANGELOG.md)).  It brings 94 cases (and 14
+source-only CEN days):
 
 - 🇦🇺 **Australia**: 4 weekly dispatches of the NEM, one per season of
   2027, and 2 expansion-planning cases (AEMO ISP 2026, Step Change);
